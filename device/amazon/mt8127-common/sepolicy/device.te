@@ -10,8 +10,6 @@ type btif_device, dev_type;
 type fm_device, dev_type;
 
 # Graphics / Media / Sensors
-type gpu_device, dev_type;
-type graphics_device, dev_type;
 type hwmsensor_device, dev_type;
 type gsensor_device, dev_type;
 type accdet_device, dev_type;
@@ -22,7 +20,6 @@ type mtk_smi_device, dev_type;
 type dvt_adc_device, dev_type;
 
 # TEE / Security
-type tee_device, dev_type;
 
 # Block devices
 type proinfo_device, dev_type;

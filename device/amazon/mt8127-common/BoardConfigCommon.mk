@@ -67,8 +67,9 @@ TARGET_KERNEL_CROSS_COMPILE_PREFIX := arm-eabi-
 KERNEL_TOOLCHAIN := $(CURDIR)/prebuilts/gcc/linux-x86/arm/$(TARGET_KERNEL_CROSS_COMPILE_PREFIX)4.8/bin
 
 # Compiler flags for legacy MTK HALs/headers
-TARGET_GLOBAL_CFLAGS += -mfpu=neon -mfloat-abi=softfp -DREFRESH_RATE=60 -DMTK_HARDWARE -DADD_LEGACY_ACQUIRE_BUFFER_SYMBOL -DNO_SECURE_DISCARD
-TARGET_GLOBAL_CPPFLAGS += -mfpu=neon -mfloat-abi=softfp -DMTK_HARDWARE
+# Removed for Oreo Soong/Make consistency (set per-module if needed):
+# TARGET_GLOBAL_CFLAGS += -mfpu=neon -mfloat-abi=softfp -DREFRESH_RATE=60 -DMTK_HARDWARE -DADD_LEGACY_ACQUIRE_BUFFER_SYMBOL -DNO_SECURE_DISCARD
+# TARGET_GLOBAL_CPPFLAGS += -mfpu=neon -mfloat-abi=softfp -DMTK_HARDWARE
 
 # Linker / Memory / 1 GB Low-RAM & 1200 MiB /system budget
 # Verified across all 487 /system .so files in Fire OS 55.6.5.9: ZERO DT_TEXTREL entries.
@@ -123,7 +124,8 @@ USE_XML_AUDIO_POLICY_CONF := 1
 
 # Filesystems & common partition flags (exact sizes set in device BoardConfig.mk)
 BOARD_FLASH_BLOCK_SIZE := 131072
-BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
+# Disabled: cache partition size not confirmed from physical GPT; match cm14
+# BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
 TARGET_USERIMAGES_USE_EXT4 := true
 BLOCK_BASED_OTA := true
 # USB mass storage LUN sysfs path (TODO: verify exact musb instance path at runtime)
