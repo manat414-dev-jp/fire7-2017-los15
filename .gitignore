@@ -1,0 +1,20 @@
+# Never commit extracted stock firmware, vendor blobs, or third-party clones
+extracted/
+ref/
+tmp/
+vendor/
+toolchain/
+kernel/
+
+# Proprietary/binary safety net
+*.bin
+*.img
+*.so
+*.ko
+*.fw
+*.zip
+*.tar
+*.gz
+*.xz
+*.pyc
+__pycache__/

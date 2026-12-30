@@ -1,0 +1,3 @@
+# hwservice_contexts for Amazon MT8127 (LOS 15.1)
+# Standard AOSP HIDL services declared in manifest.xml already carry contexts in
+# system/sepolicy/private/hwservice_contexts. Add custom vendor hwservices here if needed.

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Wi-Fi-only tablet: no SMS/telephony voice capability -->
+    <bool name="config_sms_capable">false</bool>
+    <bool name="config_voice_capable">false</bool>
+
+    <!-- Software navigation bar -->
+    <bool name="config_showNavigationBar">true</bool>
+
+    <!-- Doze / Auto power modes (Oreo 8.1) -->
+    <bool name="config_enableAutoPowerModes">true</bool>
+
+    <!-- No ambient light sensor on austin -->
+    <bool name="config_automatic_brightness_available">false</bool>
+
+    <!-- No hardware vibrator -->
+    <bool name="config_useDevInputEventForAudioJack">false</bool>
+
+    <!-- Multi-user (kept conservative for 1 GB RAM) -->
+    <bool name="config_enableMultiUserUI">true</bool>
+    <integer name="config_multiuserMaximumUsers">3</integer>
+
+    <!-- Wi-Fi Display (MT6627 P2P + r_submix) -->
+    <bool name="config_enableWifiDisplay">true</bool>
+
+    <!-- Disable wallpaper parallax/dim animations to ease Mali-450 r4p0 + 1 GB RAM load -->
+    <bool name="config_animateScreenLights">false</bool>
+</resources>

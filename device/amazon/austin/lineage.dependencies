@@ -1,0 +1,12 @@
+[
+  {
+    "repository": "device/amazon/mt8127-common",
+    "target_path": "device/amazon/mt8127-common",
+    "branch": "lineage-15.1"
+  },
+  {
+    "repository": "kernel/amazon/mt8127-common",
+    "target_path": "kernel/amazon/mt8127-common",
+    "branch": "lineage-15.1"
+  }
+]

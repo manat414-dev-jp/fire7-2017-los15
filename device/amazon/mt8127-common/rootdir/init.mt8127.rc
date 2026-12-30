@@ -1,0 +1,366 @@
+# LineageOS 15.1 (Android 8.1) init script for Amazon MT8127 (austin)
+# Adapted from Fire OS 55.6.5.9 init.mt8127.rc / init.project.rc / init.charging.rc
+# and cm14-mt8127/device_amazon_mt8127-common.
+# Removed stale/absent boilerplate: pvrsrvctl, install-tee2.sh, mtk_wmt_detect.ko,
+# vcodec_kernel_driver.ko, container.sqfs, iAmCdRom.iso, RIL/3G/CDMA/modem/atci/em_svr/
+# akmd/mnld/GoogleOtaAgent/rbfota/sbchk, and stock "chomd" typo.
+
+import /init.mt8127.usb.rc
+
+on early-init
+    mount debugfs debugfs /sys/kernel/debug
+    chmod 0755 /sys/kernel/debug
+    wait /dev/.coldboot_done 10
+
+on init
+    export USBOTG_STORAGE /storage/usbotg
+    mkdir /mnt/media_rw/sdcard1 0700 media_rw media_rw
+    mkdir /mnt/media_rw/usbotg 0700 media_rw media_rw
+    mkdir /storage/sdcard1 0700 root root
+    mkdir /storage/usbotg 0700 root root
+
+    # Backward compatibility
+    symlink /system/etc /etc
+    symlink /sys/kernel/debug /d
+    # Non-Treble: vendor lives inside /system/vendor
+    symlink /system/vendor /vendor
+
+    # Create cgroup mount point for cpu accounting
+    mkdir /acct
+    mount cgroup none /acct cpuacct
+    mkdir /acct/uid
+
+    mkdir /system
+    mkdir /data 0771 system system
+    mkdir /cache 0770 system cache
+    mkdir /config 0500 root root
+
+    # Private staging / secure containers
+    mkdir /mnt/secure 0700 root root
+    mount tmpfs tmpfs /mnt/secure mode=0700,uid=0,gid=0
+    mkdir /mnt/secure/staging 0700 root root
+    mkdir /mnt/secure/asec 0700 root root
+    mkdir /mnt/asec 0700 root system
+    mount tmpfs tmpfs /mnt/asec mode=0755,gid=1000
+    mkdir /mnt/obb 0700 root system
+    mount tmpfs tmpfs /mnt/obb mode=0755,gid=1000
+
+    # Kernel scheduling / VM / hardening baseline (matching stock 55.6.5.9)
+    write /proc/sys/kernel/panic_on_oops 1
+    write /proc/sys/kernel/hung_task_timeout_secs 0
+    write /proc/cpu/alignment 4
+    write /proc/sys/kernel/sched_latency_ns 10000000
+    write /proc/sys/kernel/sched_wakeup_granularity_ns 2000000
+    write /proc/sys/kernel/sched_compat_yield 1
+    write /proc/sys/kernel/sched_child_runs_first 0
+    write /proc/sys/kernel/randomize_va_space 2
+    write /proc/sys/kernel/kptr_restrict 2
+    write /proc/sys/kernel/dmesg_restrict 1
+    write /proc/sys/vm/mmap_min_addr 32768
+    write /proc/sys/net/ipv4/ping_group_range "0 2147483647"
+    write /proc/sys/kernel/sched_rt_runtime_us 950000
+    write /proc/sys/kernel/sched_rt_period_us 1000000
+
+    # Allow socket tagging via xt_qtaguid
+    chmod 0644 /dev/xt_qtaguid
+
+    # Display / HWComposer / Mali / ION
+    chmod 0660 /dev/graphics/fb0
+    chown system graphics /dev/graphics/fb0
+    chmod 0660 /dev/mtkfb_vsync
+    chown system graphics /dev/mtkfb_vsync
+    chmod 0660 /dev/sw_sync
+    chown system graphics /dev/sw_sync
+    chmod 0666 /dev/ion
+    chmod 0660 /dev/MTK_SMI
+    chown system media /dev/MTK_SMI
+    chmod 0660 /dev/mtk_sched
+    chown system media /dev/mtk_sched
+    chmod 0660 /dev/mtk_disp
+    chown system graphics /dev/mtk_disp
+    chmod 0440 /dev/mtk_ovl
+    chown system system /dev/mtk_ovl
+    chmod 0440 /dev/mtk_almk
+    chown system system /d/ion/heaps/ion_mm_heap
+
+    # Bandwidth control
+    chmod 0664 /sys/bus/platform/drivers/mem_bw_ctrl/concurrency_scenario
+    chown system media /sys/bus/platform/drivers/mem_bw_ctrl/concurrency_scenario
+
+    # Input / BT SCO CVSD
+    chown system net_bt_admin /dev/uinput
+    chmod 0660 /dev/ebc
+    chown system audio /dev/ebc
+
+    # Camera device nodes
+    chmod 0660 /dev/camera-sysram
+    chmod 0660 /dev/camera-isp
+    chmod 0660 /dev/camera-pipemgr
+    chmod 0660 /dev/kd_camera_hw
+    chmod 0660 /dev/kd_camera_flashlight
+    chmod 0660 /dev/kd_camera_hw_bus2
+    chmod 0660 /dev/FM50AF
+    chmod 0660 /dev/CAM_CAL_DRV
+    chown system camera /dev/camera-sysram
+    chown system camera /dev/camera-isp
+    chown system camera /dev/camera-pipemgr
+    chown system camera /dev/kd_camera_hw
+    chown system camera /dev/kd_camera_flashlight
+    chown system camera /dev/kd_camera_hw_bus2
+    chown system camera /dev/FM50AF
+    chown system camera /dev/CAM_CAL_DRV
+
+    # AAL / boot profiling / dynamic boost
+    setprop persist.sys.aal.function 0
+    setprop ro.mediatek.aal 1
+    chown system system /proc/bootprof
+    chown root system /proc/mtprof/cputime
+    chown root system /proc/mtprof/reboot_pid
+    chown system system /sys/devices/platform/dynamic_boost/dynamic_boost
+    chmod 0750 /sys/devices/platform/dynamic_boost/dynamic_boost
+
+on fs
+    write /proc/bootprof "INIT:eMMC:Mount_START"
+    mount_all /fstab.mt8127
+    exec /system/bin/ext4_resize
+    write /proc/bootprof "INIT:eMMC:Mount_END"
+    setprop ro.crypto.fuse_sdcard true
+
+on post-fs
+    swapon_all /fstab.mt8127
+    # Swap in 1 page at a time for low-RAM responsiveness
+    write /proc/sys/vm/page-cluster 0
+
+on post-fs-data
+    # NVRAM (restricted vs cm14's 0777; TODO: verify runtime access for audio/wifi/bt)
+    mkdir /data/nvram 2771 root system
+    mkdir /data/nvram/APCFG 0770 root system
+    mkdir /data/nvram/APCFG/APRDEB 0770 root system
+
+    # Emulated internal storage
+    mkdir /data/media 0770 media_rw media_rw
+    chown media_rw media_rw /data/media
+
+    # Wi-Fi / DHCP / WMT (MT6627 / CONSYS_8127; mtk_wmt_detect is built-in)
+    mkdir /data/misc/wifi 0770 wifi wifi
+    mkdir /data/misc/wifi/sockets 0770 wifi wifi
+    mkdir /data/misc/wpa_supplicant 0770 wifi wifi
+    mkdir /data/misc/dhcp 0770 dhcp wifi
+    mkdir /data/misc/wide-dhcpv6 0770 dhcp wifi
+    chown wifi wifi /data/misc/wifi
+    chown dhcp wifi /data/misc/dhcp
+    chown dhcp wifi /data/misc/wide-dhcpv6
+    chmod 0660 /data/misc/wifi/p2p_supplicant.conf
+    rmdir /data/system/wpa_supplicant
+    mknod /dev/wmtWifi c 153 0
+    chmod 0660 /dev/wmtWifi
+    chown system system /dev/wmtWifi
+
+    # Bluetooth (BTIF via /dev/ttyMT2, /dev/stpbt, BT 3.0 HS /dev/ampc0)
+    mkdir /data/@btmtk 0770 bluetooth net_bt
+    mkdir /data/misc/ppp 0770 bluetooth net_bt
+    chown bluetooth bluetooth /dev/hid-keyboard
+    chmod 0660 /dev/hid-keyboard
+    chmod 0660 /dev/ttyMT2
+    chown system system /dev/ttyMT2
+    mknod /dev/ampc0 c 151 0
+    chown bluetooth bluetooth /dev/ampc0
+    chmod 0660 /dev/ampc0
+
+    # FM radio device node (unused in UI unless enabled)
+    chmod 0660 /dev/fm
+    chown system media /dev/fm
+
+    # JPEG / UIBC / keypad
+    chmod 0440 /dev/mtk_jpeg
+    chown system camera /dev/mtk_jpeg
+    chown system media /dev/uibc
+    chmod 0660 /dev/uibc
+    chmod 0640 /dev/mtk-kpd
+    chown root audio /dev/mtk-kpd
+
+    # Sensors (accelerometer-only on austin; /dev/hwmsensor)
+    chmod 0660 /dev/hwmsensor
+    chmod 0660 /dev/gsensor
+    chown system system /dev/hwmsensor
+    chown system system /dev/gsensor
+    chmod 0660 /sys/devices/platform/gsensor/driver/cpsopmode
+    chmod 0660 /sys/devices/platform/gsensor/driver/cpsrange
+    chmod 0660 /sys/class/misc/m_acc_misc/accenablenodata
+    chmod 0660 /sys/class/misc/m_acc_misc/accactive
+    chmod 0660 /sys/class/misc/m_acc_misc/accdelay
+    chmod 0660 /sys/class/misc/m_acc_misc/accbatch
+    chmod 0660 /sys/class/misc/m_acc_misc/accflush
+    chown system system /sys/class/misc/m_acc_misc/accenablenodata
+    chown system system /sys/class/misc/m_acc_misc/accactive
+    chown system system /sys/class/misc/m_acc_misc/accdelay
+    chown system system /sys/class/misc/m_acc_misc/accbatch
+    chown system system /sys/class/misc/m_acc_misc/accflush
+    chmod 0660 /sys/class/misc/m_batch_misc/batchactive
+    chmod 0660 /sys/class/misc/m_batch_misc/batchdelay
+    chmod 0660 /sys/class/misc/m_batch_misc/batchbatch
+    chmod 0660 /sys/class/misc/m_batch_misc/batchflush
+    chown system system /sys/class/misc/m_batch_misc/batchactive
+    chown system system /sys/class/misc/m_batch_misc/batchdelay
+    chown system system /sys/class/misc/m_batch_misc/batchbatch
+    chown system system /sys/class/misc/m_batch_misc/batchflush
+    mkdir /data/misc/sensors 0775 system system
+
+    # Key provisioning / DRM (MTEE)
+    mkdir /data/key_provisioning 0770 system system
+    chown system system /data/key_provisioning
+    start kisd
+
+    # Encryption flow marker
+    setprop vold.post_fs_data_done 1
+
+on boot
+    # Backlight & LEDs
+    chmod 0664 /sys/class/leds/lcd-backlight/brightness
+    chown system system /sys/class/leds/lcd-backlight/brightness
+    chown system system /sys/class/leds/red/trigger
+    chown system system /sys/class/leds/green/trigger
+    chown system system /sys/class/leds/blue/trigger
+
+    # CPU hotplug knob
+    chown system system /sys/devices/system/cpu/cpufreq/hotplug/cpu_num_base
+    chmod 0660 /sys/devices/system/cpu/cpufreq/hotplug/cpu_num_base
+
+    # Start NVRAM binder service early (needed by audio/wifi/bt)
+    start NvRAMAgent
+
+    # Optional: stock Paragon UFSD module is NOT bundled/loaded by default.
+    # insmod /system/lib/modules/ufsd.ko
+
+on charger
+    mount ext4 /dev/block/platform/mtk-msdc.0/by-name/system /system ro wait
+    start kpoc_charger
+    start bat_logging
+
+on property:vold.decrypt=trigger_restart_framework
+    start nvram_daemon
+
+on property:init.svc.servicemanager=restarting
+    restart aal
+    restart pq
+
+on property:init.svc.bootanim=running
+    write /proc/bootprof "BOOT_Animation:START"
+
+on property:init.svc.bootanim=stopped
+    write /proc/bootprof "BOOT_Animation:END"
+
+on property:sys.boot_completed=1
+    write /sys/kernel/mm/ksm/pages_to_scan 100
+    write /sys/kernel/mm/ksm/sleep_millisecs 700
+    write /sys/kernel/mm/ksm/run 1
+
+on property:persist.sys.uart.klog.enable=y
+    write /sys/mtuart/conse 1
+
+on property:persist.sys.uart.klog.enable=n
+    write /sys/mtuart/conse 0
+
+on property:sys.battery_charging_cv_level=1
+    write /sys/devices/platform/battery/Custom_Charging_Mode 1
+
+on property:sys.battery_charging_cv_level=0
+    write /sys/devices/platform/battery/Custom_Charging_Mode 0
+
+on property:ro.boot.rpmb_state=1
+    start rpmb_svc
+
+########## SERVICES ##########
+
+service enableswap /system/bin/sh /enableswap.sh
+    class core
+    oneshot
+    seclabel u:r:enableswap:s0
+
+service wmtLoader /system/bin/wmt_loader
+    class main
+    user root
+    group root
+    oneshot
+
+service conn_launcher /system/bin/6620_launcher -p /system/etc/firmware/
+    class core
+    user system
+    group system
+
+service nvram_daemon /system/bin/nvram_daemon
+    class main
+    user root
+    group system bluetooth
+    oneshot
+
+service NvRAMAgent /system/bin/nvram_agent_binder
+    class main
+    user system
+    group system
+
+service kisd /system/bin/kisd
+    class main
+    user root
+    group root
+    oneshot
+
+service rpmb_svc /system/bin/rpmb_svc
+    class main
+    user root
+    group root
+    disabled
+
+service amzn_drmprov /system/bin/amzn_drmprov_check
+    class main
+    user root
+    group system
+    oneshot
+
+service idme_sensorcal /system/bin/idme copy sensorcal
+    class main
+    user root
+    group system
+    oneshot
+
+service gsensor_cali /system/bin/gsensor_cali
+    class main
+    user root
+    group system
+    oneshot
+
+service thermal_manager /system/bin/thermal_manager
+    class main
+    user root
+    oneshot
+
+service thermald /system/bin/thermald
+    class main
+    user system
+    group system
+
+service aal /system/bin/aal
+    class core
+    user system
+    group system graphics
+
+service pq /system/bin/pq
+    class main
+    user system
+    group system graphics
+    oneshot
+
+service guiext-server /system/bin/guiext-server
+    class main
+    user system
+    group system graphics
+
+service kpoc_charger /system/bin/kpoc_charger
+    class charger
+    user root
+    group root
+
+service bat_logging /system/bin/battery_lifetime_data
+    class main
+    user root
+    group root

@@ -1,0 +1,136 @@
+       Falling back to fastboot
+ => FASTBOOT mode...
+ androidboot.bootreason=
+ androidboot.mblogenable=0
+ androidboot.mblogenable=1
+ androidboot.serialno=
+ androidboot.usbconfig=0
+ androidboot.usbconfig=1
+ bootprof.lk_t=
+%s androidboot.mode=charger mem=160M
+%s androidboot.prod=%d
+%s androidboot.rpmb_state=%d
+%s androidboot.secure_cpu=%s
+%s androidboot.unlocked_kernel=false
+%s androidboot.unlocked_kernel=true
+%s lcm=%1d-%s
+%s: Failed to get unlock code
+%s: Idme data not present (magic number error)
+%s: Invalid unlock code
+%s: Unlock code verified
+%s: Unrecognized IDME version
+AUSTIN
+DISP/[DISP] - kernel - DSI_PHY_TIMCONFIG, HS_TRAIL = %d, HS_ZERO = %d, HS_PRPR = %d, LPX = %d, TA_GET = %d, TA_SURE = %d, TA_GO = %d, CLK_TRAIL = %d, CLK_ZERO = %d, CLK_HS_PRPR = %
+Erase EMMC
+Error IDME: Failure in Init
+Error IDME: Failure in clean
+Error IDME: Failure in idme write
+Error IDME: Unknown Command
+Error IDME: bootcount update failed
+Error IDME: bootmode negative (%d)
+Error IDME: failure in idme write
+Error IDME: failure in init
+Error IDME: failure to process cmd %s
+Error IDME: idme_get_var is not implemented
+Error IDME: idme_get_var not implemented
+Error IDME: idme_update_var is not implemented
+Error IDME: idme_update_var_ex: failed idme_write
+Error IDME: idme_update_var_ex: name not found
+Error IDME: idme_update_var_ex: value is NULL
+Error IDME: reading bootmode failed
+Error IDME: updating field %s failed
+Error Idme data not present: magic number error
+Error in Read bulk EMMC.
+Error in write bulk in EMMC.
+Error in write sparse image in EMMC.
+Error, failed to read idme from boot area.
+Error, the pointer of pidme_data is NULL.
+Error: Idme Data not present (magic number error)
+FASTBOOT
+IDME table version %s
+IDME: Failure in idme write
+IDME: Failure in update var
+IDME: failure
+In Meta Mode don't using idme dsn as usb serial
+LK_BOOT
+LK_ENV
+Read EMMC error.
+The atag idme size is out of limit(0x%x).
+The idme size is out of limit(0x%x).
+WARNING: Failed to find IDME in boot area. Generating default idme ...
+When init atag of idme item: %s.
+Write bulk in EMMC. Checksum Error
+[%s] Unplugged Charger/Usb between Pre-loader and Uboot in Kernel Charging Mode, Power Off 
+[FASTBOOT] Input cmdline length is too long!
+[FASTBOOT] New command line is %s
+[FASTBOOT] New command line:%s
+[FASTBOOT] Please specify the storage page-size in the boot header!
+[FASTBOOT] reboot to boot loader
+[LEDS] LK: backlight_set_pwm:clk_src/div/high/low is %d%d%d%d
+[LEDS][%d] LK: backlight_set_pwm:clk_src/div is %d%d
+[LK_PMIC_INIT_SETTING_V1] PMIC Chip = 0x%x
+[LK_PMIC_INIT_SETTING_V1] Unknown PMIC Chip (%x)
+[NT51021]lcm_init func:LK Austin nt51021 1st lcm init ok!
+[NT51021]lcm_init func:LK Austin nt51021 3rd inx lcm init ok!
+[NT51021]lcm_init func:LK Austin nt51021 4th txd lcm init ok!
+[OTA7290B]lcm_init func:LK Austin ota7290b auo lcm init ok!
+[OTA7290B]lcm_init func:LK Austin ota7290b hsd lcm init ok!
+[OTA7290B]lcm_init func:LK Austin ota7290b tpv lcm init ok!
+[PROFILE] ------- NAND/EMMC init takes %d ms -------- 
+[PROFILE] ------- load_logo takes %d ms -------- 
+[PROFILE] ------- show logo takes %d ms -------- 
+[fastboot: command buf]-[%s]-[len=%d]
+[fastboot]-[download_base:0x%x]-[download_size:0x%x]
+[fastlogo] 1280x720p_60Hz
+[fastlogo] 1920x1080p_60Hz
+[wwy] hardware address = %x, fb_offset_logo = %d
+[wwy] mt_disp_adjusting_hardware_addr fb_offset_logo = %d
+amzn_verify_limited_unlock
+austin
+blk_sz: %d
+cmd_flash_emmc, data:0x%x,, n sparse_header->magic = 0x%x
+cmd_flash_emmc_sparse_img
+console=tty0 console=ttyMT3,921600n1 root=/dev/ram
+disp_bls_config : CLK_CFG_1 0x%x => 0x%x
+disp_bls_init : CLK_CFG_1 0x%x => 0x%x
+emmc_erase() Fail
+emmc_erase() OK
+emmc_read() Failed.
+fastboot
+fastboot: oops!
+fastboot: processing commands
+fastboot_init()
+flash:unlock
+idme done
+idme fail
+idme_initialize
+idme_update_table_v2p0
+lk_env hibboot set failed!!!
+lk_evn resume set resume failed!!!
+nt51021_inx_dsi_vdo_inx_3rd
+nt51021_inx_dsi_vdo_kd
+nt51021_inx_dsi_vdo_txd_4th
+oem idme
+platform/mt8127/ddp_ovl.c
+platform/mt8127/ddp_rdma.c
+platform/mt8127/ddp_wdma.c
+platform/mt8127/disp_drv.c
+platform/mt8127/disp_drv_dbi.c
+platform/mt8127/disp_drv_dpi.c
+platform/mt8127/disp_drv_dsi.c
+platform/mt8127/dpi_drv.c
+platform/mt8127/dsi_drv.c
+platform/mt8127/lcd_drv.c
+platform/mt8127/mt_disp_drv.c
+platform/mt8127/partition_parser.c
+platform/mt8127/uart.c
+secure
+unlock
+unlock code error
+unlock failed
+unlock_code
+unlock_status
+unlock_version
+write_to_emmc() Failed. act(%d) != want(%d)
+write_to_emmc() Failed. checksum error
+write_to_emmc() Failed. handle_status(%d)

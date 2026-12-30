@@ -1,0 +1,6 @@
+# service_contexts for Amazon MT8127 legacy Binder services
+AAL                        u:object_r:aal_service:s0
+PQ                         u:object_r:pq_service:s0
+GuiExtService              u:object_r:guiext_server_service:s0
+NvRAMAgent                 u:object_r:nvram_agent_service:s0
+mtk.codecservice           u:object_r:mtk_codec_service:s0

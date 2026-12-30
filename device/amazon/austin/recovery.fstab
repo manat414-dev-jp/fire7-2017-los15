@@ -1,0 +1,15 @@
+# Recovery fstab for Amazon Fire 7 (7th Gen, 2017 / austin)
+# Exact /dev/block/platform/mtk-msdc.0/by-name/* partition casing from Fire OS 55.6.5.9.
+# mount point   fstype    device                                        flags
+
+/dev/block/platform/mtk-msdc.0/by-name/boot      /boot       emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/recovery  /recovery   emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/UBOOT     /UBOOT      emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/LOGO      /LOGO       emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/TEE1      /TEE1       emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/MISC      /misc       emmc      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/system    /system     ext4      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/cache     /cache      ext4      defaults        defaults
+/dev/block/platform/mtk-msdc.0/by-name/userdata  /data       ext4      defaults        defaults,length=-16384
+/dev/block/mmcblk0boot0                          /boot0      emmc      defaults        defaults
+/dev/block/mmcblk1p1                             /sdcard1    auto      defaults        defaults

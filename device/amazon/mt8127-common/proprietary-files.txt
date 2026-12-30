@@ -1,0 +1,203 @@
+# Proprietary files for Amazon MT8127 common (Fire OS 55.6.5.9 / LVY48F)
+# Every uncommented path is verified present in analysis/stock_blobs.txt.
+#
+# Intentionally omitted (provided by device/amazon/mt8127-common configs/ or built from source):
+#   etc/firmware/WMT_SOC.cfg                   -> configs/WMT_SOC.cfg
+#   etc/wifi/wpa_supplicant.conf               -> configs/wifi/wpa_supplicant.conf
+#   etc/wifi/wpa_supplicant_overlay.conf       -> configs/wifi/wpa_supplicant_overlay.conf
+#   etc/wifi/p2p_supplicant_overlay.conf       -> configs/wifi/p2p_supplicant_overlay.conf
+#   etc/bluetooth/bt_did.conf                  -> configs/bluetooth/bt_did.conf
+#   etc/bluetooth/bt_stack.conf                -> configs/bluetooth/bt_stack.conf
+#   lib/egl/egl.cfg                            -> configs/egl.cfg
+#   vendor/etc/audio_effects.conf              -> configs/audio_effects.conf
+#   vendor/etc/audio_policy.conf               -> replaced by configs/audio_policy_configuration.xml
+#   lib/hw/lights.mt8127.so                    -> built from liblights/lights.c
+#   lib/libaudio-resampler.so                  -> built from AOSP source
+#   lib/libstagefright_omx.so                  -> DO NOT override Oreo 8.1 AOSP libstagefright_omx.so
+#   lib/{libaudioutils,libcamera_client,libcamera_metadata,libdrmframework,libion,libkeystore_binder,libstdc++,libsuspend}.so
+#                                              -> provided by LOS 15.1 AOSP source tree (libsuspend/libion/etc.)
+#
+# Dead / missing references removed from cm14-mt8127 (NOT present in Fire OS 55.6.5.9):
+#   lib/hw/perfboost.mt8127.so (stock only has lib/hw/perfboost.default.so)
+#   lib/libMtkOmxAdpcmDec.so
+#   lib/libMtkOmxAdpcmEnc.so
+#   lib/libMtkOmxAlacDec.so
+#   lib/libMtkOmxApeDec.so
+#   lib/libMtkOmxFlacDec.so
+#   lib/libMtkOmxG711Dec.so
+#   lib/libMtkOmxGsmDec.so
+#   lib/libMtkOmxRawDec.so
+#   lib/libMtkOmxVdecEx.so
+#   lib/libMtkOmxVorbisEnc.so
+#   (and in mtk_omx_core.cfg: AacDec, AacEnc, AMRNBDec, AMRWBDec, AmrEnc, AwbEnc, VorbisDec)
+#
+# Optional / unused template bloat omitted by default to protect the 1200 MiB /system budget:
+#   bin/akmd09911, bin/akmd8963, bin/atci_service, bin/atcid, bin/audiocmdservice_atci,
+#   bin/autobt, bin/kdestroy, bin/kinit, bin/klist, bin/kswitch, bin/kvno, bin/meta_tst,
+#   bin/msensord, bin/6620_wmt_concurrency, bin/6620_wmt_lpbk, lib/modules/ufsd.ko,
+#   lib/libiwnn.so, lib/libiwnnaz.so, lib/libmongoose.so, lib/libblueshift-*.so,
+#   lib/libMPS.so, lib/libgsswrapper.so, xbin/chkexfat, xbin/chkufsd, xbin/mkexfat, xbin/start-ufsd
+
+# Connectivity / WMT / NVRAM / TEE / System daemons
+bin/6620_launcher
+bin/aal
+bin/amzn_dha_hmac
+bin/amzn_dha_tool
+bin/amzn_drmprov_check
+bin/amzn_drmprov_tool
+bin/battery_lifetime_data
+bin/ext4_resize
+bin/gsensor_cali
+bin/idme
+bin/kisd
+bin/kpoc_charger
+bin/nvram_agent_binder
+bin/nvram_daemon
+bin/pq
+bin/rpmb_svc
+bin/thermal_manager
+bin/thermald
+bin/wmt_loader
+
+# Thermal configs
+etc/.tp/.ht120.mtc
+etc/.tp/thermal.conf
+etc/.tp/thermal.off.conf
+
+# MT6627 / CONSYS_8127 firmware (non-Treble /system/etc/firmware/)
+etc/firmware/ROMv2_patch_1_0_hdr.bin
+etc/firmware/ROMv2_patch_1_1_hdr.bin
+etc/firmware/WIFI_RAM_CODE_8127
+
+# ARM Mali-450 MP (r4p0-00rel0) EGL / GLES
+lib/egl/libEGL_mali.so
+lib/egl/libGLESv1_CM_mali.so
+lib/egl/libGLESv2_mali.so
+lib/libMali.so
+lib/libmtk_mali_user.so
+
+# Hardware abstraction layer modules
+lib/hw/amzn_dha.mt8127.so
+lib/hw/amzn_drmprov.mt8127.so
+lib/hw/audio.primary.mt8127.so
+lib/hw/camera.mt8127.so
+lib/hw/gralloc.mt8127.so
+lib/hw/hwcomposer.mt8127.so
+lib/hw/keystore.mt8127.so
+lib/hw/memtrack.mt8127.so
+lib/hw/sensors.mt8127.so
+lib/hw/thermal.mt8127.so
+
+# Audio libraries
+lib/libaudiocompensationfilter.so
+lib/libaudiocomponentengine.so
+lib/libaudiocustparam.so
+lib/libaudiodcrflt.so
+lib/libaudiomtkdcremoval.so
+lib/libaudiosetting.so
+lib/libbessound_hd_mtk.so
+lib/libbessound_mtk.so
+lib/libblisrc.so
+lib/libblisrc32.so
+lib/libcvsd_mtk.so
+lib/libmsbc_mtk.so
+lib/libmtklimiter.so
+lib/libmtkshifter.so
+lib/libsmartvolume.so
+lib/libspeech_enh_lib.so
+
+# Bluetooth (MT6627 BTIF)
+lib/libbluetooth_mtk.so
+lib/libbluetooth_mtk_pure.so
+lib/libbluetoothem_mtk.so
+lib/libbt-vendor.so
+
+# Camera (HAL1 stack; austin-specific paramsmgr & cameracustom live in device/amazon/austin)
+lib/lib3a.so
+lib/libcam.camadapter.so
+lib/libcam.campipe.so
+lib/libcam.camshot.so
+lib/libcam.client.so
+lib/libcam.device1.so
+lib/libcam.exif.so
+lib/libcam.utils.sensorlistener.so
+lib/libcam.utils.so
+lib/libcam_hwutils.so
+lib/libcam_mmp.so
+lib/libcam_platform.so
+lib/libcam_utils.so
+lib/libcamalgo.so
+lib/libcamdrv.so
+lib/libcamera_client_mtk.so
+lib/libcameraanalyzer.so
+lib/libfeatureio.so
+lib/libGdmaScalerPipe.so
+lib/libimageio.so
+lib/libimageio_plat_drv.so
+lib/libJpgDecPipe.so
+lib/libJpgEncPipe.so
+lib/libmatv_cust.so
+lib/libmhalImageCodec.so
+lib/libmpo.so
+lib/libmpoencoder.so
+lib/libmtkjpeg.so
+lib/libSwJpgCodec.so
+
+# Display / Graphics / ION / M4U / BWC / Charger logo
+lib/libaal.so
+lib/libaed.so
+lib/libbwc.so
+lib/libdpframework.so
+lib/libgralloc_extra.so
+lib/libgui_ext.so
+lib/libion_mtk.so
+lib/libm4u.so
+lib/libmmprofile.so
+lib/libshowlogo.so
+
+# OMX video & MP3 codecs (present in Fire OS 55.6.5.9)
+lib/libMtkOmxAIVPlayer.so
+lib/libMtkOmxCore.so
+lib/libMtkOmxMp3Dec.so
+lib/libMtkOmxVdec.so
+lib/libMtkOmxVenc.so
+lib/libmp2dec_sb.ca7.so
+lib/libmp4enc_sa.ca7.so
+lib/libstagefrighthw.so
+lib/libvc1dec_sa.ca7.so
+lib/libvcodec_oal.so
+lib/libvcodec_utility.so
+lib/libvcodecdrv.so
+lib/libvp8dec_sa.ca7.so
+lib/libvp9dec_sa.ca7.so
+
+# NVRAM / TEE / DRM / Legacy STL
+lib/lib_uree_mtk_crypto.so
+lib/lib_uree_mtk_video_secure_al.so
+lib/libcustom_nvram.so
+lib/libdrmmtkutil.so
+lib/libdrmplayreadydecryptor.so
+lib/libfile_op.so
+lib/libhwm.so
+lib/libmtk_drvb.so
+lib/libnvram.so
+lib/libnvram_daemon_callback.so
+lib/libnvram_platform.so
+lib/libnvram_sec.so
+lib/libnvramagentclient.so
+lib/libplayready.so
+lib/libstlport.so
+lib/libtz_uree.so
+lib/liburee_meta_drmkeyinstall_v2.so
+lib/drm/libdrmplayreadyplugin.so
+
+# Widevine L3 & PlayReady MediaDRM (native Fire OS 55.6.5.9 — NO external crackling pins!)
+vendor/lib/drm/libdrmwvmplugin.so
+vendor/lib/libWVStreamControlAPI_L3.so
+vendor/lib/libwvdrm_L3.so
+vendor/lib/libwvm.so
+vendor/lib/mediadrm/libplayreadydrmplugin.so
+vendor/lib/mediadrm/libwvdrmengine.so
+
+# Miscellaneous utility (optional)
+xbin/memalloc

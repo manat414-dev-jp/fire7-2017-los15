@@ -1,0 +1,16 @@
+# File / sysfs / proc types for Amazon MT8127 (LOS 15.1 non-Treble)
+type nvdata_file, file_type, data_file_type;
+type btmtk_data_file, file_type, data_file_type;
+type key_provisioning_data_file, file_type, data_file_type;
+type thermal_manager_data_file, file_type, data_file_type;
+
+type sysfs_devinfo, fs_type, sysfs_type;
+type sysfs_membw, fs_type, sysfs_type;
+type sysfs_boot_mode, fs_type, sysfs_type;
+type sysfs_ddr_type, fs_type, sysfs_type;
+type perf_control_sysfs, fs_type, sysfs_type;
+
+type proc_mtkcooler, fs_type;
+type proc_mtktz, fs_type;
+type proc_thermal, fs_type;
+type proc_wmt, fs_type;

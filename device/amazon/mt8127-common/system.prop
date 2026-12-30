@@ -1,0 +1,70 @@
+# Common system properties for Amazon MT8127 (LineageOS 15.1 / Android 8.1)
+# Grounded in Fire OS 55.6.5.9 build.prop plus Oreo 8.1 compatibility overrides.
+
+# Graphics (Mali-450 MP Utgard r4p0, OpenGL ES 2.0)
+ro.opengles.version=131072
+# Legacy Mali-450 r4p0 crashes system_server on GL screen-off ColorFade animation
+ro.display.colorfade=false
+
+# Audio
+ro.audio.silent=0
+ro.audio.monitorRotation=true
+
+# Wi-Fi (MT6627 / CONSYS_8127)
+wifi.interface=wlan0
+wifi.direct.interface=p2p0
+wifi.tethering.interface=ap0
+ro.mediatek.wlan.wsc=1
+ro.mediatek.wlan.p2p=1
+mediatek.wlan.ctia=0
+mediatek.wlan.chip=mediatek.wlan.module.postfix=_
+persist.wifi.rssi.thresholds=-92,-77,-68,-63
+
+# Bluetooth (MT6627 BTIF)
+ro.btstack=default
+persist.radio.combo.chipid=-1
+
+# MediaTek platform metadata (matching stock 55.6.5.9)
+ro.mediatek.platform=MT8127
+ro.mediatek.chip_ver=S01
+ro.mediatek.version.release=ALPS.W10.24.p0
+mtk_in_house_tee_support=true
+
+# DRM
+drm.service.enabled=true
+
+# Wi-Fi-only tablet (no telephony/RIL)
+keyguard.no_require_sim=1
+ro.radio.use-ppp=no
+ro.radio.noril=1
+persist.radio.noril=1
+ro.carrier=wifi-only
+ro.config.nocheckin=yes
+
+# USB gadget IDs required by init.mt8127.usb.rc
+# Oreo init skips writes referencing undefined properties.
+# Google generic IDs used for LineageOS adb/mtp/ptp compatibility; stock Amazon VID is 0x1949.
+ro.usb.vid=18d1
+ro.usb.pid.mtp=4ee1
+ro.usb.pid.mtp.adb=4ee2
+ro.usb.pid.ptp=4ee5
+ro.usb.pid.ptp.adb=4ee6
+ro.usb.pid.adb=4ee7
+ro.sys.usb.storage.type=mtp,mass_storage
+ro.sys.usb.bicr=yes
+ro.sys.usb.charging.only=yes
+persist.sys.usb.config=mtp,adb
+persist.sys.isUsbOtgEnabled=1
+
+# Kernel 3.10 FunctionFS lacks AIO support: force blocking adbd I/O
+sys.usb.ffs.aio_compat=true
+persist.adb.nonblocking_ffs=0
+
+# UART kernel log disabled by default
+persist.sys.uart.klog.enable=n
+
+# Recovery / factory reset whitelist cap (kB)
+ro.recovery.wl.maxstore=524288
+
+# Bring-up safeguard (remove once stable): prevent RescueParty reboot-to-recovery on boot loops
+persist.sys.disable_rescue=true

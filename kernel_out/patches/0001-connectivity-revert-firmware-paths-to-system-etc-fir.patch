@@ -1,0 +1,99 @@
+From 788341bce4bea58a3728d0697e751f0964c1c489 Mon Sep 17 00:00:00 2001
+From: kernel-author <kernel-author@local>
+Date: Wed, 30 Dec 2026 13:44:32 +0900
+Subject: [PATCH 1/4] connectivity: revert firmware paths to
+ /system/etc/firmware for non-Treble
+
+Reverts Yanny57 commit b5feb03c. LineageOS 15.1 on austin keeps the stock
+non-Treble partition layout where WMT_SOC.cfg, WIFI_RAM_CODE_8127, and BT
+patches live under /system/etc/firmware/ (symlinked at /etc/firmware/),
+matching stock 55.6.5.9 init.project.rc (6620_launcher -p /system/etc/firmware/).
+---
+ .../conn_soc/common/core/include/wmt_conf.h   |  3 +--
+ .../drv_wlan/mt_wifi/wlan/os/linux/gl_init.c  |  2 +-
+ .../drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c   | 20 +++++++++----------
+ 3 files changed, 12 insertions(+), 13 deletions(-)
+
+diff --git a/drivers/misc/mediatek/connectivity/conn_soc/common/core/include/wmt_conf.h b/drivers/misc/mediatek/connectivity/conn_soc/common/core/include/wmt_conf.h
+index b60006cc..7ad0fca5 100644
+--- a/drivers/misc/mediatek/connectivity/conn_soc/common/core/include/wmt_conf.h
++++ b/drivers/misc/mediatek/connectivity/conn_soc/common/core/include/wmt_conf.h
+@@ -33,8 +33,7 @@
+ ********************************************************************************
+ */
+ #define CUST_CFG_WMT "WMT_SOC.cfg"
+-/* ford: firmware moved to the vendor partition (Treble) */
+-#define CUST_CFG_WMT_PREFIX "/vendor/odm/firmware/"
++#define CUST_CFG_WMT_PREFIX "/system/etc/firmware/"
+ 
+ /*******************************************************************************
+ *                    E X T E R N A L   R E F E R E N C E S
+diff --git a/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_init.c b/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_init.c
+index c121941e..76ab0a48 100644
+--- a/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_init.c
++++ b/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_init.c
+@@ -3423,7 +3423,7 @@ wlanProbe(
+ 							pucConfigBuf, WLAN_CFG_FILE_BUF_SIZE, &u4ConfigReadLen) == 0){
+ 					printk(KERN_ERR "CFG_FILE: Read /data/misc/wifi/wifi.cfg \n");
+ 				}
+-				else if(kalReadToFile("/odm/firmware/wifi.cfg", 
++				else if(kalReadToFile("/etc/firmware/wifi.cfg", 
+ 							pucConfigBuf, WLAN_CFG_FILE_BUF_SIZE, &u4ConfigReadLen) == 0){
+ 					printk(KERN_ERR "CFG_FILE: Read /etc/firmware/wifi.cfg \n");
+ 				}
+diff --git a/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c b/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c
+index 9a4f5996..8032ab04 100644
+--- a/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c
++++ b/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c
+@@ -842,38 +842,38 @@ kalFirmwareOpen (
+     case WMTHWVER_MT6620_E3:
+     case WMTHWVER_MT6620_E4:
+     case WMTHWVER_MT6620_E5:
+-        filp = filp_open("/odm/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
++        filp = filp_open("/etc/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
+         break;
+ 
+     case WMTHWVER_MT6620_E6:
+     default:
+-        filp = filp_open("/odm/firmware/"CFG_FW_FILENAME"_E6", O_RDONLY, 0);
++        filp = filp_open("/etc/firmware/"CFG_FW_FILENAME"_E6", O_RDONLY, 0);
+         break;
+     }
+ #elif defined(MT5931) && CFG_MULTI_ECOVER_SUPPORT
+     switch (wlanGetEcoVersion(prGlueInfo->prAdapter)) {
+     case HWVER_MT5931_E1:
+     case HWVER_MT5931_E2:
+-        filp = filp_open("/odm/firmware/"CFG_FW_FILENAME"_E2", O_RDONLY, 0);
++        filp = filp_open("/etc/firmware/"CFG_FW_FILENAME"_E2", O_RDONLY, 0);
+         break;
+     case HWVER_MT5931_E3:
+     default:
+-        filp = filp_open("/odm/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
++        filp = filp_open("/etc/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
+         break;
+     }
+ #elif defined(MT6628)
+-//    filp = filp_open("/odm/firmware/"CFG_FW_FILENAME"_MT6628", O_RDONLY, 0);
+-//    filp = filp_open("/odm/firmware/"CFG_FW_FILENAME"_MT6582", O_RDONLY, 0);
++//    filp = filp_open("/etc/firmware/"CFG_FW_FILENAME"_MT6628", O_RDONLY, 0);
++//    filp = filp_open("/etc/firmware/"CFG_FW_FILENAME"_MT6582", O_RDONLY, 0);
+ 	kalMemZero(aucFilePath, sizeof(aucFilePath));
+-	kalMemCopy(aucFilePath, "/odm/firmware/"CFG_FW_FILENAME"_",
+-		strlen("/odm/firmware/"CFG_FW_FILENAME"_"));
+-	glGetChipInfo(prGlueInfo, &aucFilePath[strlen("/odm/firmware/"CFG_FW_FILENAME"_")]);
++	kalMemCopy(aucFilePath, "/etc/firmware/"CFG_FW_FILENAME"_",
++		strlen("/etc/firmware/"CFG_FW_FILENAME"_"));
++	glGetChipInfo(prGlueInfo, &aucFilePath[strlen("/etc/firmware/"CFG_FW_FILENAME"_")]);
+ 
+ 	DBGLOG(INIT, TRACE, ("open file: %s\n", aucFilePath));
+ 
+     filp = filp_open(aucFilePath, O_RDONLY, 0);
+ #else
+-    filp = filp_open("/odm/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
++    filp = filp_open("/etc/firmware/"CFG_FW_FILENAME, O_RDONLY, 0);
+ #endif
+     if (IS_ERR(filp)) {
+         DBGLOG(INIT, INFO, ("Open FW image: %s failed\n", CFG_FW_FILENAME));
+-- 
+2.34.1
+

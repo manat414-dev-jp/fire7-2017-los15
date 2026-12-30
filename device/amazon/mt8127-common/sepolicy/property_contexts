@@ -1,0 +1,17 @@
+# property_contexts for Amazon MT8127 (LOS 15.1 non-Treble)
+service.wcn                u:object_r:wmt_prop:s0
+persist.mtk.wcn            u:object_r:wmt_prop:s0
+wlan.mtk.wifi.5g           u:object_r:wmt_prop:s0
+mtk_wifi.                  u:object_r:mtk_wifi_prop:s0
+service.nvram_init         u:object_r:nvram_prop:s0
+persist.sys.pq             u:object_r:pq_conf_prop:s0
+af.                        u:object_r:audiohal_prop:s0
+persist.af.                u:object_r:audiohal_prop:s0
+streamout.                 u:object_r:audiohal_prop:s0
+streamin.                  u:object_r:audiohal_prop:s0
+a2dp.                      u:object_r:audiohal_prop:s0
+amzn_drm.                  u:object_r:amzn_drm_prop:s0
+amzn_dha.                  u:object_r:amzn_drm_prop:s0
+sys.rpmb.ready             u:object_r:sys_rpmb_ready_prop:s0
+mtk_sec_enable             u:object_r:mtk_sec_enable_prop:s0
+# Note: ro.serialno is already defined by AOSP Oreo 8.1 system/sepolicy; omitted to avoid duplicate context error.

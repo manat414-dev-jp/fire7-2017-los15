@@ -1,0 +1,794 @@
+=== WMT_SOC.cfg ===
+coex_wmt_ant_mode=1
+
+wmt_gps_lna_pin=0
+wmt_gps_lna_enable=0
+
+co_clock_flag=0
+
+
+
+
+=== install-recovery.sh ===
+#!/system/bin/sh
+if ! applypatch -c EMMC:/dev/block/platform/mtk-msdc.0/by-name/recovery:5316608:a38c6b9986fc120e155fe478a0764a1d802c0d11; then
+  applypatch -b /system/etc/recovery-resource.dat EMMC:/dev/block/platform/mtk-msdc.0/by-name/boot:4857856:4dc6997dbbe3cc4f0f1c7c9c943f43574ab33c72 EMMC:/dev/block/platform/mtk-msdc.0/by-name/recovery a38c6b9986fc120e155fe478a0764a1d802c0d11 5316608 4dc6997dbbe3cc4f0f1c7c9c943f43574ab33c72:/system/recovery-from-boot.p && echo "
+Installing new recovery image: succeeded
+" >> /cache/recovery/log || echo "
+Installing new recovery image: failed
+" >> /cache/recovery/log
+else
+  log -t recovery "Recovery image already installed"
+fi
+
+=== /etc top-level (53) ===
+  D 40755 0:0       4096 /etc/.tp
+  F 100644 0:0     287148 /etc/NOTICE.html.gz
+  F 100644 0:0     201046 /etc/apns-conf.xml
+  F 100644 0:0       6428 /etc/audio_effects.conf
+  F 100644 0:0        318 /etc/bcompat.manifest
+  D 40755 0:0       4096 /etc/bluetooth
+  F 100644 0:0        661 /etc/chronos.conf
+  F 100644 0:0       1045 /etc/clatd.conf
+  F 100644 0:0        523 /etc/common_device_policy.xml
+  F 100644 0:0         31 /etc/compat_hint.conf
+  F 100644 0:0      98284 /etc/contentsupport.json
+  D 40755 0:0       4096 /etc/dalvik
+  D 40755 0:0       4096 /etc/dhcpcd
+  F 100644 0:0        208 /etc/display_conf
+  F 100644 0:0      16847 /etc/event-log-tags
+  F 100644 0:0      14771 /etc/fallback_fonts.xml
+  F 100644 0:0       3215 /etc/fallback_fonts_cn.xml
+  F 100644 0:0       2832 /etc/fallback_fonts_ja.xml
+  F 100644 0:0       3737 /etc/fallback_fonts_latin.xml
+  F 100644 0:0        199 /etc/fdrw_default.conf
+  D 40755 0:0       4096 /etc/firmware
+  D 40755 0:0       4096 /etc/fonts
+  F 100644 0:0      22745 /etc/fonts.xml
+  F 100644 0:0         74 /etc/global_policy.xml
+  F 100644 0:0         25 /etc/hosts
+  F 100750 0:0       4808 /etc/init.fosflags.sh
+  D 40755 0:0       4096 /etc/ivona
+  F 100644 0:0        465 /etc/kft_blacklist.conf
+  F 100644 0:0        505 /etc/kisd_starter.sh
+  D 40755 0:0       4096 /etc/labdictionary
+  F 100644 0:0       6493 /etc/media_codecs.xml
+  F 100644 0:0       5073 /etc/media_codecs_google_audio.xml
+  F 100644 0:0        973 /etc/media_codecs_google_telephony.xml
+  F 100644 0:0       4699 /etc/media_codecs_google_video.xml
+  F 100644 0:0      17160 /etc/media_profiles.xml
+  F 100644 0:0       1994 /etc/mkshrc
+  F 100644 0:0       1286 /etc/monitoring.conf
+  F 100644 0:0       1444 /etc/mtk_omx_core.cfg
+  F 100644 0:0        266 /etc/mtklog-config.prop
+  D 40755 0:0       4096 /etc/permissions
+  D 40755 0:0       4096 /etc/ppp
+  F 100644 0:0     112975 /etc/preloaded-classes
+  F 100644 0:0      38719 /etc/privacy_filter.conf
+  F 100644 0:0       1301 /etc/receiver_filter_policy.xml
+  F 100644 0:0     132385 /etc/recovery-resource.dat
+  D 40755 0:0       4096 /etc/security
+  F 100644 0:0       9643 /etc/system_fonts.xml
+  F 100644 0:0       2535 /etc/system_fonts_cn.xml
+  F 100644 0:0       2416 /etc/system_fonts_ja.xml
+  D 40755 0:0       4096 /etc/terminfo
+  D 40755 0:0       4096 /etc/wifi
+  F 100644 0:0       1234 /etc/xlog-filter-default
+  F 100644 0:0        710 /etc/xlog-filter-tags
+
+--- /lib/hw/lights.mt8127.so (9524 bytes, 23 hits) ---
+  /sys/class/leds/blue/brightness
+  /sys/class/leds/blue/delay_off
+  /sys/class/leds/blue/delay_on
+  /sys/class/leds/blue/trigger
+  /sys/class/leds/button-backlight/brightness
+  /sys/class/leds/green/brightness
+  /sys/class/leds/green/delay_off
+  /sys/class/leds/green/delay_on
+  /sys/class/leds/green/trigger
+  /sys/class/leds/jogball-backlight/brightness
+  /sys/class/leds/keyboard-backlight/brightness
+  /sys/class/leds/lcd-backlight/brightness
+  /sys/class/leds/red/brightness
+  /sys/class/leds/red/delay_off
+  /sys/class/leds/red/delay_on
+  /sys/class/leds/red/trigger
+  BLUE_LED_FILE
+  GREEN_LED_FILE
+  LCD_FILE
+  RED_LED_FILE
+  backlight
+  led_wait_delay
+  set_led_state colorRGB=%08X, onMS=%d, offMS=%d
+
+--- /lib/hw/sensors.mt8127.so (9532 bytes, 8 hits) ---
+  %s: Disable ACCELEROMETR sensor error!
+  %s: Disable MAGNETIC sensor error!
+  %s: Enable ACCELEROMETR sensor error!
+  %s: Enable MAGNETIC sensor error!
+  /dev/hwmsensor
+  /dev/input
+  mCube
+  mc3210 3-axis Accelerometer
+
+--- /lib/hw/memtrack.mt8127.so (9544 bytes, 9 hits) ---
+  %s error to open /sys/kernel/debug/ion/clients/%d: %s
+  %s error to open /sys/kernel/debug/ion/heaps/%s: %s
+  .note.gnu.gold-version
+  /d/ion/clients/
+  /d/ion/clients/%s
+  /d/ion/heaps/%s
+  /sys/kernel/debug/mali/gpu_memory
+  ion_mm_heap
+  mali_memtrack_get_memory
+
+--- /lib/hw/thermal.mt8127.so (17608 bytes, 35 hits) ---
+   get_thermal_policy(): UC=%s Thermal Mitigation=%s value=%d 
+  /sys/class/leds/lcd-backlight/brightness
+  /sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq
+  /sys/devices/system/cpu/cpu%d/cpufreq/scaling_max_freq
+  /sys/devices/system/cpu/cpu%d/cpufreq/scaling_min_freq
+  /sys/devices/system/cpu/cpu%d/online
+  /sys/devices/system/cpu/kernel_max
+  /sys/devices/virtual/thermal
+  /sys/devices/virtual/thermal/cooling_device%d/levels
+  /sys/devices/virtual/thermal/thermal_zone%d/%s
+  /sys/devices/virtual/thermal/thermal_zone%d/add_zones
+  /sys/devices/virtual/thermal/thermal_zone%d/current_trip
+  /sys/devices/virtual/thermal/thermal_zone%d/max_temp
+  /sys/devices/virtual/thermal/thermal_zone%d/subtz%d_a
+  /sys/devices/virtual/thermal/thermal_zone%d/subtz%d_b
+  /sys/devices/virtual/thermal/thermal_zone%d/subtz%d_c
+  /sys/devices/virtual/thermal/thermal_zone%d/temp
+  /sys/devices/virtual/thermal/thermal_zone%d/trip_point_%d_hyst
+  /sys/devices/virtual/thermal/thermal_zone%d/trip_point_%d_temp
+  /sys/devices/virtual/thermal/thermal_zone%d/trip_point_%d_time
+  /sys/devices/virtual/thermal/thermal_zone%d/trip_point_%d_usage
+  Configured thermal policy for thermal_zone%d succesfully
+  Failed to configure thermal policy for thermal_zone%d
+  Lab126 ThermalHAL module
+  THERMAL_MITIGATION::%s::%d::%d::%d
+  change@/devices/virtual/thermal/thermal_zone
+  metrics.thermal-hal
+  open_thermal
+  thermal
+  thermal-hal
+
+--- /lib/libbt-vendor.so (5240 bytes, 18 hits) ---
+  %s: BT_VND_OP_EPILOG
+  %s: BT_VND_OP_FW_CFG
+  %s: BT_VND_OP_GET_LPM_IDLE_TIMEOUT
+  %s: BT_VND_OP_LPM_SET_MODE %d
+  %s: BT_VND_OP_LPM_WAKE_SET_STATE
+  %s: BT_VND_OP_POWER_CTRL %d
+  %s: BT_VND_OP_SCO_CFG
+  %s: BT_VND_OP_USERIAL_CLOSE
+  %s: BT_VND_OP_USERIAL_OPEN
+  [BT]
+  libbluetooth_mtk.so
+  libbt-vendor.so
+  mtk_bt_cleanup
+  mtk_bt_init
+  mtk_bt_op
+  mtk_fw_cfg
+  mtk_prepare_off
+  mtk_sco_cfg
+
+--- /lib/libbluetooth_mtk.so (17564 bytes, 19 hits) ---
+  %s: Get NVRAM ready retry %d
+  %s: Get NVRAM restore ready fails!
+  %s: NVRAM BD address default value
+  %s: NVRAM BD address has valid value
+  %s: Open BT NVRAM fails errno %d
+  %s: Read NVRAM data fails or NVRAM data all zero!!
+  %s: Read NVRAM fails errno %d
+  %s: Unexpected record size %d ap_nvram_btradio_struct %d
+  %s: Write BT NVRAM fails errno %d
+  /dev/stpbt
+  WriteBDAddrToNvram
+  bt_read_nvram
+  libbluetooth_mtk.so
+  libnvram.so
+  mtk_fw_cfg
+  mtk_prepare_off
+  mtk_sco_cfg
+  persist.mtk.wcn.combo.chipid
+  service.nvram_init
+
+--- /lib/hw/camera.mt8127.so (26088 bytes, 127 hits) ---
+  /system/lib/libcam_platform.so
+  CamDeviceManagerBase
+  CamDeviceManagerImp
+  MediaTek Camera Module
+  MtkCam/devicemgr
+  MtkCam/module
+  MtkCam_getProperty
+  MtkCam_setProperty
+  [%s] #devices:%d
+  [%s] + OpenId:%d with version 0x%x - mOpenMap.size:%zu mEnumMap.size:%zu
+  [%s] Bad OpenId:%d - version:0x%x mEnumMap.size:%zu DeviceNum:%d (%s){#%d:%s}
+  [%s] Bad deviceId:%d (%s){#%d:%s}
+  [%s] Busy deviceId:%d; device:%p has already been opend with version:0x%x OpenTimestamp:%lld (%s){#%d:%s}
+  [%s] Cannot open device %d ... (%s){#%d:%s}
+  [%s] Fake orientation:%d instead of %d, facing=%d HalSensorDev=%#x
+  [%s] Stereo 3D Camera found
+  [%s] [0x%02x] orientation(wanted/setup)=(%d/%d) facing:%d metadata:%p DeviceVersion:0x%x
+  [%s] device %d: not found!!! mOpenMap.size:%d index:%d pOpenInfo:%p (%s){#%d:%s}
+  [%s] device %p %p (%s){#%d:%s}
+  [%s] device creation failure (%s){#%d:%s}
+  [%s] device: %s %d
+  [%s] device: %s %d (%s){#%d:%s}
+  [%s] device: %s %d version:0x%x OpenTimestamp:%lld
+  [%s] deviceId:%d device_version:0x%x facing:%d orientation:%d
+  [%s] dlopen: %s error=%s (%s){#%d:%s}
+  [%s] iSensorsList=0x%08X, i4DeviceNum=%d
+  [%s] open count(%d) >= maximum count(%d) (%s){#%d:%s}
+  [%s] pSensorHal == NULL (%s){#%d:%s}
+  _ZN5NSCam19CamDeviceManagerImp16enumDeviceLockedEv
+  _ZN5NSCam19CamDeviceManagerImpC1Ev
+
+--- /lib/libcameracustom.so (5490344 bytes, 8 hits) ---
+  SENSOR_DRVNAME_GC0312_RAW
+  SENSOR_DRVNAME_GC2355_MIPI_RAW_HUAQUAN
+  SENSOR_DRVNAME_SP0A19_RAW
+  SENSOR_DRVNAME_SP2509_MIPI_RAW
+  gc0312mipiraw
+  gc2355mipiraw_huaquan
+  sp0a19raw
+  sp2509mipiraw
+
+--- /bin/6620_launcher (22780 bytes, 42 hits) ---
+          -e.g. /dev/ttyMT1, /dev/ttyMT2, /dev/ttyHS2, etc.
+          -e.g. /etc/firmware
+      -p (MTK WCN Combo chip firmware patch location)
+      -p (MTK WCN soc conssy chip firmware patch location)
+  /dev/stpwmt
+  /dev/ttyMT2
+  /etc/firmware
+  /system/etc/firmware/WMT.cfg
+  Can't set ldisc to N_MTKSTP
+  Invalid stpUartConfig
+  MCU patch folder path: %s
+  MCU patch full path: %s
+  MCU patch name or patch not found, exit.
+  PatchFile:%s
+  ROMv2
+  ROMv2_lm
+  STP Mode is not set, fetching default mode...
+  Stp Mode is not set, common interface use default: SDIO Mode
+  Usage: 6620_launcher -m mode -p patchfolderpath [-d uartdevicenode] [-b baudrate] [-c uartflowcontrol]
+  Usage: consys_launcher -m mode -p patchfolderpath
+  _patch
+  close_stp
+  e.g. 6620_launcher -m 1 -n /etc/firmware/mt6628_patch_hdr.bin
+  e.g. 6620_launcher -m 1 -p /etc/firmware/
+  e.g. 6620_launcher -m 4 -d /dev/ttyMT2 -b 4000000 -n /etc/firmware/mt6628_patch_hdr.bin
+  e.g. 6620_launcher 4 /etc/firmware/mt6628_patch_hdr.bin
+  e.g. consys_launcher -m 3 -p /etc/firmware/
+  fw Ver in patch: 0x%04x
+  gpatchnum = [%d]
+  mt8127
+
+--- /bin/wmt_loader (9444 bytes, 8 hits) ---
+  /dev/wmtdetect
+  /proc/driver/wmt_aee
+  /proc/driver/wmt_dbg
+  /proc/wmt_tm/wmt_tm
+  chown wmt_dbg or wmt_aee fail:%s
+  chown wmt_tm fail:%s
+  do WMT-DETECT module cleanup failed: %d
+  wmt_loader
+
+--- /bin/idme (13600 bytes, 5 hits) ---
+      copy sensorcal Copy sensor calibration data to /data
+  /dev/block/mmcblk0boot1
+  /sys/block/mmcblk0boot1/force_ro
+  Failed to write sensorcal size=%d wrote=%d
+  sensorcal
+
+--- /bin/ext4_resize (9492 bytes, 17 hits) ---
+  /dev/block/platform/mtk-msdc.0/by-name/userdata
+  /system/bin/e2fsck
+  /system/bin/linker
+  /system/bin/resize2fs
+  Couldn't find valid filesystem superblock.
+  Fail to correct filesystem...
+  Partition has been resized,so nothing to do!
+  Resize
+  Resize data partition to %s. Starting...
+  fork system call fail.
+  process system env fail.
+  resize data partition fail. We will run e2fsck -pDf...
+  resize run ok. We will run e2fsck -pDf to fix journal size...
+  resize2fs
+  size for /dev/block/platform/mtk-msdc.0/by-name/data is %lluK.
+  size will (maybe) resize to(after adjust) is %lluK.
+  successful to Resize data partition.
+
+--- /bin/factoryadb.sh ---
+#!/system/bin/sh
+
+if [ -f /data/system/FACTORYMODE ]; then
+    val=`/system/bin/getprop persist.sys.usb.config`
+    hasadb=`echo $val | grep -c adb`
+    if [ $hasadb -ne 1 ]; then
+        if [ "$val" = "none" ]; then
+            setprop persist.sys.usb.config adb
+        else
+            setprop persist.sys.usb.config "${val},adb"
+        fi
+    fi
+fi
+
+
+--- /etc/install-tee2.sh: NOT FOUND ---
+
+=== /system/etc/security & /system/security & /system/local ===
+  F 100750 0:0       4808 /etc/init.fosflags.sh
+  D 40755 0:0       4096 /etc/security/cacerts
+  D 40755 0:0       4096 /etc/security/cacerts-sha1
+  L 120644 0:0         21 /etc/security/cacerts-sha1/02265526.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/024dc131.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/034868d6.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/039c618a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/062cdee6.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/064e0aa9.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/080911ac.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/0810ba98.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/09789157.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/0b759015.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/0c4c9b6c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/106f3e4d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/116bf586.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/128805a3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/157753a5.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/1636090b.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/1874d4aa.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/18856ac4.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/1d3472b9.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/1e09d511.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/1ec4d31a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/201cada0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2251b13a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/244b5494.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2ae6433e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2b349938.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2c543cd1.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2e4eed3c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/2e5ac55d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/349f2832.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3513523f.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/381ce4dd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3b2716e5.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3bde41ac.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3e45d192.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3ee7e181.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/3efd4dc0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/4042bcee.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/40547a79.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/415660c1.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/4304c5e5.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/442adcac.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/480720ec.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/48bec511.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/4a6481c9.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/4bfab552.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/4f316efb.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5273a94c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5443e9e3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/54657681.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5620c4aa.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/56657bde.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/578d5c04.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/57bbd831.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/57bcb2da.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/592c0a9a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5ad8a5d6.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5c44d531.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5cd81ad7.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5f15c80c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/5f267794.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/607986c7.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/6410666e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/653b494a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/65b876bd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/667c66d4.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/6b99d060.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/6cc3c4c3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/6d41d539.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/706f604c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/749e9e03.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/75d1b2ed.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/76cb8f92.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/76faf6c0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/778e3cb0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/790a7190.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/79ad8b43.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/7d0b38bd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/7d5a75e4.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/7f3d5d1d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/812e17de.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8160b96c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/861a399d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8867006a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/88f89ea7.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8b59b1ad.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8cb5ee0f.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8d86cdd1.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/8e52d3cd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9007ae68.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/930ac5d2.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/93bc0acc.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/988a38cb.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/98ec67f0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9af9f759.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9c2e7d30.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9c472bf7.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9c8dfbd4.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9d04f354.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/9d520b32.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/a5fd78f0.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/a760e1bd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/a94d09e5.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ad088e1d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/aee5f10d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b0e59380.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b1159c4c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b13cc6df.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b1b8a7f3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b204d74a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b42ff584.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b66938e9.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b6c5745d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b727005e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/b7a5b843.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ba89ed3b.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/bad35b78.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/bd1910d4.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c01cdfa2.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c089bbbd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c0ff1f52.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c28a8a30.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c47d9980.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c692a373.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c8841d13.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c99398f3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/c9f83a1c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ca6e4ad9.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cb59f961.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cbeee9e2.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cbf06781.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cc450945.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cd58d51e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cd8c0d63.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ce5e74ef.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/cfa1c2ee.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d4dae3dd.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d6325660.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d7e8dc79.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d853d49e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d957f522.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/d9d12c58.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/dd8e9d41.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/de6d66f3.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/def36a68.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e113c810.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e18bfb83.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e2799e36.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e36a6752.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e536d871.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/e8de2f56.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/eacdeb40.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ee64a828.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/eed8c118.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/ef2f636c.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f060240e.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f081611a.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f30dd6ad.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f3377b1b.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f387163d.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f39fc864.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/f90208f7.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/fc5a8f99.0
+  L 120644 0:0         21 /etc/security/cacerts-sha1/fcac10e3.0
+  F 100644 0:0       4767 /etc/security/cacerts/00673b5b.0
+  F 100644 0:0       4919 /etc/security/cacerts/02b73561.0
+  F 100644 0:0       2877 /etc/security/cacerts/04f60c28.0
+  F 100644 0:0       4836 /etc/security/cacerts/052e396b.0
+  F 100644 0:0       5322 /etc/security/cacerts/08aef7bb.0
+  F 100644 0:0       4540 /etc/security/cacerts/0d188d89.0
+  F 100644 0:0       2308 /etc/security/cacerts/0d69c7e1.0
+  F 100644 0:0       4614 /etc/security/cacerts/10531352.0
+  F 100644 0:0       4716 /etc/security/cacerts/111e6273.0
+  F 100644 0:0       5375 /etc/security/cacerts/119afc2e.0
+  F 100644 0:0       4927 /etc/security/cacerts/124bbd54.0
+  F 100644 0:0       4300 /etc/security/cacerts/12d55845.0
+  F 100644 0:0       4765 /etc/security/cacerts/1676090a.0
+  F 100644 0:0       4578 /etc/security/cacerts/17b51fe6.0
+  F 100644 0:0       4890 /etc/security/cacerts/1dac3003.0
+  F 100644 0:0       7088 /etc/security/cacerts/1dcd6f4c.0
+  F 100644 0:0       4923 /etc/security/cacerts/1df5a75f.0
+  F 100644 0:0       4527 /etc/security/cacerts/1e1eab7c.0
+  F 100644 0:0       4332 /etc/security/cacerts/1e8e7201.0
+  F 100644 0:0       8405 /etc/security/cacerts/1eb37bdf.0
+  F 100644 0:0       7076 /etc/security/cacerts/1f58a078.0
+  F 100644 0:0       7060 /etc/security/cacerts/21855f49.0
+  F 100644 0:0       4712 /etc/security/cacerts/219d9499.0
+  F 100644 0:0       4747 /etc/security/cacerts/23f4c490.0
+  F 100644 0:0       2961 /etc/security/cacerts/27af790d.0
+  F 100644 0:0       2642 /etc/security/cacerts/2add47b6.0
+  F 100644 0:0       5189 /etc/security/cacerts/2afc57aa.0
+  F 100644 0:0       7016 /etc/security/cacerts/2d9dafe4.0
+  F 100644 0:0       4729 /etc/security/cacerts/2fa87019.0
+  F 100644 0:0       7304 /etc/security/cacerts/2fb1850a.0
+  F 100644 0:0       4667 /etc/security/cacerts/343eb6cb.0
+  F 100644 0:0       7337 /etc/security/cacerts/35105088.0
+  F 100644 0:0       4628 /etc/security/cacerts/399e7759.0
+  F 100644 0:0       4706 /etc/security/cacerts/3a3b02ce.0
+  F 100644 0:0       4361 /etc/security/cacerts/3ad48a91.0
+  F 100644 0:0       4892 /etc/security/cacerts/3c58f906.0
+  F 100644 0:0       7432 /etc/security/cacerts/3c860d51.0
+  F 100644 0:0       8642 /etc/security/cacerts/3c9a4d3b.0
+  F 100644 0:0       7364 /etc/security/cacerts/3d441de8.0
+  F 100644 0:0       4778 /etc/security/cacerts/3e7271e8.0
+  F 100644 0:0       4997 /etc/security/cacerts/40dc992e.0
+  F 100644 0:0       5512 /etc/security/cacerts/418595b9.0
+  F 100644 0:0       7523 /etc/security/cacerts/450c6e38.0
+  F 100644 0:0       4817 /etc/security/cacerts/455f1b52.0
+  F 100644 0:0       7453 /etc/security/cacerts/48a195d8.0
+  F 100644 0:0       2680 /etc/security/cacerts/4d654d1d.0
+  F 100644 0:0       4445 /etc/security/cacerts/4e18c148.0
+  F 100644 0:0       5106 /etc/security/cacerts/4fbd6bfa.0
+  F 100644 0:0       4731 /etc/security/cacerts/5021a0a2.0
+  F 100644 0:0       7439 /etc/security/cacerts/5046c355.0
+  F 100644 0:0       5165 /etc/security/cacerts/524d9b43.0
+  F 100644 0:0       7076 /etc/security/cacerts/52b525c7.0
+  F 100644 0:0       4959 /etc/security/cacerts/56b8a0b6.0
+  F 100644 0:0       4433 /etc/security/cacerts/57692373.0
+  F 100644 0:0       4827 /etc/security/cacerts/58a44af1.0
+  F 100644 0:0       3647 /etc/security/cacerts/594f1775.0
+  F 100644 0:0       4834 /etc/security/cacerts/5a3f0ff8.0
+  F 100644 0:0       6031 /etc/security/cacerts/5cf9d536.0
+  F 100644 0:0       3491 /etc/security/cacerts/5e4e69e7.0
+  F 100644 0:0       7356 /etc/security/cacerts/5f47b495.0
+  F 100644 0:0       4826 /etc/security/cacerts/60afe812.0
+  F 100644 0:0       7094 /etc/security/cacerts/6187b673.0
+  F 100644 0:0       6979 /etc/security/cacerts/63a2c897.0
+  F 100644 0:0       4793 /etc/security/cacerts/67495436.0
+  F 100644 0:0       4648 /etc/security/cacerts/69105f4f.0
+  F 100644 0:0       3957 /etc/security/cacerts/6e8bf996.0
+  F 100644 0:0       4484 /etc/security/cacerts/6fcc125d.0
+  F 100644 0:0       4270 /etc/security/cacerts/72f369af.0
+  F 100644 0:0       3098 /etc/security/cacerts/72fa7371.0
+  F 100644 0:0       3140 /etc/security/cacerts/74c26bd0.0
+  F 100644 0:0       4891 /etc/security/cacerts/75680d2e.0
+  F 100644 0:0       2657 /etc/security/cacerts/7651b327.0
+  F 100644 0:0       4979 /etc/security/cacerts/76579174.0
+  F 100644 0:0       7233 /etc/security/cacerts/7672ac4b.0
+  F 100644 0:0       4312 /etc/security/cacerts/7999be0d.0
+  F 100644 0:0       5189 /etc/security/cacerts/7a481e66.0
+  F 100644 0:0       2231 /etc/security/cacerts/7a7c655d.0
+  F 100644 0:0       7346 /etc/security/cacerts/7a819ef2.0
+  F 100644 0:0       3003 /etc/security/cacerts/7d3cd826.0
+  F 100644 0:0       4524 /etc/security/cacerts/7d453d8f.0
+  F 100644 0:0       4679 /etc/security/cacerts/81b9768f.0
+  F 100644 0:0       7016 /etc/security/cacerts/82223c44.0
+  F 100644 0:0       4452 /etc/security/cacerts/8470719d.0
+  F 100644 0:0       4634 /etc/security/cacerts/84cba82f.0
+  F 100644 0:0       4571 /etc/security/cacerts/85cde254.0
+  F 100644 0:0       4281 /etc/security/cacerts/86212b19.0
+  F 100644 0:0       7170 /etc/security/cacerts/87753b0d.0
+  F 100644 0:0       4262 /etc/security/cacerts/882de061.0
+  F 100644 0:0       4535 /etc/security/cacerts/895cad1a.0
+  F 100644 0:0       2863 /etc/security/cacerts/89c02a45.0
+  F 100644 0:0       4479 /etc/security/cacerts/8d6437c3.0
+  F 100644 0:0       4819 /etc/security/cacerts/91739615.0
+  F 100644 0:0       8002 /etc/security/cacerts/9339512a.0
+  F 100644 0:0       7064 /etc/security/cacerts/9576d26b.0
+  F 100644 0:0       4511 /etc/security/cacerts/95aff9e3.0
+  F 100644 0:0       4150 /etc/security/cacerts/9685a493.0
+  F 100644 0:0       4405 /etc/security/cacerts/9772ca32.0
+  F 100644 0:0       7537 /etc/security/cacerts/9ab62355.0
+  F 100644 0:0       7223 /etc/security/cacerts/9d6523ce.0
+  F 100644 0:0       4369 /etc/security/cacerts/9dbefe7b.0
+  F 100644 0:0       8390 /etc/security/cacerts/9f533518.0
+  F 100644 0:0       5461 /etc/security/cacerts/a0bc6fbb.0
+  F 100644 0:0       7188 /etc/security/cacerts/a2c66da8.0
+  F 100644 0:0       4814 /etc/security/cacerts/a2df7ad7.0
+  F 100644 0:0       4284 /etc/security/cacerts/a3896b44.0
+  F 100644 0:0       4123 /etc/security/cacerts/a7605362.0
+  F 100644 0:0       2878 /etc/security/cacerts/a7d2cf64.0
+  F 100644 0:0       4333 /etc/security/cacerts/ab5346f4.0
+  F 100644 0:0       6145 /etc/security/cacerts/add67345.0
+  F 100644 0:0       5675 /etc/security/cacerts/aeb67534.0
+  F 100644 0:0       6863 /etc/security/cacerts/b0ed035a.0
+  F 100644 0:0       4368 /etc/security/cacerts/b0f3e76e.0
+  F 100644 0:0       3116 /etc/security/cacerts/b3fb433b.0
+  F 100644 0:0       4355 /etc/security/cacerts/b7db1890.0
+  F 100644 0:0       4566 /etc/security/cacerts/b872f2b4.0
+  F 100644 0:0       7222 /etc/security/cacerts/b936d1c6.0
+  F 100644 0:0       4515 /etc/security/cacerts/bc3f2570.0
+  F 100644 0:0       4576 /etc/security/cacerts/bda4cc84.0
+  F 100644 0:0       4718 /etc/security/cacerts/bdacca6f.0
+  F 100644 0:0       5229 /etc/security/cacerts/bf64f35b.0
+  F 100644 0:0       3275 /etc/security/cacerts/c33a80d4.0
+  F 100644 0:0       4533 /etc/security/cacerts/c3a6a9ad.0
+  F 100644 0:0       2740 /etc/security/cacerts/c491639e.0
+  F 100644 0:0       4386 /etc/security/cacerts/c51c224c.0
+  F 100644 0:0       4524 /etc/security/cacerts/c527e4ab.0
+  F 100644 0:0       4700 /etc/security/cacerts/c7e2a638.0
+  F 100644 0:0       7473 /etc/security/cacerts/c907e29b.0
+  F 100644 0:0       4459 /etc/security/cacerts/c90bc37d.0
+  F 100644 0:0       7717 /etc/security/cacerts/cb156124.0
+  F 100644 0:0       2552 /etc/security/cacerts/ccc52f49.0
+  F 100644 0:0       4591 /etc/security/cacerts/cdaebb72.0
+  F 100644 0:0       4710 /etc/security/cacerts/cf701eeb.0
+  F 100644 0:0       4527 /etc/security/cacerts/d06393bb.0
+  F 100644 0:0       7539 /etc/security/cacerts/d16a5865.0
+  F 100644 0:0       2562 /etc/security/cacerts/d41b5e2a.0
+  F 100644 0:0       7323 /etc/security/cacerts/d4c339cb.0
+  F 100644 0:0       4359 /etc/security/cacerts/d59297b8.0
+  F 100644 0:0       4947 /etc/security/cacerts/d64f06f3.0
+  F 100644 0:0       4961 /etc/security/cacerts/d66b55d9.0
+  F 100644 0:0       4957 /etc/security/cacerts/d7746a63.0
+  F 100644 0:0       6999 /etc/security/cacerts/dbc54cab.0
+  F 100644 0:0       3226 /etc/security/cacerts/ddc328ff.0
+  F 100644 0:0       4821 /etc/security/cacerts/e268a4c5.0
+  F 100644 0:0       7076 /etc/security/cacerts/e442e424.0
+  F 100644 0:0       4285 /etc/security/cacerts/e48193cf.0
+  F 100644 0:0       7519 /etc/security/cacerts/e60bf0c0.0
+  F 100644 0:0       7162 /etc/security/cacerts/e775ed2d.0
+  F 100644 0:0       3110 /etc/security/cacerts/e7b8d656.0
+  F 100644 0:0       4860 /etc/security/cacerts/e8651083.0
+  F 100644 0:0       7431 /etc/security/cacerts/ea169617.0
+  F 100644 0:0       4270 /etc/security/cacerts/eb375c3e.0
+  F 100644 0:0       2723 /etc/security/cacerts/ed39abd0.0
+  F 100644 0:0       4764 /etc/security/cacerts/ed524cf5.0
+  F 100644 0:0       5441 /etc/security/cacerts/ee7cd6fb.0
+  F 100644 0:0       4702 /etc/security/cacerts/f58a60fe.0
+  F 100644 0:0       7038 /etc/security/cacerts/f61bff45.0
+  F 100644 0:0       7536 /etc/security/cacerts/f80cc7f6.0
+  F 100644 0:0       4603 /etc/security/cacerts/fac084d7.0
+  F 100644 0:0       5219 /etc/security/cacerts/facacbc6.0
+  F 100644 0:0       5940 /etc/security/cacerts/fb126c6d.0
+  F 100644 0:0       7022 /etc/security/cacerts/fb5fa911.0
+  F 100644 0:0       4294 /etc/security/cacerts/fd08c599.0
+  F 100644 0:0       4692 /etc/security/cacerts/fde84897.0
+  F 100644 0:0       5136 /etc/security/cacerts/ff783690.0
+  F 100644 0:0      11869 /etc/security/mac_permissions.xml
+  F 100644 0:0       1233 /etc/security/otacerts.zip
+  D 40755 0:0       4096 /security/crl
+  F 100644 0:0     179083 /security/crl/crlset_default
+
+=== CAMERA/SENSOR/GPS/HW IN /etc/permissions/tablet_core_hardware.xml ===
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2010 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+  
+          http://www.apache.org/licenses/LICENSE-2.0
+  
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<!-- These are the hardware components that all handheld devices
+     must include. Devices with optional hardware must also include extra
+     hardware files, per the comments below.
+
+     Handheld devices include phones, mobile Internet devices (MIDs),
+     Personal Media Players (PMPs), small tablets (7" or less), and similar
+     devices.
+-->
+<permissions>
+    <feature name="android.hardware.location" />
+    <feature name="android.hardware.sensor.accelerometer" />
+    <feature name="android.hardware.bluetooth" />
+    <feature name="android.hardware.touchscreen" />
+    <feature name="android.hardware.touchscreen.multitouch" />
+    <feature name="android.hardware.touchscreen.multitouch.distinct" />
+    <feature name="android.hardware.microphone" />
+    <feature name="android.hardware.screen.portrait" />
+    <feature name="android.hardware.screen.landscape" />
+    <!-- Feature to specify if the device supports adding device admins. -->
+    <feature name="android.software.device_admin" />
+    <!-- devices with GPS must include android.hardware.location.gps.xml -->
+    <!-- devices with a rear-facing camera must include one of these as appropriate:
+         android.hardware.camera.xml or 
+         android.hardware.camera.autofocus.xml or 
+         android.hardware.camera.autofocus-flash.xml -->
+    <!-- devices with a front facing camera must include
+         android.hardware.camera.front.xml -->
+    <!-- devices with WiFi must also include android.hardware.wifi.xml -->
+    <!-- devices with an ambient light sensor must also include
+         android.hardware.sensor.light.xml -->
+    <!-- devices with a proximity sensor must also include
+         android.hardware.sensor.proximity.xml -->
+    <!-- devices with a barometer must also include
+         android.hardware.sensor.barometer.xml -->
+    <!-- devices with a gyroscope must also include
+         android.hardware.sensor.gyroscope.xml -->
+    <!-- GSM phones must also include android.hardware.telephony.gsm.xml -->
+    <!-- CDMA phones must also include android.hardware.telephony.cdma.xml -->
+</permissions>
+
+
+=== /etc/permissions/android.hardware.camera*.xml & sensor*.xml ===
+--- android.hardware.camera.xml ---
+  <!-- This is the standard set of features for an camera. -->
+  <feature name="android.hardware.camera" />
+  <feature name="android.hardware.camera.front" />
+  <feature name="android.hardware.camera.any" />
+--- android.hardware.sensor.accelerometer.xml ---
+  <feature name="android.hardware.sensor.accelerometer" />
+--- android.hardware.sensor.light.xml ---
+--- android.hardware.telephony.gsm.xml ---
+  <!-- This is the standard set of telephony features for a GSM phone. -->
+--- android.hardware.ethernet.xml ---
+  <!-- This is the standard feature indicating that the device includes ethernet. -->
+  <feature name="android.hardware.ethernet" />
+
+=== /system/media ===
+  D 40755 0:0       4096 /media/audio
+  D 40755 0:0       4096 /media/audio/alarms
+  F 100644 0:0      16130 /media/audio/alarms/Alarm_Beep_01.ogg
+  F 100644 0:0       5898 /media/audio/alarms/Alarm_Beep_02.ogg
+  F 100644 0:0      21153 /media/audio/alarms/Alarm_Beep_03.ogg
+  F 100644 0:0      11368 /media/audio/alarms/Alarm_Buzzer.ogg
+  F 100644 0:0      27052 /media/audio/alarms/Alarm_Classic.ogg
+  F 100644 0:0      11160 /media/audio/alarms/Alarm_Rooster_02.ogg
+  F 100644 0:0     117225 /media/audio/alarms/Argon.ogg
+  F 100644 0:0      51499 /media/audio/alarms/Barium.ogg
+  F 100644 0:0      97611 /media/audio/alarms/Carbon.ogg
+  F 100644 0:0     117227 /media/audio/alarms/Fermium.ogg
+  F 100644 0:0     147067 /media/audio/alarms/Helium.ogg
+  F 100644 0:0     103196 /media/audio/alarms/Krypton.ogg
+  F 100644 0:0     176788 /media/audio/alarms/Neon.ogg
+  F 100644 0:0      97614 /media/audio/alarms/Neptunium.ogg
+  F 100644 0:0     176792 /media/audio/alarms/Nobelium.ogg
+  F 100644 0:0      42488 /media/audio/alarms/Osmium.ogg
+  F 100644 0:0      27025 /media/audio/alarms/Oxygen.ogg
+  F 100644 0:0     112676 /media/audio/alarms/Platinum.ogg
+  F 100644 0:0     103252 /media/audio/alarms/Plutonium.ogg
+  F 100644 0:0     112678 /media/audio/alarms/Promethium.ogg
+  F 100644 0:0      47812 /media/audio/alarms/Scandium.ogg
+  D 40755 0:0       4096 /media/audio/notifications
+  F 100644 0:0      69880 /media/audio/notifications/Accent.ogg
+  F 100644 0:0      82039 /media/audio/notifications/Beacon.ogg
+  F 100644 0:0      85685 /media/audio/notifications/Climb.ogg
+  F 100644 0:0      66349 /media/audio/notifications/Doodle.ogg
+  F 100644 0:0      36539 /media/audio/notifications/Down.ogg
+  F 100644 0:0      95415 /media/audio/notifications/Echo.ogg
+  F 100644 0:0      90706 /media/audio/notifications/Emerald.ogg
+  F 100644 0:0      35483 /media/audio/notifications/Gravity.ogg
+  F 100644 0:0      71302 /media/audio/notifications/Nudge.ogg
+  F 100644 0:0     103882 /media/audio/notifications/Phoenix.ogg
+  F 100644 0:0      75064 /media/audio/notifications/Reflection.ogg
+  F 100644 0:0      74623 /media/audio/notifications/Shimmer.ogg
+  F 100644 0:0      85858 /media/audio/notifications/Swift.ogg
+  F 100644 0:0      54465 /media/audio/notifications/Tap.ogg
+  F 100644 0:0      71337 /media/audio/notifications/Twelve.ogg
+  F 100644 0:0      64235 /media/audio/notifications/Up.ogg
+  F 100644 0:0      24435 /media/audio/notifications/Verso.ogg
+  F 100644 0:0      97528 /media/audio/notifications/Volt.ogg
+  D 40755 0:0       4096 /media/audio/ui
+  F 100644 0:0       6327 /media/audio/ui/Dock.ogg
+  F 100644 0:0       5136 /media/audio/ui/Effect_Tick.ogg
+  F 100644 0:0       5832 /media/audio/ui/KeypressDelete.ogg
+  F 100644 0:0       9847 /media/audio/ui/KeypressInvalid.ogg
+  F 100644 0:0       6246 /media/audio/ui/KeypressReturn.ogg
+  F 100644 0:0       5952 /media/audio/ui/KeypressSpacebar.ogg
+  F 100644 0:0       5837 /media/audio/ui/KeypressStandard.ogg
+  F 100644 0:0       8308 /media/audio/ui/Lock.ogg
+  F 100644 0:0      12401 /media/audio/ui/LowBattery.ogg
+  F 100644 0:0       8240 /media/audio/ui/Undock.ogg
+  F 100644 0:0       7853 /media/audio/ui/Unlock.ogg
+  F 100644 0:0       6483 /media/audio/ui/VideoRecord.ogg
+  F 100644 0:0      12025 /media/audio/ui/WirelessChargingStarted.ogg
+  F 100644 0:0       5951 /media/audio/ui/camera_click.ogg
+  F 100644 0:0       9376 /media/audio/ui/camera_focus.ogg

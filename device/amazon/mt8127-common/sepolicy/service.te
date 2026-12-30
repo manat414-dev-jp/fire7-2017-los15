@@ -1,0 +1,6 @@
+# Service manager types for Amazon MT8127 legacy Binder services
+type pq_service, service_manager_type;
+type aal_service, service_manager_type;
+type guiext_server_service, service_manager_type;
+type nvram_agent_service, service_manager_type;
+type mtk_codec_service, service_manager_type;

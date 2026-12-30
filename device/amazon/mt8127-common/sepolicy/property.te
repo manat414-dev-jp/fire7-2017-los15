@@ -1,0 +1,9 @@
+# Property types for Amazon MT8127 (LOS 15.1 non-Treble)
+type wmt_prop, property_type, mtk_property_type;
+type nvram_prop, property_type, mtk_property_type;
+type pq_conf_prop, property_type, mtk_property_type;
+type audiohal_prop, property_type, mtk_property_type;
+type mtk_wifi_prop, property_type, mtk_property_type;
+type amzn_drm_prop, property_type, mtk_property_type;
+type sys_rpmb_ready_prop, property_type;
+type mtk_sec_enable_prop, property_type;

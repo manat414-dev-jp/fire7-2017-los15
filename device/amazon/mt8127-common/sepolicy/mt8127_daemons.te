@@ -1,0 +1,122 @@
+# Daemon domains for MT8127 / Fire OS 55.6.5.9 binaries started by init.mt8127.rc.
+# Non-Treble LOS 15.1: exec types use exec_type, file_type (NOT vendor_file_type).
+# TODO: Tighten individual allow rules using dmesg/logcat avc denials on first LOS 15.1 boot.
+
+type wmt_loader, domain;
+type wmt_loader_exec, exec_type, file_type;
+init_daemon_domain(wmt_loader)
+allow wmt_loader wmtdetect_device:chr_file rw_file_perms;
+allow wmt_loader stpwmt_device:chr_file rw_file_perms;
+set_prop(wmt_loader, wmt_prop)
+
+type conn_launcher, domain;
+type conn_launcher_exec, exec_type, file_type;
+init_daemon_domain(conn_launcher)
+allow conn_launcher stpwmt_device:chr_file rw_file_perms;
+allow conn_launcher wmtWifi_device:chr_file rw_file_perms;
+allow conn_launcher proc_wmt:file rw_file_perms;
+set_prop(conn_launcher, wmt_prop)
+
+type nvram_daemon, domain;
+type nvram_daemon_exec, exec_type, file_type;
+init_daemon_domain(nvram_daemon)
+allow nvram_daemon nvdata_file:dir create_dir_perms;
+allow nvram_daemon nvdata_file:file create_file_perms;
+set_prop(nvram_daemon, nvram_prop)
+
+type nvram_agent_binder, domain;
+type nvram_agent_binder_exec, exec_type, file_type;
+init_daemon_domain(nvram_agent_binder)
+allow nvram_agent_binder nvram_agent_service:service_manager add;
+allow nvram_agent_binder nvdata_file:dir create_dir_perms;
+allow nvram_agent_binder nvdata_file:file create_file_perms;
+binder_use(nvram_agent_binder)
+
+type kisd, domain;
+type kisd_exec, exec_type, file_type;
+init_daemon_domain(kisd)
+allow kisd tee_device:chr_file rw_file_perms;
+allow kisd key_provisioning_data_file:dir create_dir_perms;
+allow kisd key_provisioning_data_file:file create_file_perms;
+
+type rpmb_svc, domain;
+type rpmb_svc_exec, exec_type, file_type;
+init_daemon_domain(rpmb_svc)
+allow rpmb_svc tee_device:chr_file rw_file_perms;
+allow rpmb_svc mmc_device:blk_file rw_file_perms;
+set_prop(rpmb_svc, sys_rpmb_ready_prop)
+
+type amzn_drmprov, domain;
+type amzn_drmprov_exec, exec_type, file_type;
+init_daemon_domain(amzn_drmprov)
+allow amzn_drmprov tee_device:chr_file rw_file_perms;
+set_prop(amzn_drmprov, amzn_drm_prop)
+
+type idme, domain;
+type idme_exec, exec_type, file_type;
+init_daemon_domain(idme)
+allow idme mmc_device:blk_file r_file_perms;
+
+type gsensor_cali, domain;
+type gsensor_cali_exec, exec_type, file_type;
+init_daemon_domain(gsensor_cali)
+allow gsensor_cali gsensor_device:chr_file rw_file_perms;
+allow gsensor_cali hwmsensor_device:chr_file rw_file_perms;
+
+type battery_lifetime_data, domain;
+type battery_lifetime_data_exec, exec_type, file_type;
+init_daemon_domain(battery_lifetime_data)
+
+type thermal_manager, domain;
+type thermal_manager_exec, exec_type, file_type;
+init_daemon_domain(thermal_manager)
+allow thermal_manager proc_thermal:dir r_dir_perms;
+allow thermal_manager proc_thermal:file rw_file_perms;
+allow thermal_manager proc_mtktz:dir r_dir_perms;
+allow thermal_manager proc_mtktz:file rw_file_perms;
+allow thermal_manager proc_mtkcooler:dir r_dir_perms;
+allow thermal_manager proc_mtkcooler:file rw_file_perms;
+allow thermal_manager thermal_manager_data_file:dir create_dir_perms;
+allow thermal_manager thermal_manager_data_file:file create_file_perms;
+
+type thermald, domain;
+type thermald_exec, exec_type, file_type;
+init_daemon_domain(thermald)
+allow thermald proc_thermal:dir r_dir_perms;
+allow thermald proc_thermal:file rw_file_perms;
+
+type aal, domain;
+type aal_exec, exec_type, file_type;
+init_daemon_domain(aal)
+allow aal aal_service:service_manager add;
+allow aal graphics_device:chr_file rw_file_perms;
+binder_use(aal)
+
+type pq, domain;
+type pq_exec, exec_type, file_type;
+init_daemon_domain(pq)
+allow pq pq_service:service_manager add;
+allow pq graphics_device:chr_file rw_file_perms;
+set_prop(pq, pq_conf_prop)
+binder_use(pq)
+
+type guiext_server, domain;
+type guiext_server_exec, exec_type, file_type;
+init_daemon_domain(guiext_server)
+allow guiext_server guiext_server_service:service_manager add;
+allow guiext_server graphics_device:chr_file rw_file_perms;
+binder_use(guiext_server)
+
+type kpoc_charger, domain;
+type kpoc_charger_exec, exec_type, file_type;
+init_daemon_domain(kpoc_charger)
+allow kpoc_charger graphics_device:chr_file rw_file_perms;
+
+type enableswap, domain;
+type enableswap_exec, exec_type, file_type;
+init_daemon_domain(enableswap)
+allow enableswap enableswap_exec:file r_file_perms;
+allow enableswap shell_exec:file rx_file_perms;
+allow enableswap toolbox_exec:file rx_file_perms;
+allow enableswap swap_block_device:blk_file rw_file_perms;
+# TODO: Verify explicit seclabel transition and sysfs zram0 write perms under LOS 15.1 sepolicy.

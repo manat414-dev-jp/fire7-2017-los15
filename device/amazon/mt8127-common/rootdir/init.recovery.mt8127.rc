@@ -1,0 +1,14 @@
+# Recovery init script for Amazon MT8127 (LineageOS 15.1 / TWRP)
+# Note: Stock init.recovery.mt8127.rc clears /sys/block/mmcblk0boot0/force_ro for
+# preloader updates. Kept commented out for safety against accidental preloader writes.
+
+on fs
+    # write /sys/block/mmcblk0boot0/force_ro 0
+    chmod 0664 /sys/class/leds/lcd-backlight/brightness
+    chown system system /sys/class/leds/lcd-backlight/brightness
+
+on boot
+    write /sys/class/android_usb/android0/iManufacturer ${ro.product.manufacturer}
+    write /sys/class/android_usb/android0/iProduct "Fire"
+    write /sys/class/android_usb/android0/idVendor ${ro.usb.vid}
+    write /sys/class/android_usb/android0/idProduct ${ro.usb.pid.adb}

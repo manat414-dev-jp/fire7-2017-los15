@@ -1,0 +1,32 @@
+# Device types for Amazon MT8127 (Fire OS 55.6.5.9 / austin, non-Treble LOS 15.1)
+# Removed stale modem/CCCI/fingerprint/NFC/IR/GPS-UART device types.
+
+# Connectivity (MT6627 / CONSYS_8127)
+type stpbt_device, dev_type;
+type stpwmt_device, dev_type;
+type wmtWifi_device, dev_type;
+type wmtdetect_device, dev_type;
+type btif_device, dev_type;
+type fm_device, dev_type;
+
+# Graphics / Media / Sensors
+type gpu_device, dev_type;
+type graphics_device, dev_type;
+type hwmsensor_device, dev_type;
+type gsensor_device, dev_type;
+type accdet_device, dev_type;
+type devmap_device, dev_type;
+type Vcodec_device, dev_type;
+type M4U_device_device, dev_type;
+type mtk_smi_device, dev_type;
+type dvt_adc_device, dev_type;
+
+# TEE / Security
+type tee_device, dev_type;
+
+# Block devices
+type proinfo_device, dev_type;
+type logo_block_device, dev_type;
+type uboot_block_device, dev_type;
+type tee_block_device, dev_type;
+type mmc_device, dev_type;

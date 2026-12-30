@@ -1,0 +1,2 @@
+# Common SELinux attributes for Amazon MT8127 (LOS 15.1 / BOARD_SEPOLICY_VERS 27.0)
+attribute mtk_property_type;

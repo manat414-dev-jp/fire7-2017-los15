@@ -1,0 +1,14 @@
+# Device-specific properties for Amazon Fire 7 (7th Gen, 2017 / austin)
+# Grounded in Fire OS 55.6.5.9 /system/build.prop.
+
+# Display (600x1024 portrait MIPI DSI, rotation 0)
+ro.sf.lcd_density=160
+ro.sf.hwrotation=0
+persist.panel.orientation=0
+
+# SmartVolume austin calibration directory (non-Treble /system/vendor)
+ro.smartvolume.config=/system/vendor/smartvolume/austin/
+ro.config.notification_sound=Verso.ogg
+
+# Recovery ADB root convenience (keep 0 in strict user builds if desired)
+service.adb.root=1

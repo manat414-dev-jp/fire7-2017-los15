@@ -1,0 +1,371 @@
+
+=== /lib/modules/ (1) ===
+  F 100644 0:0     295704 /lib/modules/ufsd.ko
+
+=== /lib/hw/ (25) ===
+  F 100644 0:0      13460 /lib/hw/amzn_dha.mt8127.so
+  F 100644 0:0      18624 /lib/hw/amzn_drmprov.mt8127.so
+  F 100644 0:0      13556 /lib/hw/audio.a2dp.default.so
+  F 100644 0:0       5316 /lib/hw/audio.primary.default.so
+  F 100644 0:0     683792 /lib/hw/audio.primary.mt8127.so
+  F 100644 0:0      21860 /lib/hw/audio.r_submix.default.so
+  F 100644 0:0      25928 /lib/hw/audio.sco.default.so
+  F 100644 0:0      17672 /lib/hw/audio.usb.default.so
+  F 100644 0:0      87472 /lib/hw/audio_policy.default.so
+  F 100644 0:0       5316 /lib/hw/audio_policy.stub.so
+  F 100644 0:0    1379016 /lib/hw/bluetooth.default.so
+  F 100644 0:0      26088 /lib/hw/camera.mt8127.so
+  F 100644 0:0       9756 /lib/hw/gralloc.default.so
+  F 100644 0:0      25864 /lib/hw/gralloc.mt8127.so
+  F 100644 0:0      79288 /lib/hw/hwcomposer.mt8127.so
+  F 100644 0:0       5316 /lib/hw/keystore.default.so
+  F 100644 0:0      17612 /lib/hw/keystore.mt8127.so
+  F 100644 0:0       9524 /lib/hw/lights.mt8127.so
+  F 100644 0:0       5320 /lib/hw/local_time.default.so
+  F 100644 0:0       9544 /lib/hw/memtrack.mt8127.so
+  F 100644 0:0       5316 /lib/hw/perfboost.default.so
+  F 100644 0:0       5324 /lib/hw/power.default.so
+  F 100644 0:0       9532 /lib/hw/sensors.mt8127.so
+  F 100644 0:0      17608 /lib/hw/thermal.mt8127.so
+  F 100644 0:0       5320 /lib/hw/vibrator.default.so
+
+=== /lib/egl/ (4) ===
+  F 100644 0:0         76 /lib/egl/egl.cfg
+  F 100644 0:0      13352 /lib/egl/libEGL_mali.so
+  F 100644 0:0      25648 /lib/egl/libGLESv1_CM_mali.so
+  F 100644 0:0      25644 /lib/egl/libGLESv2_mali.so
+
+=== /vendor/ (106) ===
+  D 40755 0:2000       4096 /vendor/data
+  F 100644 0:0       4270 /vendor/data/amz.rsa
+  D 40755 0:2000       4096 /vendor/data/images
+  F 100644 0:0       3980 /vendor/data/images/com.amazon.ags.app.png
+  F 100644 0:0       3535 /vendor/data/images/com.amazon.avod.png
+  F 100644 0:0       1306 /vendor/data/images/com.amazon.calculator.png
+  F 100644 0:0       5010 /vendor/data/images/com.amazon.camera.png
+  F 100644 0:0       7717 /vendor/data/images/com.amazon.cloud9.png
+  F 100644 0:0       4762 /vendor/data/images/com.amazon.csapp.png
+  F 100644 0:0       2537 /vendor/data/images/com.amazon.dee.app.png
+  F 100644 0:0       6082 /vendor/data/images/com.amazon.edu.dialog.png
+  F 100644 0:0       5228 /vendor/data/images/com.amazon.geo.client.maps.png
+  F 100644 0:0       3694 /vendor/data/images/com.amazon.kindle.kso.png
+  F 100644 0:0       2760 /vendor/data/images/com.amazon.kindle.personal_video.png
+  F 100644 0:0      12140 /vendor/data/images/com.amazon.mp3.png
+  F 100644 0:0       3189 /vendor/data/images/com.amazon.mw.png
+  F 100644 0:0       4159 /vendor/data/images/com.amazon.photos.importer.png
+  F 100644 0:0       6499 /vendor/data/images/com.amazon.tahoe_com.amazon.tahoe.ui.activities.ProfilePickerActivity.png
+  F 100644 0:0       6873 /vendor/data/images/com.amazon.tahoe_com.amazon.tahoe.ui.activities.ProfilePickerUkActivity.png
+  F 100644 0:0       3518 /vendor/data/images/com.amazon.venezia.png
+  F 100644 0:0       2505 /vendor/data/images/com.amazon.weather.png
+  F 100644 0:0       3930 /vendor/data/images/com.amazon.windowshop.png
+  F 100644 0:0       3055 /vendor/data/images/com.amazon.zico.png
+  F 100644 0:0       1346 /vendor/data/images/com.android.calendar.png
+  F 100644 0:0       4177 /vendor/data/images/com.android.contacts.png
+  F 100644 0:0       4349 /vendor/data/images/com.android.deskclock.png
+  F 100644 0:0       3288 /vendor/data/images/com.android.email.png
+  F 100644 0:0       4488 /vendor/data/images/com.android.settings.png
+  F 100644 0:0       3650 /vendor/data/images/com.audible.application.kindle.png
+  F 100644 0:0       4114 /vendor/data/images/com.goodreads.kindle.png
+  F 100644 0:0       3980 /vendor/data/images/tall_com.amazon.ags.app.png
+  F 100644 0:0       3535 /vendor/data/images/tall_com.amazon.avod.png
+  F 100644 0:0       1306 /vendor/data/images/tall_com.amazon.calculator.png
+  F 100644 0:0       5010 /vendor/data/images/tall_com.amazon.camera.png
+  F 100644 0:0       7717 /vendor/data/images/tall_com.amazon.cloud9.png
+  F 100644 0:0       4762 /vendor/data/images/tall_com.amazon.csapp.png
+  F 100644 0:0       2537 /vendor/data/images/tall_com.amazon.dee.app.png
+  F 100644 0:0       6082 /vendor/data/images/tall_com.amazon.edu.dialog.png
+  F 100644 0:0       5228 /vendor/data/images/tall_com.amazon.geo.client.maps.png
+  F 100644 0:0       3694 /vendor/data/images/tall_com.amazon.kindle.kso.png
+  F 100644 0:0       2760 /vendor/data/images/tall_com.amazon.kindle.personal_video.png
+  F 100644 0:0      12140 /vendor/data/images/tall_com.amazon.mp3.png
+  F 100644 0:0       3189 /vendor/data/images/tall_com.amazon.mw.png
+  F 100644 0:0       4159 /vendor/data/images/tall_com.amazon.photos.importer.png
+  F 100644 0:0       6499 /vendor/data/images/tall_com.amazon.tahoe_com.amazon.tahoe.ui.activities.ProfilePickerActivity.png
+  F 100644 0:0       6873 /vendor/data/images/tall_com.amazon.tahoe_com.amazon.tahoe.ui.activities.ProfilePickerUkActivity.png
+  F 100644 0:0       3518 /vendor/data/images/tall_com.amazon.venezia.png
+  F 100644 0:0       2505 /vendor/data/images/tall_com.amazon.weather.png
+  F 100644 0:0       3930 /vendor/data/images/tall_com.amazon.windowshop.png
+  F 100644 0:0       3055 /vendor/data/images/tall_com.amazon.zico.png
+  F 100644 0:0       1346 /vendor/data/images/tall_com.android.calendar.png
+  F 100644 0:0       4177 /vendor/data/images/tall_com.android.contacts.png
+  F 100644 0:0       4349 /vendor/data/images/tall_com.android.deskclock.png
+  F 100644 0:0       3288 /vendor/data/images/tall_com.android.email.png
+  F 100644 0:0       4488 /vendor/data/images/tall_com.android.settings.png
+  F 100644 0:0       3650 /vendor/data/images/tall_com.audible.application.kindle.png
+  F 100644 0:0       4114 /vendor/data/images/tall_com.goodreads.kindle.png
+  F 100644 0:0       1580 /vendor/data/tl1.rsa
+  F 100644 0:0      75659 /vendor/data/trapz_scripts.tar.gz
+  D 40755 0:2000       4096 /vendor/data/trapz_xml
+  F 100644 0:0      16474 /vendor/data/trapz_xml/1.txt
+  F 100644 0:0        126 /vendor/data/trapz_xml/2.txt
+  F 100644 0:0       6617 /vendor/data/trapz_xml/3.txt
+  F 100644 0:0          9 /vendor/data/trapz_xml/4.txt
+  D 40755 0:2000       4096 /vendor/data/ttp
+  F 100644 0:0        977 /vendor/data/ttp/facebook-orca.rsa
+  F 100644 0:0        948 /vendor/data/ttp/qq.rsa
+  F 100644 0:0       1261 /vendor/data/ttp/skype-phoenix.rsa
+  F 100644 0:0       1261 /vendor/data/ttp/skype-raider.rsa
+  F 100644 0:0        820 /vendor/data/ttp/tecla-2013.rsa
+  F 100644 0:0       1260 /vendor/data/ttp/tecla-2014.rsa
+  F 100644 0:0       1329 /vendor/data/ttp/viber-voip.rsa
+  D 40755 0:2000       4096 /vendor/etc
+  D 40755 0:2000       4096 /vendor/etc/audio-algorithms
+  F 100644 0:0       9462 /vendor/etc/audio-algorithms/AFE.cfg
+  F 100644 0:0      48239 /vendor/etc/audio-algorithms/EQ_2048.cfg
+  F 100644 0:0       2854 /vendor/etc/audio-algorithms/MBCL.cfg
+  F 100644 0:0      12547 /vendor/etc/audio-algorithms/coefs_FilterBank.cfg
+  F 100644 0:0       6308 /vendor/etc/audio_effects.conf
+  F 100644 0:0       5330 /vendor/etc/audio_policy.conf
+  D 40755 0:2000       4096 /vendor/lib
+  D 40755 0:2000       4096 /vendor/lib/drm
+  F 100644 0:0      50432 /vendor/lib/drm/libdrmwvmplugin.so
+  F 100644 0:0    2533124 /vendor/lib/libWVStreamControlAPI_L3.so
+  F 100644 0:0      87268 /vendor/lib/libwvdrm_L3.so
+  F 100644 0:0      38128 /vendor/lib/libwvm.so
+  D 40755 0:2000       4096 /vendor/lib/mediadrm
+  F 100644 0:0      29924 /vendor/lib/mediadrm/libdrmclearkeyplugin.so
+  F 100644 0:0      29816 /vendor/lib/mediadrm/libmockdrmcryptoplugin.so
+  F 100644 0:0      71048 /vendor/lib/mediadrm/libplayreadydrmplugin.so
+  F 100644 0:0    5537660 /vendor/lib/mediadrm/libwvdrmengine.so
+  D 40755 0:2000       4096 /vendor/smartvolume
+  D 40755 0:2000       4096 /vendor/smartvolume/austin
+  F 100644 0:0       1100 /vendor/smartvolume/austin/anlg_dock_headset.csv
+  F 100644 0:0       1100 /vendor/smartvolume/austin/aux_digital.csv
+  F 100644 0:0       1047 /vendor/smartvolume/austin/bt_a2dp.csv
+  F 100644 0:0       1047 /vendor/smartvolume/austin/bt_a2dp_headphones.csv
+  F 100644 0:0       1047 /vendor/smartvolume/austin/bt_a2dp_speaker.csv
+  F 100644 0:0       1028 /vendor/smartvolume/austin/bt_sco.csv
+  F 100644 0:0       1028 /vendor/smartvolume/austin/bt_sco_carkit.csv
+  F 100644 0:0       1028 /vendor/smartvolume/austin/bt_sco_headset.csv
+  F 100644 0:0       1028 /vendor/smartvolume/austin/default.csv
+  F 100644 0:0       1100 /vendor/smartvolume/austin/dgtl_dock_headeset.csv
+  F 100644 0:0       1068 /vendor/smartvolume/austin/speaker.csv
+  F 100644 0:0       1087 /vendor/smartvolume/austin/wired_headphone.csv
+  F 100644 0:0       1087 /vendor/smartvolume/austin/wired_headset.csv
+
+=== /etc/firmware/ (4) ===
+  F 100644 0:0      81044 /etc/firmware/ROMv2_patch_1_0_hdr.bin
+  F 100644 0:0      45708 /etc/firmware/ROMv2_patch_1_1_hdr.bin
+  F 100644 0:0     320720 /etc/firmware/WIFI_RAM_CODE_8127
+  F 100644 0:0         80 /etc/firmware/WMT_SOC.cfg
+
+=== /lib/drm/ (2) ===
+  F 100644 0:0      66932 /lib/drm/libdrmplayreadyplugin.so
+  F 100644 0:0      50700 /lib/drm/libfwdlockengine.so
+
+=== /lib/mediadrm/ (0) ===
+
+=== /lib/soundfx/ (8) ===
+  F 100644 0:0      21604 /lib/soundfx/libaudiofx.so
+  F 100644 0:0      13568 /lib/soundfx/libaudiopreprocessing.so
+  F 100644 0:0      59220 /lib/soundfx/libbundlewrapper.so
+  F 100644 0:0       9372 /lib/soundfx/libdownmix.so
+  F 100644 0:0       5268 /lib/soundfx/libeffectproxy.so
+  F 100644 0:0       9364 /lib/soundfx/libldnhncr.so
+  F 100644 0:0      25804 /lib/soundfx/libreverbwrapper.so
+  F 100644 0:0       9316 /lib/soundfx/libvisualizer.so
+
+=== /usr/keylayout/ (54) ===
+  F 100644 0:0        144 /usr/keylayout/ACCDET.kl
+  F 100644 0:0        811 /usr/keylayout/AVRCP.kl
+  F 100644 0:0       9229 /usr/keylayout/Generic.kl
+  F 100644 0:0        737 /usr/keylayout/Vendor_0079_Product_0011.kl
+  F 100644 0:0       2356 /usr/keylayout/Vendor_0171_Product_040b.kl
+  F 100644 0:0       2376 /usr/keylayout/Vendor_0171_Product_040c.kl
+  F 100644 0:0        516 /usr/keylayout/Vendor_0171_Product_0413.kl
+  F 100644 0:0       1262 /usr/keylayout/Vendor_0171_Product_0419.kl
+  F 100644 0:0       1277 /usr/keylayout/Vendor_045e_Product_028e.kl
+  F 100644 0:0       1291 /usr/keylayout/Vendor_045e_Product_0291.kl
+  F 100644 0:0       1988 /usr/keylayout/Vendor_045e_Product_0719.kl
+  F 100644 0:0       1416 /usr/keylayout/Vendor_046d_Product_b501.kl
+  F 100644 0:0       1027 /usr/keylayout/Vendor_046d_Product_c216.kl
+  F 100644 0:0        943 /usr/keylayout/Vendor_046d_Product_c219.kl
+  F 100644 0:0        925 /usr/keylayout/Vendor_046d_Product_c21d.kl
+  F 100644 0:0       1997 /usr/keylayout/Vendor_046d_Product_c21e.kl
+  F 100644 0:0        950 /usr/keylayout/Vendor_046d_Product_c21f.kl
+  F 100644 0:0       1325 /usr/keylayout/Vendor_046d_Product_c294.kl
+  F 100644 0:0       1392 /usr/keylayout/Vendor_046d_Product_c299.kl
+  F 100644 0:0       2793 /usr/keylayout/Vendor_046d_Product_c532.kl
+  F 100644 0:0       1454 /usr/keylayout/Vendor_054c_Product_0268.kl
+  F 100644 0:0       1177 /usr/keylayout/Vendor_054c_Product_05c4.kl
+  F 100644 0:0       3294 /usr/keylayout/Vendor_057e_Product_0306.kl
+  F 100644 0:0        788 /usr/keylayout/Vendor_0583_Product_2060.kl
+  F 100644 0:0       2399 /usr/keylayout/Vendor_05ac_Product_0239.kl
+  F 100644 0:0       1021 /usr/keylayout/Vendor_0b05_Product_4500.kl
+  F 100644 0:0        850 /usr/keylayout/Vendor_1038_Product_1412.kl
+  F 100644 0:0        805 /usr/keylayout/Vendor_12bd_Product_d015.kl
+  F 100644 0:0       1021 /usr/keylayout/Vendor_1532_Product_0900.kl
+  F 100644 0:0        988 /usr/keylayout/Vendor_1689_Product_fd00.kl
+  F 100644 0:0        942 /usr/keylayout/Vendor_1689_Product_fd01.kl
+  F 100644 0:0        942 /usr/keylayout/Vendor_1689_Product_fe00.kl
+  F 100644 0:0       1013 /usr/keylayout/Vendor_18d1_Product_2c40.kl
+  F 100644 0:0       1095 /usr/keylayout/Vendor_1949_Product_0401.kl
+  F 100644 0:0       1337 /usr/keylayout/Vendor_1949_Product_0402.kl
+  F 100644 0:0        976 /usr/keylayout/Vendor_1949_Product_0404.kl
+  F 100644 0:0       1364 /usr/keylayout/Vendor_1949_Product_0406.kl
+  F 100644 0:0       1095 /usr/keylayout/Vendor_1949_Product_0407.kl
+  F 100644 0:0       1470 /usr/keylayout/Vendor_1949_Product_0409.kl
+  F 100644 0:0       1508 /usr/keylayout/Vendor_1949_Product_040a.kl
+  F 100644 0:0        215 /usr/keylayout/Vendor_1949_Product_0415.kl
+  F 100644 0:0       1229 /usr/keylayout/Vendor_1949_Product_0419.kl
+  F 100644 0:0        935 /usr/keylayout/Vendor_1bad_Product_f016.kl
+  F 100644 0:0        940 /usr/keylayout/Vendor_1bad_Product_f023.kl
+  F 100644 0:0        935 /usr/keylayout/Vendor_1bad_Product_f027.kl
+  F 100644 0:0        951 /usr/keylayout/Vendor_1bad_Product_f036.kl
+  F 100644 0:0       1017 /usr/keylayout/Vendor_1d79_Product_0009.kl
+  F 100644 0:0        450 /usr/keylayout/Vendor_20a0_Product_0004.kl
+  F 100644 0:0       1994 /usr/keylayout/Vendor_22b8_Product_093d.kl
+  F 100644 0:0        968 /usr/keylayout/Vendor_2378_Product_1008.kl
+  F 100644 0:0        955 /usr/keylayout/Vendor_2378_Product_100a.kl
+  F 100644 0:0       1729 /usr/keylayout/Vendor_2836_Product_0001.kl
+  F 100644 0:0      10182 /usr/keylayout/lightning-device.kl
+  F 100644 0:0       2087 /usr/keylayout/qwerty.kl
+
+=== /usr/idc/ (4) ===
+  F 100644 0:0       1080 /usr/idc/amazon_touch.idc
+  F 100644 0:0        809 /usr/idc/lightning-device.idc
+  F 100644 0:0        869 /usr/idc/qwerty.idc
+  F 100644 0:0        870 /usr/idc/qwerty2.idc
+
+=== /etc/permissions/ (82) ===
+  F 100644 0:0        124 /etc/permissions/EnhancedCameraAPI.xml
+  F 100644 0:0        129 /etc/permissions/MozartClientAPI.xml
+  F 100644 0:0        235 /etc/permissions/adm.xml
+  F 100644 0:0        128 /etc/permissions/amazon-ads-registration.xml
+  F 100644 0:0        234 /etc/permissions/amazon_maps.xml
+  F 100644 0:0        232 /etc/permissions/amazon_remoteviews-metadata.xml
+  F 100644 0:0        169 /etc/permissions/android.amazon.res.xml
+  F 100644 0:0        820 /etc/permissions/android.hardware.bluetooth.xml
+  F 100644 0:0        830 /etc/permissions/android.hardware.bluetooth_le.xml
+  F 100644 0:0        980 /etc/permissions/android.hardware.camera.xml
+  F 100644 0:0        834 /etc/permissions/android.hardware.ethernet.xml
+  F 100644 0:0        824 /etc/permissions/android.hardware.sensor.accelerometer.xml
+  F 100644 0:0        763 /etc/permissions/android.hardware.sensor.light.xml
+  F 100644 0:0        777 /etc/permissions/android.hardware.telephony.gsm.xml
+  F 100644 0:0       1076 /etc/permissions/android.hardware.touchscreen.multitouch.distinct.xml
+  F 100644 0:0       1144 /etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
+  F 100644 0:0       1035 /etc/permissions/android.hardware.touchscreen.multitouch.xml
+  F 100644 0:0        909 /etc/permissions/android.hardware.touchscreen.xml
+  F 100644 0:0        975 /etc/permissions/android.hardware.usb.accessory.xml
+  F 100644 0:0        868 /etc/permissions/android.hardware.usb.host.xml
+  F 100644 0:0        843 /etc/permissions/android.hardware.wifi.direct.xml
+  F 100644 0:0        829 /etc/permissions/android.hardware.wifi.xml
+  F 100644 0:0        748 /etc/permissions/android.software.webview.xml
+  F 100644 0:0        296 /etc/permissions/backup_and_restore.xml
+  F 100644 0:0        205 /etc/permissions/cms.xml
+  F 100644 0:0        144 /etc/permissions/com.amazon.asp.xml
+  F 100644 0:0        152 /etc/permissions/com.amazon.cardlib.xml
+  F 100644 0:0        222 /etc/permissions/com.amazon.device.home.xml
+  F 100644 0:0        179 /etc/permissions/com.amazon.device.print.xml
+  F 100644 0:0        170 /etc/permissions/com.amazon.device.search.xml
+  F 100644 0:0        165 /etc/permissions/com.amazon.h2contracts.xml
+  F 100644 0:0        159 /etc/permissions/com.amazon.h2shared.xml
+  F 100644 0:0        183 /etc/permissions/com.amazon.identity.auth.device.xml
+  F 100644 0:0        167 /etc/permissions/com.amazon.kindle.cms.xml
+  F 100644 0:0        167 /etc/permissions/com.amazon.readynow.api.xml
+  F 100644 0:0        205 /etc/permissions/com.amazon.sharingservice.android.client.api.xml
+  F 100644 0:0        219 /etc/permissions/com.amazon.sharingservice.android.client.core.lib.xml
+  F 100644 0:0        150 /etc/permissions/com.amazon.sics.xml
+  F 100644 0:0        174 /etc/permissions/com.amazon.software.fireos.xml
+  F 100644 0:0        159 /etc/permissions/com.amazon.sync.api.xml
+  F 100644 0:0        168 /etc/permissions/com.amazon.tahoe.alexa.client.xml
+  F 100644 0:0        206 /etc/permissions/com.amazonaws.mobileconnectors.remoteconfiguration.xml
+  F 100644 0:0        828 /etc/permissions/com.android.location.provider.xml
+  F 100644 0:0        828 /etc/permissions/com.android.media.remotedisplay.xml
+  F 100644 0:0        820 /etc/permissions/com.android.mediadrm.signer.xml
+  F 100644 0:0        261 /etc/permissions/com.google.widevine.software.drm.xml
+  F 100644 0:0        203 /etc/permissions/csf.xml
+  F 100644 0:0        123 /etc/permissions/directtexture_feature.xml
+  F 100644 0:0        770 /etc/permissions/eve_feature.xml
+  F 100644 0:0       2064 /etc/permissions/fosframework-metadata.xml
+  F 100644 0:0        222 /etc/permissions/h2contracts.xml
+  F 100644 0:0        213 /etc/permissions/h2shared.xml
+  F 100644 0:0       3869 /etc/permissions/handheld_core_hardware.xml
+  F 100644 0:0        218 /etc/permissions/i18n-metadata.xml
+  F 100644 0:0        226 /etc/permissions/jackson.xml
+  F 100644 0:0        173 /etc/permissions/kerberos-java-gssapi.xml
+  F 100644 0:0        157 /etc/permissions/langpackage-client.xml
+  F 100644 0:0        232 /etc/permissions/langpackage_client-api-metadata.xml
+  F 100644 0:0        630 /etc/permissions/logd_features.xml
+  F 100644 0:0        234 /etc/permissions/mapclientlib.xml
+  F 100644 0:0      17160 /etc/permissions/media_profiles.xml
+  F 100644 0:0        263 /etc/permissions/messaging.xml
+  F 100644 0:0        212 /etc/permissions/metrics.xml
+  F 100644 0:0        212 /etc/permissions/minerva.xml
+  F 100644 0:0        256 /etc/permissions/ota_contracts.xml
+  F 100644 0:0       6828 /etc/permissions/platform.xml
+  F 100644 0:0        200 /etc/permissions/precog-api-metadata.xml
+  F 100644 0:0        113 /etc/permissions/precog-api.xml
+  F 100644 0:0        280 /etc/permissions/remote_settings_deprecated.xml
+  F 100644 0:0        211 /etc/permissions/retaildemo.xml
+  F 100644 0:0        109 /etc/permissions/retaildemoapi.xml
+  F 100644 0:0        102 /etc/permissions/rtmpclient.xml
+  F 100644 0:0        521 /etc/permissions/sale_service_feature.xml
+  F 100644 0:0        334 /etc/permissions/sics.xml
+  F 100644 0:0        345 /etc/permissions/smart_battery.xml
+  F 100644 0:0        276 /etc/permissions/speech.interaction.manager.xml
+  F 100644 0:0       2767 /etc/permissions/tablet_core_hardware.xml
+  F 100644 0:0        237 /etc/permissions/tcomm.xml
+  F 100644 0:0        230 /etc/permissions/usearchmanager.xml
+  F 100644 0:0        341 /etc/permissions/wakeword_enabled_feature.xml
+  F 100644 0:0        208 /etc/permissions/webviewext.xml
+  F 100644 0:0        270 /etc/permissions/whispersync.xml
+
+=== /etc/wifi/ (3) ===
+  F 100644 0:0         88 /etc/wifi/p2p_supplicant_overlay.conf
+  F 100644 0:0        332 /etc/wifi/wpa_supplicant.conf
+  F 100644 0:0         60 /etc/wifi/wpa_supplicant_overlay.conf
+
+=== /etc/bluetooth/ (3) ===
+  F 100644 0:0       1566 /etc/bluetooth/auto_pair_devlist.conf
+  F 100644 0:0       2616 /etc/bluetooth/bt_did.conf
+  F 100644 0:0       1020 /etc/bluetooth/bt_stack.conf
+
+=== /sqfs/ (1) ===
+  F 100644 0:0   75374592 /sqfs/container.sqfs
+
+=== KERNEL MODULES VERMAGIC (1) ===
+  /lib/modules/ufsd.ko: size=295704
+    vermagic=['vermagic=3.10.54+ SMP preempt ARMv7 ']
+    depends=['depends=']
+    desc=['description=Paragon ufsd driver']
+
+=== HW/EGL/VENDOR VERSION & TEXTREL PROBES ===
+  /lib/egl/libEGL_mali.so: ['libMali.so']
+  /lib/egl/libGLESv1_CM_mali.so: ['libMali.so']
+  /lib/egl/libGLESv2_mali.so: ['libMali.so']
+  /lib/hw/audio.primary.mt8127.so: ['_ZN20android_audio_legacy22AudioHardwareInterface6createEv', '_ZN20android_audio_legacy25AudioMTKHardwareInterface6createEv', '_ZN7android11AudioSystem24getDeviceConnectionStateEjPKc', '_ZN7android12AudioFtmBase14ATV_AudioWriteEPvj', '_ZN7android13BGSPlayBuffer5WriteEPcj', '_ZN7android14AudioParameter14keyScreenStateE', '_ZN7android14AudioParameter15keySamplingRateE', '_ZN7android14AudioVUnlockDL10ClearStateEj', '_ZN7android14AudioVUnlockDL8GetStateEv', '_ZN7android14AudioVUnlockDL8SetStateEj']
+  /lib/hw/gralloc.mt8127.so: ['libMali.so']
+  /lib/hw/hwcomposer.mt8127.so: ['_ZN12DpBlitStream10invalidateEv']
+  /lib/hw/keystore.default.so: ['Keymaster OpenSSL HAL', '_Z17openssl_sign_dataPK16keymaster_devicePKvPKhjS5_jPPhPj', '_Z19openssl_verify_dataPK16keymaster_devicePKvPKhjS5_jS5_j', '_Z22openssl_import_keypairPK16keymaster_devicePKhjPPhPj', '_Z24openssl_generate_keypairPK16keymaster_device19keymaster_keypair_tPKvPPhPj', '_Z26openssl_get_keypair_publicPK16keymaster_devicePKhjPPhPj', 'keymaster', 'libsoftkeymaster.so']
+  /lib/hw/keystore.mt8127.so: ['%s: fail to allocate memory for mtk mtee keymaster handle', '%s: fail to close keymaster ta session Error: %s', '%s: fail to open keymaster ta session Error: %s', '%s: mte mtee keymaster session handle is invalid', '%s: mte mtee memory session handle is invalid', 'MTKMTEEKEYMASTER', 'Mediatek KeyMaster HAL', 'MediatekKeyMaster', 'UREE_TeeServiceCall', '_Z11verify_dataPK16keymaster_devicePKvPKhjS5_jS5_j']
+  /lib/libMali.so: ['            Mali online shader compiler r4p0-00rel0 [Revision 96995].', '1.4 Linux-r4p0-00rel0', "GL_GENERATE_MIPMAP is not a valid 'pname' under OpenGL ES 2.", 'GL_PROGRAM_KHR is not supported in OpenGL ES 1.1.', 'GL_SHADER_KHR is not supported in OpenGL ES 1.1.', "GL_TEXTURE_CROP_RECT_OES is not a valid 'pname' under OpenGL ES 2.", 'Mali-400 GP', 'Mali-400 MP', 'Mali-400 PP', 'Mali-450 MP']
+  /recovery-from-boot.p: size=195931, magic=b'IMGDIFF2\x03\x00\x00\x00\x00\x00\x00\x00'
+  /vendor/lib/drm/libdrmwvmplugin.so: ['OEMCrypto_IdentifyDevice: the device id invalid for widevine.', 'Widevine DRM plug-in', '_ZN14WVDRMPluginAPI6createEv', '_ZN7android12WVMDrmPlugin11onTerminateEi', '_ZN7android13DrmEngineBase9terminateEi', '_ZN7android13OEMCryptoUtil18getSecureBootStateEv', '_ZNSt12__node_alloc11_M_allocateERj', '_ZNSt12__node_alloc13_M_deallocateEPvj']
+  /vendor/lib/libwvdrm_L3.so: ['Failed to initialize Widevine session in WVDRMPluginImpl constructor : %d', 'Failed to terminate Widevine session in WVDRMPluginImpl destructor : %d', 'N16WidevineMediaKit11InfoMonitorINS_15ErrorInfoSourceENS_16ErrorInfoMonitorEEE', 'N16WidevineMediaKit15WVMKCredentialsE', 'N16WidevineMediaKit16ErrorInfoMonitorE', 'N5boost6detail17sp_counted_impl_pIN16WidevineMediaKit15WVMKCredentialsEEE', 'WidevineMediaKit::WVMDrmPlugin', '_Z18WV_IsWidevineMediaPKcj', '_ZN14WVDRMPluginAPI6createEv', '_ZN15WVDRMPluginImpl13HandleEmmInfoEmmmttN16WidevineMediaKit22WidevineMediaKitType64ILi4EEE']
+  /vendor/lib/libwvm.so: ['_Z18WV_IsWidevineMediaPKcj', '_ZN7android14WVMMediaSource21delegateClientContextENS_2spINS_13ClientContextEEE', '_ZN7android15IsWidevineMediaERKNS_2spINS_10DataSourceEEE', '_ZN7android2spINS_13ClientContextEED1Ev', '_ZN7android2spINS_13ClientContextEED2Ev', '_ZNK7android2wpINS_14WVMMediaSourceEE7promoteEv', '_ZNSt12__node_alloc11_M_allocateERj', '_ZNSt12__node_alloc13_M_deallocateEPvj', 'ro.com.widevine.cachesize', 'vendor/mediatek/proprietary/protect-bsp/frameworks/opt/widevine/proprietary/wvm/WVMMediaSource.cpp:116 CHECK(!mStarted) failed.']
+  /vendor/lib/mediadrm/libplayreadydrmplugin.so: ['%s, %d: PlayReadyCryptoPlugin does not supported mode of %d', '%s,%d:  TZCMD_PLAYREADY_GET_CURRENT_COUNTER ServiceCall error %d', '%s,%d: %s PlayReadySession not Init yet !!', '%s,%d: /data/playready/mediaDrm not exist and cannot be create !!: ', '%s,%d: Instantiating Playready CDM %p.', '%s,%d: PlayReadyDrmFactory::isCryptoSchemeSupported()', '%s,%d: PlayReadySessionManager::generateLicenseChallenge() failed', '%s,%d: PlayReadySessionManager::generateLicenseChallenge() returned invalid challenge', '/data/playready', '/data/playready/AIVDrmStore']
+  /vendor/lib/mediadrm/libwvdrmengine.so: ['Add<google::protobuf::RepeatedPtrField<video_widevine_client::sdk::UsageInfo_ProviderSession>::TypeHandler>', 'Add<google::protobuf::RepeatedPtrField<video_widevine_server::sdk::ClientIdentification_NameValue>::TypeHandler>', 'Add<google::protobuf::RepeatedPtrField<video_widevine_server::sdk::DeviceCertificateStatus>::TypeHandler>', 'Add<google::protobuf::RepeatedPtrField<video_widevine_server::sdk::License_KeyContainer>::TypeHandler>', 'Add<google::protobuf::RepeatedPtrField<video_widevine_server::sdk::License_KeyContainer_VideoResolutionConstraint>::TypeHandler>', 'CdmEngine::ExtractWidevinePssh: PSSH flags not zero', 'CdmEngine::ExtractWidevinePssh: PSSH literal not present', 'CdmEngine::ExtractWidevinePssh: Unable to read PSSH', 'CdmEngine::ExtractWidevinePssh: Unable to read PSSH atom size', 'CdmEngine::ExtractWidevinePssh: Unable to read PSSH box size']
+
+=== ALL .so TEXTREL CHECK (487 checked) ===
+  TEXTREL count=0: []
+
+/system/build.prop sha256: 26b04c211502d602aee4e57819bc9039e2d052c28869197be3ef950bb728a78b
+target.build.prop sha256: 26b04c211502d602aee4e57819bc9039e2d052c28869197be3ef950bb728a78b
+
+=== HIDL/TREBLE FILES IN /system (15) ===
+  F 100644 0:0        820 /etc/permissions/android.hardware.bluetooth.xml
+  F 100644 0:0        830 /etc/permissions/android.hardware.bluetooth_le.xml
+  F 100644 0:0        980 /etc/permissions/android.hardware.camera.xml
+  F 100644 0:0        834 /etc/permissions/android.hardware.ethernet.xml
+  F 100644 0:0        824 /etc/permissions/android.hardware.sensor.accelerometer.xml
+  F 100644 0:0        763 /etc/permissions/android.hardware.sensor.light.xml
+  F 100644 0:0        777 /etc/permissions/android.hardware.telephony.gsm.xml
+  F 100644 0:0       1076 /etc/permissions/android.hardware.touchscreen.multitouch.distinct.xml
+  F 100644 0:0       1144 /etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
+  F 100644 0:0       1035 /etc/permissions/android.hardware.touchscreen.multitouch.xml
+  F 100644 0:0        909 /etc/permissions/android.hardware.touchscreen.xml
+  F 100644 0:0        975 /etc/permissions/android.hardware.usb.accessory.xml
+  F 100644 0:0        868 /etc/permissions/android.hardware.usb.host.xml
+  F 100644 0:0        843 /etc/permissions/android.hardware.wifi.direct.xml
+  F 100644 0:0        829 /etc/permissions/android.hardware.wifi.xml

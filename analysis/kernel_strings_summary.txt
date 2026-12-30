@@ -1,0 +1,846 @@
+=== KERNEL BANNERS ===
+Linux version 3.10.54+ (build@i3-ri-14-use1a-b-11) (gcc version 4.8 (GCC) ) #1 SMP PREEMPT Tue Aug 1 23:16:17 UTC 2023
+
+=== LCM/LCD panels (showing 22/22) ===
+  %s, lcm_drv is NULL
+  %s, lcm_drv=0x%08x
+  %s, lcm_drv=0x%08x, lcm_params=0x%08x
+  DISP_MODULE_DSI_VDO
+  [OTA7290B][K] %s
+  [OTA7290B][K] %s : %s
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b TPV lcm init ok!
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b TPV lcm resume ok!
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b auo lcm resume ok!
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b hsd lcm init ok!
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b hsd lcm resume ok!
+  [OTA7290B]lcm_init func:Kernel Austin ota7290b lcm init ok!
+  [OTA7290B]lcm_suspend func:Kernel Austin ota7290b AUO lcm suspend ok!
+  [OTA7290B]lcm_suspend func:Kernel Austin ota7290b HSD lcm suspend ok!
+  [OTA7290B]lcm_suspend func:Kernel Austin ota7290b TPV lcm suspend ok!
+  dsi_vdo
+  nt51021_inx_dsi_vdo_inx_3rd
+  nt51021_inx_dsi_vdo_kd
+  nt51021_inx_dsi_vdo_txd_4th
+  ota7290b_auo_dsi_vdo_kd
+  ota7290b_auo_dsi_vdo_tpv
+  ota7290b_hsd_dsi_vdo_kd
+
+=== Touch (showing 80/80) ===
+  <<-GTP-INFO->> MediaTek gt91xx touch panel driver exit
+  <<-GTP-INFO->> MediaTek gt91xx touch panel driver init
+  <<-GTP-INFO->> Update GT915S to GT9158 directly!
+  GT800
+  GT801
+  GT801PLUS
+  GT8105
+  GT811
+  GT8110
+  Goodix 967 Biel read vendor name ok 
+  Goodix 967 CEC read vendor name ok 
+  Goodix 967 Oflim read vendor name ok 
+  TouchPanel_Event
+  [%5lu.%06lu][tpd_em_log] The first touch latency is %d ms
+  [%5lu.%06lu][tpd_em_log] int trigger down
+  [%5lu.%06lu][tpd_em_log] int trigger up
+  [%5lu.%06lu][tpd_em_log] pressure(%d) > NICE_PRESSURE(%d), debounce debt0:%d, debt1:%d, spl_num:%d
+  [%5lu.%06lu][tpd_em_log] rx=%d,ry=%d,cx=%d,cy=%d,p=%d,d(+%ld ms)
+  [%5lu.%06lu][tpd_em_log] rx=%d,ry=%d,cx=%d,cy=%d,p=%d,u(+%ld ms)
+  [%5lu.%06lu][tpd_em_log] rx=%d,ry=%d,rz1=%d,rz2=%d,p=%d,r
+  [%5lu.%06lu][tpd_em_log] the first or last point is rejected
+  [%5lu.%06lu][tpd_em_log] timer trigger
+  [tpd_em_log] :register device failed 
+  [tpd_em_log] :register device successfully 
+  [tpd_em_log] :tpd_buf.buffer is NULL 
+  [tpd_em_log] overlay !!!!!
+  [tpd_em_log] pressure(%d) > NICE_PRESSURE(%d), debounce debt0:%d ms, debt1:%d ms, spl_num:%d
+  [tpd_em_log] rx=%d,ry=%d,cx=%d,cy=%d,p=%d,m(+%ld ms)
+  [tpd_em_log]: close log file
+  [tpd_em_log]: open log file
+  goodix_967_biel 
+  goodix_967_cec 
+  goodix_967_oflim 
+  goodix_biel
+  goodix_cec
+  goodix_oflim
+  mtk-tpd: [mtk-tpd]tpd_probe, tpd_driver_name=%s
+  mtk_tpd: TPD_RES_X = %d, TPD_RES_Y = %d
+  mtk_tpd: tpd_misc_device register failed
+  tgt91xx
+  tpd_debug.tpd_debug_nr
+  tpd_debug.tpd_debug_time
+  tpd_debug.tpd_debuglog
+  tpd_debug.tpd_em_log
+  tpd_debug.tpd_em_log_to_fs
+  tpd_debug.tpd_fail_count
+  tpd_debug.tpd_log_line_buffer
+  tpd_debug.tpd_log_line_cnt
+  tpd_debug.tpd_trial_count
+  tpd_em_log
+  tpd_enable_em_log
+  tpd_local_init
+  tpd_log: nomem for tpd_buf->buffer
+  tpd_misc.tpd_calibrate_en
+  tpd_misc.tpd_show_version
+  tpd_probe
+  tpd_setting.tpd_calmat
+  tpd_setting.tpd_def_calmat
+  tpd_setting.tpd_em_asamp
+  tpd_setting.tpd_em_auto_time_interval
+  tpd_setting.tpd_em_debounce_time
+  tpd_setting.tpd_em_debounce_time0
+  tpd_setting.tpd_em_debounce_time1
+  tpd_setting.tpd_em_pressure_threshold
+  tpd_setting.tpd_em_sample_cnt
+  tpd_setting.tpd_em_spl_num
+  tpd_setting.tpd_firmware_version
+  tpd_setting.tpd_load_status
+  tpd_setting.tpd_mode
+  tpd_setting.tpd_mode_axis
+  tpd_setting.tpd_mode_keypad_tolerance
+  tpd_setting.tpd_mode_max
+  tpd_setting.tpd_mode_min
+  tpd_setting.tpd_type_cap
+  tpd_setting.tpd_v_magnify_x
+  tpd_setting.tpd_v_magnify_y
+  tpd_switch_multiple_mode
+  tpd_switch_normal_mode
+  tpd_switch_single_mode
+  tpd_switch_sleep_mode
+
+=== Camera sensors (showing 80/289) ===
+  $TGC2355_HUAQUANMIPIS
+  / TGC2355MIPIG
+  / TGC2356MIPIG
+  /(TGC2355_HUAQUANMIPIG
+  CAMERA_HW_f
+  ERROR:adopt_CAMERA_HW_CheckIsAlive(), No imgsensor alive 
+  GC0312_BLXGetModuleID
+  GC0312_camera_sensor[%s] E
+  GC0312_camera_sensor[%s] E!
+  GC0312_camera_sensor[%s] E! currefps:%d
+  GC0312_camera_sensor[%s] Error ScenarioId setting
+  GC0312_camera_sensor[%s] Exit! shutter =%d, framelength =%d
+  GC0312_camera_sensor[%s] GC0312 get_imgsensor_id Read sensor id fail, write id: 0x%x, id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 get_imgsensor_id i2c write id: 0x%x, sensor id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 open Read sensor id fail, write id: 0x%x, id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 open i2c write id: 0x%x, sensor id: 0x%x
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1.42x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1.97x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1x, GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 2.78x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] SENSOR_FEATURE_GET_CROP_INFO scenarioId:%d
+  GC0312_camera_sensor[%s] SENSOR_SET_SENSOR_IHDR LE=%d, SE=%d, Gain=%d
+  GC0312_camera_sensor[%s] Warning: current_fps %d fps is not support, so use cap's setting: %d fps!
+  GC0312_camera_sensor[%s] current fps :%d
+  GC0312_camera_sensor[%s] enable = %d, framerate = %d 
+  GC0312_camera_sensor[%s] enable: %d
+  GC0312_camera_sensor[%s] error scenario_id = %d, we use preview scenario 
+  GC0312_camera_sensor[%s] feature_id = %d
+  GC0312_camera_sensor[%s] framerate = %d
+  GC0312_camera_sensor[%s] ihdr enable :%d
+  GC0312_camera_sensor[%s] le:0x%x, se:0x%x, gain:0x%x
+  GC0312_camera_sensor[%s] scenario_id = %d
+  GC0312_camera_sensor[%s] scenario_id = %d, framerate = %d
+  GC2355HUAQUANGetModuleID
+  GC2355_HUAQUANCapture
+  GC2355_HUAQUANControl
+  GC2355_HUAQUANGetResolution
+  GC2355_HUAQUANGetSensorID
+  GC2355_HUAQUANMIPISetMaxFramerateByScenario
+  GC2355_HUAQUANOpen
+  GC2355_HUAQUANPreview
+  GC2355_HUAQUANSetAutoFlickerMode
+  GC2355_HUAQUANSetTestPatternMode
+  GC2355_HUAQUANSetVideoMode
+  GC2355_HUAQUANVideo
+  GC2355_HUAQUAN_SetDummy
+  GC2355_HUAQUAN_SetGain
+  GC2355_HUAQUAN_SetShutter
+  GC2355_HUAQUAN_read_cmos_sensor
+  GC2355_HUAQUAN_write_cmos_sensor
+  SP0A19GetModuleID
+  SP2509GetModuleID
+  TGC0312MIPI_RAW_S
+  TGC0312_BLXG
+  TGC235
+  TGC2355
+  TGC2355C
+  TGC2355Ca{u
+  TGC2355Fe
+  TGC2355G
+  TGC2355HUAQUANG
+  TGC2355MIPIS
+  TGC2355Op
+  TGC2355P
+  TGC2355S
+  TGC2355Vi
+  TGC2355_
+  TGC2355_HUAQUAN
+  TGC2355_HUAQUANC
+  TGC2355_HUAQUANCa{u
+  TGC2355_HUAQUANFe
+  TGC2355_HUAQUANG
+  TGC2355_HUAQUANOp
+  TGC2355_HUAQUANP
+  TGC2355_HUAQUANS
+  TGC2355_HUAQUANVi
+  TGC2355_HUAQUAN_
+  TGC2355_HUAQUAN_NightMo
+  TGC2355_HUAQUAN_S
+  TGC2355_MIPI_RAW_S
+
+=== Sensors (IMU/ALS/PS) (showing 80/218) ===
+  3<ACCELEROMETER> %s %d : GSENSOR_IOCTL_READ_RAW_DATA read data fail!
+  3<ACCELEROMETER> %s %d : GSENSOR_IOCTL_READ_SENSORDATA 
+  3<ACCELEROMETER> %s %d : GSENSOR_IOCTL_READ_SENSORDATA read data fail!
+  3<ACCELEROMETER> GSENSOR_IOCTL_GET_CALI data : (%d, %d, %d)!
+  3<ACCELEROMETER> GSENSOR_IOCTL_READ_RAW_DATA read data : (%d, %d, %d)!
+  3<ACCELEROMETER> GSENSOR_IOCTL_READ_SENSORDATA read data : (%d, %d, %d)!
+  3<ACCELEROMETER> GSENSOR_IOCTL_READ_SENSORDATA read strbuf : (%s)!
+  3<ACCELEROMETER> GSENSOR_IOCTL_SET_CALI data : (%d, %d, %d)!
+  3<ACCELEROMETER> Node of '/dev/gsensor' has already existed!
+  3<ACCELEROMETER> gsensor_probe
+  3<ACCELEROMETER> gsensor_remove
+  3[Gsensor] %s %d : %s: err = %d
+  3[Gsensor] %s %d : Enable sensor parameter error!
+  3[Gsensor] %s %d : I2C error: ret value=%d
+  3[Gsensor] %s %d : Perform calibration in suspend state!!
+  3[Gsensor] %s %d : Set delay parameter error!
+  3[Gsensor] %s %d : access error: %08X, (%2d, %2d)
+  3[Gsensor] %s %d : add i2c driver failed
+  3[Gsensor] %s %d : attach fail = %d
+  3[Gsensor] %s %d : create attribute err = %d
+  3[Gsensor] %s %d : driver_create_file (%s) = %d
+  3[Gsensor] %s %d : error: %d
+  3[Gsensor] %s %d : exceeds maximum filter length
+  3[Gsensor] %s %d : get sensor data parameter error!
+  3[Gsensor] %s %d : gsensor operate function no this parameter %d!
+  3[Gsensor] %s %d : hwmsen_detach fail: %d
+  3[Gsensor] %s %d : i2c client is null!!
+  3[Gsensor] %s %d : i2c data obj is null!!
+  3[Gsensor] %s %d : i2c_data obj is null!!
+  3[Gsensor] %s %d : initialize client fail!!
+  3[Gsensor] %s %d : invalid content: '%s', length = %d
+  3[Gsensor] %s %d : invalid data count
+  3[Gsensor] %s %d : invalid direction: %d
+  3[Gsensor] %s %d : invalid format
+  3[Gsensor] %s %d : invallid format
+  3[Gsensor] %s %d : kxtj2_1009_delete_attr fail: %d
+  3[Gsensor] %s %d : kxtj2_1009_device register failed
+  3[Gsensor] %s %d : misc_deregister fail: %d
+  3[Gsensor] %s %d : null pointer!!
+  3[Gsensor] %s %d : parse number fail
+  3[Gsensor] %s %d : power off fail!!
+  3[Gsensor] %s %d : power on fails!!
+  3[Gsensor] %s %d : read power ctl register err!
+  3[Gsensor] %s %d : reset offset err = %d
+  3[Gsensor] %s %d : unknown IOCTL: 0x%08x
+  3[Gsensor] %s %d : write calibration err = %d
+  3[Gsensor] %s %d : write power control fail!!
+  3[gsensor] %s %d :  length %d exceeds %d
+  3[gsensor] %s %d : [%s]read raw data failed, err = %d
+  3[gsensor] %s %d : access error: %08x, (%2d, %2d)
+  3[gsensor] %s %d : add driver error
+  3[gsensor] %s %d : bma i2c data pointer is null
+  3[gsensor] %s %d : bma read raw data failed, err = %d
+  3[gsensor] %s %d : bma set suspend mode failed, err = %d
+  3[gsensor] %s %d : bma write calibration failed, err = %d
+  3[gsensor] %s %d : bma_delete_attr failed, err = %d
+  3[gsensor] %s %d : create attribute failed, err = %d
+  3[gsensor] %s %d : driver_create_file (%s) = %d
+  3[gsensor] %s %d : enable sensor parameter error
+  3[gsensor] %s %d : err = %d
+  3[gsensor] %s %d : get chip type failed, err = %d
+  3[gsensor] %s %d : get sensor data parameter error
+  3[gsensor] %s %d : gsensor operate function no this parameter %d
+  3[gsensor] %s %d : hwmsen attach failed, err = %d
+  3[gsensor] %s %d : hwmsen_detach failed, err = %d
+  3[gsensor] %s %d : i2c_transfer error: (%d %p %d) %d
+  3[gsensor] %s %d : initialize client failed, err = %d
+  3[gsensor] %s %d : invalid content: '%s', length = %d
+  3[gsensor] %s %d : invalid datarate = %d
+  3[gsensor] %s %d : invalid direction: %d
+  3[gsensor] %s %d : invalid format
+  3[gsensor] %s %d : invalid power mode = %d
+  3[gsensor] %s %d : invalid range = %d
+  3[gsensor] %s %d : misc device register failed, err = %d
+  3[gsensor] %s %d : misc_deregister failed, err = %d
+  3[gsensor] %s %d : null pointer
+  3[gsensor] %s %d : perform calibration in suspend mode
+  3[gsensor] %s %d : power off failed
+  3[gsensor] %s %d : power on failed
+  3[gsensor] %s %d : read offset fail, %d
+
+=== WiFi/BT/Combo (showing 80/1023) ===
+      in len(%d), don't schedule btif_tx_worker
+  &(btif_read_inq)
+  &(p_btif->rx_mtx)
+  &(p_btif->state_mtx)
+  &(p_btif->tx_mtx)
+  &g_btif[index].ops_mtx
+  *mt6627_DspPatch
+  /etc/firmware/mt6627/mt6627_fm_v1_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v1_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v2_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v2_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v3_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v3_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v4_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v4_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v5_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v5_patch.bin
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif_dma.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  3[STP-BTIF][E]%s(%d):mtk_wcn_btif_write err(%d)
+  3[STP-BTIF][E]%s(%d):mtk_wcn_btif_write err(%d)when do recovered
+  3[STP-BTIF][E]%s(%d):stp btif write fail,len(%d),written(%d),retry_left(%d),pid[%d/%s]
+  3[STP-BTIF][I]%s:STP close btif OK
+  3[STP-BTIF][I]%s:STP open bitf OK
+  3[STP-BTIF][I]%s:STP register rxcb to  btif OK
+  3[STP-BTIF][I]%s:recovered,len(%d),retry_left(%d)
+  3[STP-BTIF][I]%s:special case for STP-CORE,pbuf(%p)
+  3[STP-BTIF][I]%s:stp btif log dbg ctrl ok,flag(%d)
+  3[STP-BTIF][I]%s:stp btif lpbk ctrl ok,mode(%d)
+  3[STP-BTIF][W]%s:NULL BTIF ID reference
+
+=== Audio/Codec/Amp (showing 80/436) ===
+  !! AudDrv SET_HEADSET_STATE arg:%lu 
+  !! AudDrv, BT OFF, Analog FM, COMBO_AUDIO_STATE_0 
+  !! AudDrv, BT OFF, Digital FM, COMBO_AUDIO_STATE_2 
+  !! AudDrv, BT ON, Analog FM, COMBO_AUDIO_STATE_1 
+  !! AudDrv, BT ON, Digital FM, COMBO_AUDIO_STATE_3 
+  !! AudDrv_ADC_Clk_Off, Aud_ADC_Clk_cntr<0 (%d) 
+  !! AudDrv_ANA_Clk_Off, Aud_ADC_Clk_cntr<0 (%d) 
+  !! AudDrv_Clk_Off, Aud_AFE_Clk_cntr<0 (%d) 
+  !! AudDrv_HDMI_Clk_Off, Aud_APLL_Tuner_Clk_cntr<0 (%d) 
+  !! AudDrv_HDMI_Clk_Off, Aud_HDMI_Clk_cntr<0 (%d) 
+  !! AudDrv_HDMI_Clk_Off, Aud_TOP_APLL_Clk_cntr<0 (%d) 
+  !! AudDrv_I2S_Clk_Off, Aud_I2S_Clk_cntr<0 (%d) 
+  !! AudDrv_Linein_Clk_Off, Aud_I2S_Clk_cntr<0 (%d) 
+  !! AudDrv_SPDIF_Clk_Off, Aud_SPDIF_Clk_cntr<0 (%d)
+  %s - MT6323 - 0x%x - 0x%x - 0x%x - 0x%x - 
+  ******** MT6323 pmic driver early resume!! ********
+  ******** MT6323 pmic driver early suspend!! ********
+  ******** MT6323 pmic driver probe!! ********
+  ******** MT6323 pmic driver remove!! ********
+  ******** MT6323 pmic driver resume!! ********
+  ******** MT6323 pmic driver shutdown!! ********
+  ******** MT6323 pmic driver suspend!! ********
+  ****[pmic_mt6323_init] Initialization : DONE !!
+  ****[pmic_mt6323_init] Unable to device register(%d)
+  ****[pmic_mt6323_init] Unable to register driver (%d)
+  + AudDrv Add_MemIF_Counter memset 0
+  + AudDrv_Clk_Off, Aud_AFE_Clk_cntr:%d 
+  + AudDrv_Free_Buffer fp = %p mem_type = %d
+  + AudDrv_Free_Buffer mem_type = %d
+  + Auddrv_Find_MemIF_Fp fp = %p 
+  +AudDrv AUD_SET_26MCLOCK(%ld), 
+  +AudDrv AUD_SET_ADC_CLOCK(%ld), 
+  +AudDrv AUD_SET_ANA_CLOCK(%ld), 
+  +AudDrv AUD_SET_APLL_TUNER_CLOCK(%ld), 
+  +AudDrv AUD_SET_CLOCK(%ld) 
+  +AudDrv AUD_SET_HDMI_CLOCK(%ld), 
+  +AudDrv AUD_SET_I2S_CLOCK(%ld), 
+  +AudDrv AUD_SET_LINE_IN_CLOCK(%ld), lineIn_clk(%d) 
+  +AudDrv Afe_Log_Print 
+  +AudDrv resume memset zero for sysram
+  +AudDrv_ADC_Clk_On disable_clock ADC clk(%x)
+  +AudDrv_ADC_Clk_On enable_clock ADC clk(%x)
+  +AudDrv_ANA_Clk_Off disable_clock Ana clk(%x)
+  +AudDrv_ANA_Clk_On, Aud_ANA_Clk_cntr:%d 
+  +AudDrv_APLL_TUNER_Clk_On, Aud_APLL_Tuner_Clk_cntr:%d 
+  +AudDrv_Clk_On, Aud_AFE_Clk_cntr:%d 
+  +AudDrv_Clk_On_ClrISRStatus
+  +AudDrv_Clk_On_DisableISR
+  +AudDrv_Force_Free_DL1_Buffer
+  +AudDrv_Free_DL1_Buffer fp = %p
+  +AudDrv_HDMI_Clk_Off, Aud_APLL_Tuner_Clk_cntr:%d 
+  +AudDrv_HDMI_Clk_Off, Aud_HDMI_Clk_cntr:%d 
+  +AudDrv_HDMI_Clk_On, Aud_HDMI_Clk_cntr:%d 
+  +AudDrv_Linein_Clk_Off, Aud_I2S_Clk_cntr:%d 
+  +AudDrv_Linein_Clk_On, Aud_I2S_Clk_cntr:%d 
+  +AudDrv_Read_Procmem 
+  +AudDrv_Read_Procmem_PMIC 
+  +AudDrv_Recover_reg_AFE 
+  +AudDrv_Recover_reg_ANA 
+  +AudDrv_SPDIF_Clk_Off, Aud_SPDIF_Clk_cntr:%d
+  +AudDrv_SPDIF_Clk_On, Aud_SPDIF_Clk_cntr:%d
+  +AudDrv_Store_reg 
+  +AudDrv_Store_reg_ANA 
+  +AudDrv_TOP_Apll_Clk_Off, Aud_APLL_Tuner_Clk_cntr:%d 
+  +AudDrv_TOP_Apll_Clk_On, Aud_APLL_Tuner_Clk_cntr:%d 
+  +AudDrv_btcvsd_mod_init 
+  +AudDrv_flush 
+  +AudDrv_mod_exit 
+  +AudDrv_mod_init 
+  +AudDrv_probe 
+  +AudDrv_remove 
+  +AudDrv_shutdown 
+  +Auddrv_Release_MemIF_Fp  = %p arg = %lu
+  +Auddrv_Set_HDMI_DVT_Clk  arg = %ld,SampleRate=%d. 
+  +Auddrv_Set_HDMI_DVT_Clk_Off
+  +Auddrv_Set_MemIF_Fp  = %p arg = %lu
+  +[Auddrv] HDMI_DL_Handling underflow ReadIdx:%x WriteIdx:%x, DataRemained:%x, Afe_consumed_bytes:%x HW_memory_index = 0x%x
+  - AudDrv Add_MemIF_Counter memset 0
+  -AudDrv AUD_RESTART cmd = %x
+  -AudDrv AUD_SET_LINE_IN_CLOCK, AFE(%d) 
+
+=== PMIC/Charger/Gauge (showing 80/325) ===
+   gnTcRes
+  $ntCur
+  %s - MT6323 - 0x%x - 0x%x - 0x%x - 0x%x - 
+  %s,thermal_zone=%d;CT;1,temp=%d;DV;1:NR
+  %s:bq24296:detect=1;CT;1;type=%d;DV;1:NR
+  %s:bq24296:vbus_off=1;CT;1;DV;1:NR
+  %s:bq24296:vbus_on=1;CT;1;DV;1:NR
+  &tmp103->sensor_mutex
+  ******** MT6323 pmic driver early resume!! ********
+  ******** MT6323 pmic driver early suspend!! ********
+  ******** MT6323 pmic driver probe!! ********
+  ******** MT6323 pmic driver remove!! ********
+  ******** MT6323 pmic driver resume!! ********
+  ******** MT6323 pmic driver shutdown!! ********
+  ******** MT6323 pmic driver suspend!! ********
+  ****[pmic_mt6323_init] Initialization : DONE !!
+  ****[pmic_mt6323_init] Unable to device register(%d)
+  ****[pmic_mt6323_init] Unable to register driver (%d)
+  /sys/devices/platform/battery/FG_Battery_CurrentConsumption
+  3%s bad NTC_TABLE argument
+  3****[bq24296_init] Unable to device register(%d)
+  3****[bq24296_init] Unable to register driver (%d)
+  3[bq24296_init] failed to register bq24296 i2c driver.
+  3mtk_ts_wmt: %s Failed to create params attr
+  3mtk_ts_wmt: %s Failed to register mtktswmt thermal zone device
+  3mtk_ts_wmt: %s: thermal_shutdown notify
+  3mtk_ts_wmt: %s: thermal_shutdown notify end
+  3mtk_ts_wmt: Error registering therml mtktswmt device
+  3mtk_ts_wmt: Unable to register mtktswmt device (%d)
+  3mtk_ts_wmt: Unable to register mtktswmt thermal driver (%d)
+  5[BATTERY] Battery Under Temperature or NTC fail !!
+  5[BATTERY] Battery is not exist, power off FAN5405 and system (%d)
+  5[EM] FG_Battery_CurrentConsumption : %d/10 mA
+  5[bq24296_dump_register]:0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;
+  5[bq24296_init] Success to register bq24296 i2c driver.
+  5[fg_qmax_update_for_aging] error, restore gFG_BATT_CAPACITY_aging (%d)
+  5[fgauge_update_dod] gFG_BATT_CAPACITY=%d, gFG_BATT_CAPACITY_aging=%d, gFG_BATT_CAPACITY_init_high_current=%d
+  5[show_bq24296_access] 0x%x
+  5[store_bq24296_access] Please use "cat bq24296_access" to get value
+  5[store_bq24296_access] read bq24296 reg 0x%x with value 0x%x !
+  5[store_bq24296_access] write bq24296 reg 0x%x with value 0x%x !
+  5charging_hw_init
+  5find BQ24296 device and register charger control.
+  5no BQ24296 device is found.
+  6******** bq24296_user_space_probe!! ********
+  6FATAL: TMP103 locked down, return faulty temperature %d, system will shutdown....
+  6TMP103 reads abnormal temperature %d
+  6TMP103 reads temperature %d, retrying... %d 
+  6WARNING: TMP103 retry failed, return last saved temperature %d
+  6[bq24296_driver_probe]
+  6[bq24296_init] init start
+  6[bq24296_shutdown] driver shutdown
+  6[store_bq24296_access]
+  6[store_bq24296_access] buf is %s and size is %d
+  7[FM_NTC | CHIP]"%s" new pos %d
+  7[FM_NTC | CHIP]"%s" old pos %d
+  7[FM_NTC | CHIP]0x%02x=0x%04x
+  7[FM_NTC | CHIP]0x84=%x
+  7[FM_NTC | CHIP]6627 cqi log done
+  7[FM_NTC | CHIP]6627 cqi log start
+  7[FM_NTC | CHIP]ECO version:0x%08x
+  7[FM_NTC | CHIP]Freq %d is 0x%4x, mask is 0x%4x
+  7[FM_NTC | CHIP]Freq %d use TDD solution
+  7[FM_NTC | CHIP]Get ROM version OK
+  7[FM_NTC | CHIP]PAMD=%d
+  7[FM_NTC | CHIP]Patch version: 0x%08x
+  7[FM_NTC | CHIP]ROM version: v%d
+  7[FM_NTC | CHIP]WMT turn off FM OK!
+  7[FM_NTC | CHIP]binary len:%d, seg num:%d
+  7[FM_NTC | CHIP]chip_id:0x%04x
+  7[FM_NTC | CHIP]coeff,[seg_id:%d],  [seg_len:%d]
+  7[FM_NTC | CHIP]cqi file:%d
+  7[FM_NTC | CHIP]fm sys error, reset hw
+  7[FM_NTC | CHIP]freq %d, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x, 0x%04x
+  7[FM_NTC | CHIP]open "%s" ok
+  7[FM_NTC | CHIP]patch,[seg_id:%d],  [seg_len:%d]
+  7[FM_NTC | CHIP]pkt_size:%d
+  7[FM_NTC | CHIP]pwr on seq ok
+  7[FM_NTC | CHIP]read "%s" full data
+  7[FM_NTC | CHIP]read "%s" part data
+
+=== GPU/Mali (showing 80/84) ===
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/
+  ASSERT failed: !mali_timeline_is_empty(timeline)
+  ASSERT failed: ( waiter_new->point - timeline->point_oldest) < MALI_TIMELINE_MAX_POINT_SPAN
+  ASSERT failed: (-waiter_new->point + timeline->point_next) < MALI_TIMELINE_MAX_POINT_SPAN
+  ASSERT failed: MALI_TIMELINE_MAX > timeline->id
+  ASSERT failed: MALI_TIMELINE_NONE == id
+  ASSERT failed: MALI_TIMELINE_NO_POINT != point
+  ASSERT failed: MALI_TIMELINE_NO_POINT == point
+  ASSERT failed: MALI_TIMELINE_SOFT == timeline->id
+  ASSERT failed: MALI_TIMELINE_SYSTEM_LOCKED(system)
+  ASSERT failed: MALI_TIMELINE_TRACKER_MAGIC == tracker->magic
+  ASSERT failed: MALI_TIMELINE_TRACKER_MAX > tracker->type
+  ASSERT failed: MALI_TIMELINE_TRACKER_MAX > type
+  ASSERT failed: MALI_TIMELINE_TRACKER_SOFT == tracker->type
+  ASSERT failed: MALI_TRUE == group->power_is_on
+  ASSERT failed: MALI_TRUE == job->activated
+  ASSERT failed: mali_timeline_is_point_on(timeline, point)
+  ASSERT failed: mali_timeline_is_point_on(timeline, tracker->point)
+  ASSERT failed: timeline_id < MALI_TIMELINE_MAX || timeline_id == MALI_TIMELINE_NONE
+  Creating Mali-450 L2 cache core for GP
+  Creating Mali-450 L2 cache core for PP group 0
+  Creating Mali-450 L2 cache core for PP group 1
+  Found Mali GPU Mali-400 MP r%up%u
+  Found Mali GPU Mali-450 MP r%up%u
+  Mali-400 MP
+  Mali-450 MP
+  Missing mandatory resources, Mali-450 needs DLBU, Broadcast unit, virtual PP core and virtual MMU
+  mali-utgard
+  mali_timeline_cancel_sync_fence_waiters
+  mali_timeline_debug_get_tracker_state
+  mali_timeline_debug_print_system
+  mali_timeline_debug_print_timeline
+  mali_timeline_debug_print_tracker
+  mali_timeline_destroy
+  mali_timeline_event
+  mali_timeline_fence_copy_uk_fence
+  mali_timeline_fence_num_waiters
+  mali_timeline_fence_wait
+  mali_timeline_fence_wait_activate
+  mali_timeline_fence_wait_check_status
+  mali_timeline_fence_wait_tracker_free
+  mali_timeline_fence_wait_tracker_is_activated
+  mali_timeline_has_no_trackers
+  mali_timeline_insert_tracker
+  mali_timeline_insert_waiter
+  mali_timeline_is_empty
+  mali_timeline_is_full
+  mali_timeline_is_point_on
+  mali_timeline_is_point_released
+  mali_timeline_is_point_valid
+  mali_timeline_sync_fence_activate
+  mali_timeline_sync_fence_callback
+  mali_timeline_sync_fence_create
+  mali_timeline_sync_fence_create fail!return -1, sync_fence_acc=%x
+  mali_timeline_sync_fence_create() fail!, return sync_fd=%x
+  mali_timeline_sync_fence_create: mali_sync_fence_merge! sync_fence_acc=%x
+  mali_timeline_sync_fence_create: mali_sync_fence_merge! sync_fence_acc=%x, sync_fence=%x
+  mali_timeline_sync_fence_create: mali_sync_timeline_create_signaled_fence! sync_fence_acc=%x
+  mali_timeline_sync_fence_create: mali_timeline_sync_fence_create_and_add_tracker!
+  mali_timeline_sync_fence_create: sync_fence_fdget! fence->sync_fd=%x, sync_fence=%x
+  mali_timeline_sync_fence_create_and_add_tracker
+  mali_timeline_system_abort
+  mali_timeline_system_add_tracker
+  mali_timeline_system_allocate_waiters
+  mali_timeline_system_create
+  mali_timeline_system_create_waiters_and_unlock
+  mali_timeline_system_destroy
+  mali_timeline_system_get_latest_point
+  mali_timeline_system_get_zeroed_waiter
+  mali_timeline_system_release_waiter
+  mali_timeline_system_release_waiter_list
+  mali_timeline_system_stop_timer
+  mali_timeline_system_tracker_get
+  mali_timeline_system_tracker_put
+  mali_timeline_timer_callback
+  mali_timeline_tracker_activate
+  mali_timeline_tracker_init
+
+=== Android/Security/SELinux (showing 80/115) ===
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/trustzone/tz_secure_clock.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/kernel/seccomp.c
+  3SELinux:  policydb version %d does not match my version range %d-%d
+  3SELinux:  unable to find policy compat info for version %d
+  3SELinux: compatibility lookup failed for policy version %d
+  3SELinux: refusing to write policy version %d.  Because it is less than version %d
+  3SELinux: security policydb version %d (MLS) not backwards compatible
+  3[OVL] mt8127 KREE_AllocSecurchunkemem handle=0x%x 
+  3[OVL] mt8127 KREE_AllocSecurechunkmem fail, ret=%d 
+  3[OVL] mt8127 KREE_CreateSession fail, ret=%d
+  3[OVL] mt8127 KREE_TeeServiceCall(TZCMD_DDP_SECURE_MVA_MAP) fail, ret=%d 
+  3[OVL] mt8127 KREE_TeeServiceCall(TZCMD_DDP_SECURE_MVA_UNMAP) fail, ret=%d 
+  3[OVL] mt8127 KREE_UnreferenceSecurechunkmem fail, ret=%d 
+  3[OVL] mt8127 KREE_UnreferenceSecurechunkmem handle=0x%0x 
+  3ashmem: failed to create slab cache
+  3ashmem: failed to register misc device!
+  3ashmem: failed to unregister misc device!
+  6[GCPU Kernel] [%s] [%d] *** ERROR: KREE_CloseSession error, ret = %x
+  6[GCPU Kernel] [%s] [%d] *** ERROR: KREE_CreateSession error, ret = %x
+  6[GCPU Kernel] [%s] [%d] *** ERROR: KREE_TeeServiceCall error, ret = %x
+  6ashmem: initialized
+  6ashmem: unloaded
+  Error: fail to control SMI DCM in MTEE (%d)
+  Error: fail to get op status of SMI DCM in MTEE (%d)
+  Error: fail to get status of SMI DCM in MTEE (%d)
+  KREE ADD MEM result = 0x%x
+  KREE test done!!!!
+  KREE_AllocSecurchunkemem handle=0x%x 
+  KREE_AllocSecurechunkmem
+  KREE_AllocSecurechunkmem fail, ret=%d 
+  KREE_AllocSecuremem
+  KREE_C
+  KREE_CloseSession
+  KREE_CreateSession
+  KREE_CreateSession (TA_MEM) Fail, ret=%d
+  KREE_CreateSession fail, ret=%d
+  KREE_GetTEETotalSize Fail, ret=%d
+  KREE_ReferenceSecurechunkmem
+  KREE_ReferenceSecuremem
+  KREE_ReferenceSecuremem Error: %d
+  KREE_RegisterSharedmem Error: %s
+  KREE_TeeS
+  KREE_TeeServiceCall
+  KREE_UnReferenceSecureMem Error 1: %d
+  KREE_UnReferenceSecureMem Error 2: %d
+  KREE_UnreferenceSecurechunkmem
+  KREE_UnreferenceSecurechunkmem: count = 0x%x
+  KREE_UnreferenceSecuremem
+  KREE_UnreferenceSecuremem: count = 0x%x
+  KREE_UnregisterSharedmem Error: %s
+  MTEE_MOD
+  MTEE_TZMEM
+  Seccomp:
+  TKREE_Al
+  TKREE_C
+  TKREE_G
+  TKREE_In
+  TKREE_Re
+  TKREE_Refe
+  TKREE_S
+  TKREE_TeeS
+  TKREE_Un
+  TKREE_Un?
+  TKREE_W
+  Ti4MTEE_SMI_DCM_C
+  Ti4MTEE_SMI_DCM_G
+  [%s] _tzmem_get_poolsize: KREE_CloseSession Error = 0x%x
+  [%s] _tzmem_get_poolsize: KREE_CreateSession Error = 0x%x
+  [%s] _tzmem_get_poolsize: KREE_GetSecurechunkReleaseSize Error = 0x%x
+  [CMDQ_MSG]KREE_TeeServiceCall OK
+  [CMDQ_MSG]KREE_TeeServiceCall tzRes =0x%x
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_DUMP_REG) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_INTR_CALLBACK) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_OVL_BACKUP_REG) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_OVL_CONFIG_LAYER_ADDR) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_OVL_RESTORE_REG) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_REGISTER_INTR) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_SECURE_MVA_MAP) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_SECURE_MVA_UNMAP) fail, ret=%d 
+  [DDP]error:KREE_TeeServiceCall(TZCMD_DDP_SET_DEBUG_LOG) fail, ret=%d 
+
+=== Machine/DT/Board (showing 80/643) ===
+  %s - MT8127 - 0x%x - 0x%x - 0x%x - 0x%x - 
+  (IDME) cannot read %s
+  (IDME) mac_addr: xx:xx:xx:%02x:%02x:%02x
+  (IDME) wrong mac_addr '%s', expected format 10AE60112233
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/common/fiq_glue_setup.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/kernel/hw_breakpoint.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/kernel/perf_event.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/camera_isp.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_clkmgr.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_pm_ldo.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_ptp.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_spm.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mm/dma-mapping.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mm/ioremap.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-exec.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-merge.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-settings.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-sysfs.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk.h
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/cfq-iosched.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/elevator.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/genhd.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/ablkcipher.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/algapi.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/blkcipher.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/amba/bus.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/bus.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/class.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dd.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/devres.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dma-buf.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dma-mapping.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/driver.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/firmware_class.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/power/qos.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/power/wakeup.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/syscore.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/char/misc.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq_governor.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq_interactive.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/gpio/devres.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/gpio/gpiolib.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/hid/hid-core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/hid/hid-input.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/hid/hid-samsung.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/hid/usbhid/hid-core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/hid/usbhid/hid-quirks.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/i2c/i2c-core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/i2c/i2c-dev.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/input/input.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/md/dm-io.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/md/dm.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/media/rc/lirc_dev.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif_dma.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+
+=== Filesystem/Mount (showing 80/357) ===
+  %sEXT4-fs (%s): %pV
+  %u:%u-fuseblk
+  &ext4__aio_mutex[i]
+  &ext4__ioend_wq[i]
+  &ext4_li_mtx
+  &fuse_iolog_lock
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/ext4_jbd2.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/extents.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/inode.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/mballoc.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/page-io.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/ext4/super.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/fuse/dev.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/fs/fuse/file.c
+  0EXT4-fs: no memory for groupinfo slab cache
+  2EXT4-fs error (device %s) in %s:%d: %s
+  2EXT4-fs error (device %s): %s:%d: 
+  2EXT4-fs error (device %s): %s:%d: comm %s: %pV
+  2EXT4-fs error (device %s): %s:%d: group %u, 
+  2EXT4-fs error (device %s): %s:%d: inode #%lu: block %llu: comm %s: %pV
+  2EXT4-fs error (device %s): %s:%d: inode #%lu: block %llu: comm %s: path %s: %pV
+  2EXT4-fs error (device %s): %s:%d: inode #%lu: comm %s: %pV
+  2EXT4-fs error (device %s): %s:%d: inode #%lu: comm %s: path %s: %pV
+  2EXT4-fs: error %d creating inode table initialization thread
+  3EXT4-fs: %s:%d: aborting transaction: %s in %s
+  3EXT4-fs: %s:%d: inode on nonexistent device
+  3EXT4-fs: Invalid sb specification: %s
+  3EXT4-fs: failed to create DIO workqueue
+  3[WMT-CORE][E]%s(%d):WMT-CORE: EFUSE_CMD iRet(%d) cmd len err(%d, %d) 
+  3[WMT-CORE][E]%s(%d):WMT-CORE: wmt_efuse_rw fail: chip is powered off
+  3[WMT-DEV][I]%s:read combo chip efuse (0x%08x) with mask (0x%08x) %s, value = 0x%08x
+  3[WMT-DEV][I]%s:write combo chip efuse (0x%08x) with value (0x%08x) %s
+  3[WMT-IC][E]%s(%d):wmt_core:read A die efuse CMD fail(%d),size(%d)
+  3[WMT-IC][E]%s(%d):wmt_core:read A die efuse EVT fail(%d),size(%d)
+  3[WMT-IC][I]%s:read SOC Adie Efuse(0x120) value:0x%2x,0x%2x,0x%2x,0x%2x -> %s
+  3fuse:%s: EBUSY caused from that the directory,'%s', has alias. Use FUSE_USERS to find the reason. 
+  4EXT4-fs warning (device %s): %s:%d: %pV
+  4EXT4-fs: Warning: mounting with data=journal disables delayed allocation and O_DIRECT support!
+  4ext4_test_bit(bit=%d, block=%llu) = %d
+  4fuse: trying to steal weird page
+  5EXT4-fs (%s): initial error at time %u: %.*s:%d
+  5EXT4-fs (%s): last error at time %u: %.*s:%d
+  6[EXT4 FS bs=%lu, gc=%u, bpg=%lu, ipg=%lu, mo=%04x, mo2=%04x]
+  6fuse init (API version %i.%i)
+  7EXT4-fs: added group %u:%llu blocks(%llu free %llu reserved)
+  7EXT4-fs: adding %s group %u: %u blocks (%d free, %u reserved)
+  7EXT4-fs: adding a flex group with %d groups, flexbg size is %d:
+  7EXT4-fs: ext4_add_new_gdb: adding group block %lu
+  7EXT4-fs: extended group to %llu blocks
+  7fuse exit
+  7nop_test_refuse flag set to %d: we refuse.Now cat trace_options to see the result
+  Contact linux-ext4@vger.kernel.org if you think we should keep it.
+  EXT4-fs (device %s): panic forced after error
+  EXT4-fs panic from previous error
+  EXT4-fs: inode_readahead_blks must be 0 or a power of 2 smaller than 2^31
+  FUSEIO %s
+  FUSEIO log buffer overflow 
+  Fail to create fuse_log thread %d
+  INFRASYS_EFUSEC
+  MT_CG_INFRA_EFUSE
+  VFS: Can't find ext4 filesystem
+  VFS: Found ext4 filesystem with invalid superblock checksum.  Run e2fsck?
+  VFS: Found ext4 filesystem with unknown checksum algorithm.
+  [%s, line%04d] ERROR: mmap range error : length(0x%x),EFUSE_RANGE(0x%x)!
+  [WMT-LIB][D]%s:OPID_EFUSE_RW isWrite(%u) offset(0x%x) value(0x%x) mask(0x%x)
+  [WMT-LIB][D]%s:OPID_EFUSE_RW isWrite(%u) offset(0x%x) value(0x%x) mask(0x%x) ok
+  __ext4_ext_check_block
+  __ext4_forget
+  __ext4_get_inode_loc
+  __ext4_handle_dirty_metadata
+  __ext4_handle_dirty_super
+  __ext4_journal_get_create_access
+  __ext4_journal_get_write_access
+  __ext4_journal_start_sb
+  __ext4_journalled_writepage
+  __ext4_new_inode
+  __ext4_read_dirblock
+  _ext4_get_block
+  efuse_cmd
+  efuse_evt

@@ -1,0 +1,12 @@
+# MT8127 domain rules (non-Treble LOS 15.1 / BOARD_SEPOLICY_VERS := 27.0)
+# Avoided cm14's broad `get_prop(domain, mtk_property_type)` which violates Oreo neverallows
+# for isolated/untrusted apps. TODO: Expand per-domain allow rules from permissive avc logs.
+
+get_prop(system_server, mtk_property_type)
+get_prop(audioserver, mtk_property_type)
+get_prop(cameraserver, mtk_property_type)
+get_prop(mediaserver, mtk_property_type)
+get_prop(mediacodec, mtk_property_type)
+get_prop(surfaceflinger, mtk_property_type)
+get_prop(wificond, mtk_wifi_prop)
+get_prop(netd, mtk_wifi_prop)

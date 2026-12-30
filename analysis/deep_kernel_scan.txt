@@ -1,0 +1,928 @@
+Image size: 12685928 bytes (0xc19268)
+
+=== SEPOLICY HEADER ===
+magic=0xf97cff8c, label='SE Linux', policydb_version=26, config=0x1, syms=8, ocons=7
+
+=== TARGETED KERNEL PROBES ===
+
+[Camera SENSOR_DRVNAME / ID] (40/248):
+  $TGC2355_HUAQUANMIPIS
+  / TGC2355MIPIG
+  / TGC2356MIPIG
+  /(TGC2355_HUAQUANMIPIG
+  GC0312_BLXGetModuleID
+  GC0312_camera_sensor[%s] E
+  GC0312_camera_sensor[%s] E!
+  GC0312_camera_sensor[%s] E! currefps:%d
+  GC0312_camera_sensor[%s] Error ScenarioId setting
+  GC0312_camera_sensor[%s] Exit! shutter =%d, framelength =%d
+  GC0312_camera_sensor[%s] GC0312 get_imgsensor_id Read sensor id fail, write id: 0x%x, id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 get_imgsensor_id i2c write id: 0x%x, sensor id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 open Read sensor id fail, write id: 0x%x, id: 0x%x
+  GC0312_camera_sensor[%s] GC0312 open i2c write id: 0x%x, sensor id: 0x%x
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1.42x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1.97x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 1x, GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] GC0312MIPI analogic gain 2.78x , GC0312MIPI add pregain = %d
+  GC0312_camera_sensor[%s] SENSOR_FEATURE_GET_CROP_INFO scenarioId:%d
+  GC0312_camera_sensor[%s] SENSOR_SET_SENSOR_IHDR LE=%d, SE=%d, Gain=%d
+  GC0312_camera_sensor[%s] Warning: current_fps %d fps is not support, so use cap's setting: %d fps!
+  GC0312_camera_sensor[%s] current fps :%d
+  GC0312_camera_sensor[%s] enable = %d, framerate = %d 
+  GC0312_camera_sensor[%s] enable: %d
+  GC0312_camera_sensor[%s] error scenario_id = %d, we use preview scenario 
+  GC0312_camera_sensor[%s] feature_id = %d
+  GC0312_camera_sensor[%s] framerate = %d
+  GC0312_camera_sensor[%s] ihdr enable :%d
+  GC0312_camera_sensor[%s] le:0x%x, se:0x%x, gain:0x%x
+  GC0312_camera_sensor[%s] scenario_id = %d
+  GC0312_camera_sensor[%s] scenario_id = %d, framerate = %d
+  GC2355HUAQUANGetModuleID
+  GC2355_HUAQUANCapture
+  GC2355_HUAQUANControl
+  GC2355_HUAQUANGetResolution
+  GC2355_HUAQUANGetSensorID
+  GC2355_HUAQUANMIPISetMaxFramerateByScenario
+  GC2355_HUAQUANOpen
+  GC2355_HUAQUANPreview
+  GC2355_HUAQUANSetAutoFlickerMode
+
+[IMU/ALSPS driver names] (40/53):
+  3[Gsensor] %s %d : kxtj2_1009_delete_attr fail: %d
+  3[Gsensor] %s %d : kxtj2_1009_device register failed
+  KXTJ2_1009
+  KXTJ2_1009 Chip
+  KXTJ2_1009_CheckDeviceID 0x%x pass!
+  KXTJ2_1009_ReadData
+  KXTJ2_1009_ReadRawData
+  KXTJ2_1009_ReadRawData %04x %04x %04x
+  KXTJ2_1009_ReadSensorData
+  KXTJ2_1009_SetBWRate OK! 
+  KXTJ2_1009_SetDataFormat OK! 
+  KXTJ2_1009_SetPowerMode
+  KXTJ2_1009_power
+  MMC32G
+  [Gsensor] Gsensor not in suspend KXTJ2_1009_SetPowerMode!, enable_status = %d
+  [Gsensor] KXTJ2_1009_SetPowerMode %d!
+  bma220
+  bma222
+  bma222e
+  bma223
+  bma250
+  bma250e
+  bma253
+  bma255
+  bma280
+  kxtj2_1009
+  kxtj2_1009 read Dataformat failt 
+  kxtj2_1009 read rate failt 
+  kxtj2_1009_create_attr
+  kxtj2_1009_exit
+  kxtj2_1009_i2c_probe
+  kxtj2_1009_i2c_remove
+  kxtj2_1009_init
+  kxtj2_1009_init_client OK!
+  kxtj2_1009_open
+  kxtj2_1009_resume
+  kxtj2_1009_suspend
+  kxtj2_1009_unlocked_ioctl
+  kxtj2_local_init
+  mc3410
+
+[Mali version/driver] (7/7):
+  Creating Mali-450 L2 cache core for GP
+  Creating Mali-450 L2 cache core for PP group 0
+  Creating Mali-450 L2 cache core for PP group 1
+  Found Mali GPU Mali-450 MP r%up%u
+  Mali-450 MP
+  Missing mandatory resources, Mali-450 needs DLBU, Broadcast unit, virtual PP core and virtual MMU
+  mali-utgard
+
+[Audio / Speaker Amp] (40/145):
+  !! AudDrv SET_HEADSET_STATE arg:%lu 
+  4 ACCDET_BASE + %x=%x
+  4 INT_CON_ACCDET =%x
+  4 TOP_RST_ACCDET =%x
+  4 [accdet] set state in cable_type  status
+  4 [accdet] set state in cable_type = NO_DEVICE
+  4 accdet:going to send event %d
+  4 accdet:notify_sendKeyEvent !
+  4 accdet:sendKeyEvent wait
+  4ACCDET diable switch in 2.8v mode 
+  4ACCDET enable switch in 2.8v mode 
+  4ACCDET reset : reset start!! 
+  4ACCDET reset function test: reset finished!! 
+  4ACCDET use in 1.9V mode!! 
+  4ACCDET use in 2.8V mode!! 
+  4[Accdet] Headset has plugged out
+  4[Accdet] Headset has plugged out don't set accdet state
+  4[Accdet] Long press down (0x%x)
+  4[Accdet] Long press middle (0x%x)
+  4[Accdet] Long press up (0x%x)
+  4[Accdet] NEXT ..
+  4[Accdet] PLAY_PAUSE !
+  4[Accdet] PREVIOUS..
+  4[Accdet] Short press down (0x%x)
+  4[Accdet] Short press middle (0x%x)
+  4[Accdet] Short press up (0x%x)
+  4[Accdet] VOLUMDOWN..
+  4[Accdet] VOLUMUP ..
+  4[Accdet] ctia headset!!!
+  4[Accdet] do not send plug out event in hook switch
+  4[Accdet] do not send plug out event in plug out
+  4[Accdet] end call!
+  4[Accdet] in resume1: ACCDET_IRQ_STS = 0x%x
+  4[Accdet] in suspend1: ACCDET_IRQ_STS = 0x%x
+  4[Accdet] more than 5s MICBIAS : Disabled
+  4[Accdet] multi_key_detection: Headset has plugged out
+  4[Accdet] omtp headset!!!
+  4[Accdet] unkown key (0x%x)
+  4[Accdet]EINT func :plug-in
+  4[Accdet]EINT func :plug-out
+
+[Charging / Fuel gauge / Temp] (40/46):
+  %s:bq24296:detect=1;CT;1;type=%d;DV;1:NR
+  %s:bq24296:vbus_off=1;CT;1;DV;1:NR
+  %s:bq24296:vbus_on=1;CT;1;DV;1:NR
+  &tmp103->sensor_mutex
+  3****[bq24296_init] Unable to device register(%d)
+  3****[bq24296_init] Unable to register driver (%d)
+  3[bq24296_init] failed to register bq24296 i2c driver.
+  5[BATTERY] Battery is not exist, power off FAN5405 and system (%d)
+  5[bq24296_dump_register]:0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;0x%X;
+  5[bq24296_init] Success to register bq24296 i2c driver.
+  5[show_bq24296_access] 0x%x
+  5[store_bq24296_access] Please use "cat bq24296_access" to get value
+  5[store_bq24296_access] read bq24296 reg 0x%x with value 0x%x !
+  5[store_bq24296_access] write bq24296 reg 0x%x with value 0x%x !
+  5find BQ24296 device and register charger control.
+  5no BQ24296 device is found.
+  6******** bq24296_user_space_probe!! ********
+  6FATAL: TMP103 locked down, return faulty temperature %d, system will shutdown....
+  6TMP103 reads abnormal temperature %d
+  6TMP103 reads temperature %d, retrying... %d 
+  6WARNING: TMP103 retry failed, return last saved temperature %d
+  6[bq24296_driver_probe]
+  6[bq24296_init] init start
+  6[bq24296_shutdown] driver shutdown
+  6[store_bq24296_access]
+  6[store_bq24296_access] buf is %s and size is %d
+  Custom_Charging_Current
+  Custom_Charging_Mode
+  Tbq24296
+  bq24296
+  bq24296-user
+  bq24296:def:Charger_Status=%d;CT;1,Elaps_Sec=%ld;CT;1,iVol=%d;CT;1,fVol=%d;CT;1,lVol=%d;CT;1,SOC=%d;CT;1,Bat_aTemp=%d;CT;1,Vir_aTemp=%d;CT;1,Bat_pTemp=%ld;CT;1,Vir_pTemp=%ld;CT;1,b
+  bq24296:def:Charing_Over_14days=%d;CT;1,Total_Plug_Time=%ld;CT;1,Bat_Vol=%d;CT;1,UI_SOC=%d;CT;1,SOC=%d;CT;1,Bat_Temp=%d;CT;1,Vir_Avg_Temp=%ld;CT;1,Bat_Cycle_Count=%d;CT;1:NA
+  bq24296:def:POWER_STATUS_CHARGING=1;CT;1,cap=%u;CT;1:NR
+  bq24296:def:POWER_STATUS_DISCHARGING=1;CT;1,cap=%u;CT;1:NR
+  bq24296:def:Store_Demo_Mode=%d;CT;1,Total_Plug_Time=%ld;CT;1,Bat_Vol=%d;CT;1,UI_SOC=%d;CT;1,SOC=%d;CT;1,Bat_Temp=%d;CT;1,Vir_Avg_Temp=%ld;CT;1,Bat_Cycle_Count=%d;CT;1:NA
+  bq24296:def:time_soc15_soc0=1;CT;1,Init_Vol=%u;CT;1,Init_SOC=%d;CT;1,Elaps_Sec=%ld;CT;1:NA
+  bq24296:def:time_soc15_soc20=1;CT;1,Init_Vol=%u;CT;1,Init_SOC=%d;CT;1,Elaps_Sec=%ld;CT;1:NA
+  bq24296:def:time_soc95=1;CT;1,Elaps_Sec=%ld;CT;1:NA
+  bq24296_access
+
+[WiFi / BT / Connectivity] (40/226):
+  *mt6627_DspPatch
+  /etc/firmware/mt6627/mt6627_fm_v1_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v1_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v2_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v2_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v3_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v3_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v4_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v4_patch.bin
+  /etc/firmware/mt6627/mt6627_fm_v5_coeff.bin
+  /etc/firmware/mt6627/mt6627_fm_v5_patch.bin
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wl
+
+[Filesystems built-in] (8/8):
+  MSDOS
+  ext3
+  ext4
+  iso9660
+  msdos
+  ntfs
+  squashfs
+  vfat
+
+[USB / Gadget] (40/923):
+  %s: busy, Couldn't get musb_lock
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/usb20/musb_gadget_ep0.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/usb20/musb_host.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_accessory.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_adb.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_mass_storage.c
+  3[g_android]android_usb: Cannot enable '%s' (%d)
+  3[g_android]android_usb: Cannot enable ffs (%d)
+  3[g_android]android_usb: already %s
+  4%s %d: [MUSB]rx%d, packet/%d ready?
+  5[MUSB]%s %d: !enough, dynamic_fifo_usage_msk:0x%x,maxp:%d
+  5[MUSB]%s %d: %cX ep%d fifo %p count %d buf %p
+  5[MUSB]%s %d: %d
+  5[MUSB]%s %d: %d, %d
+  5[MUSB]%s %d: %p, pkt_sz %d, addr 0x%x, len %d, mode %d
+  5[MUSB]%s %d: %s
+  5[MUSB]%s %d: %s %s desc-addr=%x, addr=%x
+  5[MUSB]%s %d: %s OUT/RX pio fifo %d/%d, maxpacket %d
+  5[MUSB]%s %d: %s TX/IN %s len %d/%d, txcsr %04x, fifo %d/%d
+  5[MUSB]%s %d: %s active, deleting timer
+  5[MUSB]%s %d: %s active, igonre do_idle
+  5[MUSB]%s %d: %s busy, csr %04x
+  5[MUSB]%s %d: %s dma still busy?
+  5[MUSB]%s %d: %s done request %p,  %d/%d
+  5[MUSB]%s %d: %s hw%d urb %p spd%d dev%d ep%d%s h_addr%02x h_port%02x bytes %d
+  5[MUSB]%s %d: %s idle now
+  5[MUSB]%s %d: %s inactive, for idle timer for %lu ms
+  5[MUSB]%s %d: %s iso overrun on %p
+  5[MUSB]%s %d: %s old packet still ready , txcsr %03x
+  5[MUSB]%s %d: %s periph: enabled %s for %s %s, %smaxpacket %d
+  5[MUSB]%s %d: %s request %p, %d/%d fault %d
+  5[MUSB]%s %d: %s sendstall on %p
+  5[MUSB]%s %d: %s stalling, RXCSR %04x
+  5[MUSB]%s %d: %s stalling, txcsr %03x
+  5[MUSB]%s %d: %s, FIFO full
+  5[MUSB]%s %d: %s, incomprx
+  5[MUSB]%s %d: %s: %d/%d max ep, %d/%d memory
+  5[MUSB]%s %d: %s: %s stall
+  5[MUSB]%s %d: %s: %s: abort DMA --> %d
+  5[MUSB]%s %d: %s: ConfigData=0x%02x (%s)
+
+[Binder / IPC / Security] (39/39):
+  "%pF %p: objects to shrink %ld gfp_flags %s pgs_scanned %ld lru_pgs %ld cache items %ld delta %lld total_scan %ld", REC->shrink, REC->shr, REC->nr_objects_to_shrink, (REC->gfp_flag
+  "call_site=%lx ptr=%p bytes_req=%zu bytes_alloc=%zu gfp_flags=%s node=%d", REC->call_site, REC->ptr, REC->bytes_req, REC->bytes_alloc, (REC->gfp_flags) ? __print_flags(REC->gfp_fla
+  "call_site=%lx ptr=%p bytes_req=%zu bytes_alloc=%zu gfp_flags=%s", REC->call_site, REC->ptr, REC->bytes_req, REC->bytes_alloc, (REC->gfp_flags) ? __print_flags(REC->gfp_flags, "|",
+  "nr_succeeded=%lu nr_failed=%lu mode=%s reason=%s", REC->succeeded, REC->failed, __print_symbolic(REC->mode, {MIGRATE_ASYNC, "MIGRATE_ASYNC"}, {MIGRATE_SYNC_LIGHT, "MIGRATE_SYNC_LI
+  "order=%d may_writepage=%d gfp_flags=%s", REC->order, REC->may_writepage, (REC->gfp_flags) ? __print_flags(REC->gfp_flags, "|", {(unsigned long)(((( gfp_t)0x10u) | (( gfp_t)0x40u) 
+  "page=%p pfn=%lu order=%d migratetype=%d gfp_flags=%s", REC->page, REC->page ? ((unsigned long)((REC->page) - mem_map) + (0x80000000 >> 12)) : 0, REC->order, REC->migratetype, (REC
+  3binder: BINDER_SET_CONTEXT_MGR already set
+  3binder: BINDER_SET_CONTEXT_MGR bad uid %d != %d
+  3qtaguid: failed to create proc/.../xt_qtaguid
+  3qtaguid: failed to create xt_qtaguid/ctrl  file
+  3qtaguid: failed to create xt_qtaguid/stats file
+  4cgroup: %s (%d) created nested cgroup for controller "%s" which has incomplete hierarchy support. Nested cgroups may change behavior in the future.
+  4qtaguid: %s(): User space forgot to open /dev/xt_qtaguid? pid=%u tgid=%u uid=%u
+  GFP_KMEMCG
+  binder_ioctl
+  binder_ioctl_done
+  cgroups
+  init_user_ns
+  mm_vmscan_memcg_isolate
+  mm_vmscan_memcg_reclaim_begin
+  mm_vmscan_memcg_reclaim_end
+  mm_vmscan_memcg_softlimit_reclaim_begin
+  mm_vmscan_memcg_softlimit_reclaim_end
+  num_cgroups
+  syscall_or_cpuset
+  sysvipc
+  sysvipc/msg
+  sysvipc/sem
+  sysvipc/shm
+  xt_qtaguid
+  xt_qtaguid.ctrl_perms
+  xt_qtaguid.ctrl_write_limited
+  xt_qtaguid.debug_mask
+  xt_qtaguid.iface_perms
+  xt_qtaguid.max_sock_tags
+  xt_qtaguid.passive
+  xt_qtaguid.stats_perms
+  xt_qtaguid.stats_readall_limited
+  xt_qtaguid.tag_tracking_passive
+
+[Kernel source paths (sample)] (30/477):
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/common/fiq_glue_setup.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/kernel/hw_breakpoint.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/kernel/perf_event.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/camera_isp.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_clkmgr.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_pm_ldo.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_ptp.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_spm.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mm/dma-mapping.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/arch/arm/mm/ioremap.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-exec.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-merge.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-settings.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk-sysfs.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/blk.h
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/cfq-iosched.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/elevator.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/block/genhd.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/ablkcipher.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/algapi.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/crypto/blkcipher.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/amba/bus.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/bus.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/class.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/core.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dd.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/devres.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dma-buf.c
+  /mnt/build/workspace/ship_5373-austin-build/PRODUCT/austin/VARIANT/user/label/PRODUCT_BUILD_DUAL_EXEC/kernel/mediatek/mt8127/3.10/drivers/base/dma-mapping.c
+
+=== EXACT SUBSTRING PRESENCE IN KERNEL IMAGE ===
+  absent         : sdcardfs
+  absent         : f2fs
+  PRESENT (   9): squashfs
+  PRESENT (   3): iso9660
+  absent         : ecryptfs
+  absent         : ufsd
+  absent         : binder_devices
+  absent         : hwbinder
+  absent         : vndbinder
+  PRESENT (   1): seccomp
+  absent         : prctl_set_seccomp
+  PRESENT (  14): xt_qtaguid
+  PRESENT (   1): xt_IDLETIMER
+  absent         : xt_rpfilter
+  absent         : xt_HARDIDLETIMER
+  absent         : ip6t_rpfilter
+  absent         : bpf_jit
+  absent         : SO_ATTACH_FILTER
+  absent         : dm-verity
+  absent         : dm-crypt
+  PRESENT (   1): dm_crypt
+  PRESENT (   2): cpuset
+  absent         : memory.limit_in_bytes
+  absent         : pids.max
+  absent         : blkio
+  PRESENT (  33): zram
+  absent         : lz4
+  PRESENT (  24): lzo
+  PRESENT (  14): ksm
+  absent         : uksm
+  absent         : pstore
+  absent         : ramoops
+  absent         : android,ramoops
+  PRESENT (   3): mtk-msdc
+  absent         : msdc_hw
+  absent         : mmcblk0boot0
+  PRESENT ( 668): mali
+  absent         : r4p0
+  absent         : r5p0
+  absent         : r5p1
+  absent         : r6p0
+  absent         : r7p0
+  absent         : r8p0
+  PRESENT (   4): TMP103
+  PRESENT (  70): bq24296
+  absent         : fan5405
+  PRESENT (  12): nt51021
+  PRESENT (  12): ota7290b
+  PRESENT (   4): gt91xx
+  PRESENT (   3): Goodix 967
+  PRESENT (  28): kxtj2_1009
+  PRESENT (   2): bma222
+  PRESENT (   2): bma250
+  absent         : mc3430
+  PRESENT (   2): mc3410
+  PRESENT (  42): GC0312
+  PRESENT ( 150): GC2355
+  PRESENT (  53): SP0A19
+  PRESENT (   5): SP2509
+  absent         : OV2680
+  absent         : OV9760
+  PRESENT (  36): mt6627
+  PRESENT (  35): MT6627
+  PRESENT (   1): MT6625
+  PRESENT (  14): MT6323
+  absent         : IN_HOUSE_TEE
+  absent         : mtee
+  absent         : tz_driver
+  PRESENT (   1): SELinux:  Initializing
+  absent         : selinux_enforcing
+  PRESENT (  12): idme
+  absent         : __idme
+  PRESENT (   2): /proc/idme
+  PRESENT (  10): mt65xx
+  PRESENT ( 657): mt8127
+  PRESENT (  17): MT8127
+  PRESENT ( 954): austin
+  absent         : ford
+  absent         : init.mt8127
+  PRESENT (   1): Linux version
+  absent         : sys_setns
+  absent         : user_namespace
+  absent         : overlayfs
+  absent         : CONFIG_OVERLAY_FS
+  PRESENT (   4): fuse_conn
+  PRESENT (   1): hid-generic
+  absent         : snd_soc
+  PRESENT (   1): alsa
+  absent         : DEVPTS
+  PRESENT (   3): devpts
+  absent         : pts/
+  PRESENT (  76): ipv6
+  PRESENT (   4): ip6_tables
+  PRESENT (   1): xfrm_user
+  PRESENT (   2): esp4
+  PRESENT (   2): ah4
+
+=== KERNEL DRIVER SUBDIRS FROM ASSERT/SOURCE PATHS ===
+  kernel/mediatek/mt8127/3.10/arch/arm/common/fiq_glue_setup.c
+  kernel/mediatek/mt8127/3.10/arch/arm/kernel/hw_breakpoint.c
+  kernel/mediatek/mt8127/3.10/arch/arm/kernel/perf_event.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/camera_isp.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_clkmgr.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_pm_ldo.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_ptp.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mach-mt8127/mt_spm.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mm/dma-mapping.c
+  kernel/mediatek/mt8127/3.10/arch/arm/mm/ioremap.c
+  kernel/mediatek/mt8127/3.10/block/blk-core.c
+  kernel/mediatek/mt8127/3.10/block/blk-exec.c
+  kernel/mediatek/mt8127/3.10/block/blk-merge.c
+  kernel/mediatek/mt8127/3.10/block/blk-settings.c
+  kernel/mediatek/mt8127/3.10/block/blk-sysfs.c
+  kernel/mediatek/mt8127/3.10/block/blk.h
+  kernel/mediatek/mt8127/3.10/block/cfq-iosched.c
+  kernel/mediatek/mt8127/3.10/block/elevator.c
+  kernel/mediatek/mt8127/3.10/block/genhd.c
+  kernel/mediatek/mt8127/3.10/crypto/ablkcipher.c
+  kernel/mediatek/mt8127/3.10/crypto/algapi.c
+  kernel/mediatek/mt8127/3.10/crypto/blkcipher.c
+  kernel/mediatek/mt8127/3.10/drivers/amba/bus.c
+  kernel/mediatek/mt8127/3.10/drivers/base/bus.c
+  kernel/mediatek/mt8127/3.10/drivers/base/class.c
+  kernel/mediatek/mt8127/3.10/drivers/base/core.c
+  kernel/mediatek/mt8127/3.10/drivers/base/dd.c
+  kernel/mediatek/mt8127/3.10/drivers/base/devres.c
+  kernel/mediatek/mt8127/3.10/drivers/base/dma-buf.c
+  kernel/mediatek/mt8127/3.10/drivers/base/dma-mapping.c
+  kernel/mediatek/mt8127/3.10/drivers/base/driver.c
+  kernel/mediatek/mt8127/3.10/drivers/base/firmware_class.c
+  kernel/mediatek/mt8127/3.10/drivers/base/power/qos.c
+  kernel/mediatek/mt8127/3.10/drivers/base/power/wakeup.c
+  kernel/mediatek/mt8127/3.10/drivers/base/syscore.c
+  kernel/mediatek/mt8127/3.10/drivers/char/misc.c
+  kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq.c
+  kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq_governor.c
+  kernel/mediatek/mt8127/3.10/drivers/cpufreq/cpufreq_interactive.c
+  kernel/mediatek/mt8127/3.10/drivers/gpio/devres.c
+  kernel/mediatek/mt8127/3.10/drivers/gpio/gpiolib.c
+  kernel/mediatek/mt8127/3.10/drivers/hid/hid-core.c
+  kernel/mediatek/mt8127/3.10/drivers/hid/hid-input.c
+  kernel/mediatek/mt8127/3.10/drivers/hid/hid-samsung.c
+  kernel/mediatek/mt8127/3.10/drivers/hid/usbhid/hid-core.c
+  kernel/mediatek/mt8127/3.10/drivers/hid/usbhid/hid-quirks.c
+  kernel/mediatek/mt8127/3.10/drivers/i2c/i2c-core.c
+  kernel/mediatek/mt8127/3.10/drivers/i2c/i2c-dev.c
+  kernel/mediatek/mt8127/3.10/drivers/input/input.c
+  kernel/mediatek/mt8127/3.10/drivers/md/dm-io.c
+  kernel/mediatek/mt8127/3.10/drivers/md/dm.c
+  kernel/mediatek/mt8127/3.10/drivers/media/rc/lirc_dev.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/btif/mt8127/hal_btif_dma.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/btm_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/psm_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/stp_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/wmt_conf.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/wmt_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/wmt_ctrl.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/wmt_ic_soc.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/core/wmt_lib.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/linux/pri/wmt_dev.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/common/linux/pub/osal.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/common/wlan_bow.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/common/wlan_lib.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/common/wlan_oid.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/common/wlan_p2p.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/aaa_fsm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/ais_fsm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/assoc.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/auth.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/bss.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/cnm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/hem_mbox.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/p2p_func.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/p2p_scan.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/p2p_state.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/rlm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/rlm_domain.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/rlm_obss.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/saa_fsm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/sec_fsm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/stats.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/swcr.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/tdls.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/mgmt/tdls_com.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/cmd_buf.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/nic.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/nic_cmd_event.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/nic_pwr_mgt.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/nic_rx.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/nic_tx.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/nic/que_mgt.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_cfg80211.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_init.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_kal.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_p2p_cfg80211.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_p2p_kal.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_proc.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_rst.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_wext.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/gl_wext_priv.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/connectivity/conn_soc/drv_wlan/mt_wifi/wlan/os/linux/platform.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/dispsys/mt8127/ddp_cmdq.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/dispsys/mt8127/ddp_cmdq_sec.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/dispsys/mt8127/ddp_debug.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/emi_mpu/mt8127/emi_mpu.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/freqhopping/mt_freqhopping_drv.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_broadcast.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_dlbu.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_dma.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_dma.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_gp.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_gp_job.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_gp_scheduler.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_group.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_group.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_hw_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_kernel_core.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_kernel_descriptor_mapping.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_l2_cache.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_mem_validation.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_mmu.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_mmu_page_directory.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_osk_bitops.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pm_domain.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pmu.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pp.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pp.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pp_job.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pp_job.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_pp_scheduler.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_session.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_soft_job.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_spinlock_reentrant.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_spinlock_reentrant.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_timeline.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_timeline.h
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_timeline_fence_wait.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_timeline_sync_fence.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/common/mali_user_settings_db.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_kernel_linux.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_kernel_sysfs.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_memory.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_memory_block_alloc.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_memory_dma_buf.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_memory_external.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_memory_os_alloc.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_low_level_mem.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_mali.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_notification.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_pm.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_profiling.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_timers.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_wait_queue.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_osk_wq.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_pmu_power_up_down.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_sync.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_ukk_soft_job.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/gpu/mt8127/mali/mali/linux/mali_ukk_timeline.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/kernel/fiq_smp_call.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/keypad/kpd.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/m4u/mt8127/m4u_kernel.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/m4u/mt8127/m4u_priv.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/mmc-host/mt8127/sd.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/smi/mt8127/mau.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/smi/mt8127/smi_common_decouple.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/smi/mt8127/smi_debug.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/sound/mt8127/AudDrv_Kernel.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/thermal/mt8127/mtk_thermal_platform.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/trustzone/tz_secure_clock.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/usb20/musb_gadget_ep0.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/usb20/musb_host.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/video/mt8127/disp_drv.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/video/mt8127/mtkfb.c
+  kernel/mediatek/mt8127/3.10/drivers/misc/mediatek/wdk/wd_common_drv.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/core.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/host.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/mmc.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/sd.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/sdio.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/sdio_irq.c
+  kernel/mediatek/mt8127/3.10/drivers/mmc/core/sdio_ops.c
+  kernel/mediatek/mt8127/3.10/drivers/mtd/mtd_blkdevs.c
+  kernel/mediatek/mt8127/3.10/drivers/mtd/nand/nand_base.c
+  kernel/mediatek/mt8127/3.10/drivers/net/tun.c
+  kernel/mediatek/mt8127/3.10/drivers/net/usb/usbnet.c
+  kernel/mediatek/mt8127/3.10/drivers/power/power_supply_core.c
+  kernel/mediatek/mt8127/3.10/drivers/rtc/class.c
+  kernel/mediatek/mt8127/3.10/drivers/rtc/hctosys.c
+  kernel/mediatek/mt8127/3.10/drivers/scsi/scsi_error.c
+  kernel/mediatek/mt8127/3.10/drivers/scsi/scsi_lib.c
+  kernel/mediatek/mt8127/3.10/drivers/scsi/scsi_scan.c
+  kernel/mediatek/mt8127/3.10/drivers/spi/spi.c
+  kernel/mediatek/mt8127/3.10/drivers/staging/android/ion/ion.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/n_tty.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/pty.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/serial/serial_core.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_audit.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_buffer.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_io.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_ldisc.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_mutex.c
+  kernel/mediatek/mt8127/3.10/drivers/tty/tty_port.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/core/hcd.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/core/urb.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/android.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/composite.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/configfs.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_accessory.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_adb.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_fs.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/f_mass_storage.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/u_ether.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/gadget/u_serial.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/phy/phy.c
+  kernel/mediatek/mt8127/3.10/drivers/usb/serial/usb-serial.c
+  kernel/mediatek/mt8127/3.10/drivers/video/fb_draw.h
+  kernel/mediatek/mt8127/3.10/fs/aio.c
+  kernel/mediatek/mt8127/3.10/fs/attr.c
+  kernel/mediatek/mt8127/3.10/fs/bio.c
+  kernel/mediatek/mt8127/3.10/fs/block_dev.c
+  kernel/mediatek/mt8127/3.10/fs/buffer.c
+  kernel/mediatek/mt8127/3.10/fs/char_dev.c
+  kernel/mediatek/mt8127/3.10/fs/configfs/configfs_internal.h
+  kernel/mediatek/mt8127/3.10/fs/dcache.c
+  kernel/mediatek/mt8127/3.10/fs/ext3/inode.c
+  kernel/mediatek/mt8127/3.10/fs/ext3/super.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/ext4_jbd2.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/extents.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/inode.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/mballoc.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/page-io.c
+  kernel/mediatek/mt8127/3.10/fs/ext4/super.c
+  kernel/mediatek/mt8127/3.10/fs/fat/fatent.c
+  kernel/mediatek/mt8127/3.10/fs/fcntl.c
+  kernel/mediatek/mt8127/3.10/fs/file_table.c
+  kernel/mediatek/mt8127/3.10/fs/fs-writeback.c
+  kernel/mediatek/mt8127/3.10/fs/fuse/dev.c
+  kernel/mediatek/mt8127/3.10/fs/fuse/file.c
+  kernel/mediatek/mt8127/3.10/fs/inode.c
+  kernel/mediatek/mt8127/3.10/fs/isofs/compress.c
+  kernel/mediatek/mt8127/3.10/fs/jbd/checkpoint.c
+  kernel/mediatek/mt8127/3.10/fs/jbd/commit.c
+  kernel/mediatek/mt8127/3.10/fs/jbd/journal.c
+  kernel/mediatek/mt8127/3.10/fs/jbd2/checkpoint.c
+  kernel/mediatek/mt8127/3.10/fs/jbd2/journal.c
+  kernel/mediatek/mt8127/3.10/fs/jbd2/transaction.c
+  kernel/mediatek/mt8127/3.10/fs/namei.c
+  kernel/mediatek/mt8127/3.10/fs/namespace.c
+  kernel/mediatek/mt8127/3.10/fs/notify/inotify/inotify_fsnotify.c
+  kernel/mediatek/mt8127/3.10/fs/notify/inotify/inotify_user.c
+  kernel/mediatek/mt8127/3.10/fs/proc/generic.c
+  kernel/mediatek/mt8127/3.10/fs/proc/inode.c
+  kernel/mediatek/mt8127/3.10/fs/proc/proc_sysctl.c
+  kernel/mediatek/mt8127/3.10/fs/splice.c
+  kernel/mediatek/mt8127/3.10/fs/super.c
+  kernel/mediatek/mt8127/3.10/fs/sync.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/dir.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/file.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/group.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/inode.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/symlink.c
+  kernel/mediatek/mt8127/3.10/fs/sysfs/sysfs.h
+  kernel/mediatek/mt8127/3.10/include/linux/gfp.h
+  kernel/mediatek/mt8127/3.10/include/linux/iocontext.h
+  kernel/mediatek/mt8127/3.10/include/linux/kref.h
+  kernel/mediatek/mt8127/3.10/include/linux/netdevice.h
+  kernel/mediatek/mt8127/3.10/include/linux/skbuff.h
+  kernel/mediatek/mt8127/3.10/include/linux/thread_info.h
+  kernel/mediatek/mt8127/3.10/include/linux/usb.h
+  kernel/mediatek/mt8127/3.10/include/media/lirc_dev.h
+  kernel/mediatek/mt8127/3.10/include/net/ip.h
+  kernel/mediatek/mt8127/3.10/include/net/netfilter/nf_tproxy_core.h
+  kernel/mediatek/mt8127/3.10/include/net/request_sock.h
+  kernel/mediatek/mt8127/3.10/include/net/sch_generic.h
+  kernel/mediatek/mt8127/3.10/include/net/sock.h
+  kernel/mediatek/mt8127/3.10/include/trace/../../drivers/staging/android/trace/sync.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/amz_atrace.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/block.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/cpufreq_interactive.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/irq.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/kmem.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/module.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/napi.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/net.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/power.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/printk.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/sched.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/scsi.h
+  kernel/mediatek/mt8127/3.10/include/trace/events/timer.h
+  kernel/mediatek/mt8127/3.10/init/main.c
+  kernel/mediatek/mt8127/3.10/kernel/async.c
+  kernel/mediatek/mt8127/3.10/kernel/audit_watch.c
+  kernel/mediatek/mt8127/3.10/kernel/auditsc.c
+  kernel/mediatek/mt8127/3.10/kernel/capability.c
+  kernel/mediatek/mt8127/3.10/kernel/cgroup.c
+  kernel/mediatek/mt8127/3.10/kernel/cpu.c
+  kernel/mediatek/mt8127/3.10/kernel/cpu/idle.c
+  kernel/mediatek/mt8127/3.10/kernel/events/callchain.c
+  kernel/mediatek/mt8127/3.10/kernel/events/core.c
+  kernel/mediatek/mt8127/3.10/kernel/exit.c
+  kernel/mediatek/mt8127/3.10/kernel/fork.c
+  kernel/mediatek/mt8127/3.10/kernel/futex.c
+  kernel/mediatek/mt8127/3.10/kernel/hrtimer.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/chip.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/devres.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/handle.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/irqdomain.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/manage.c
+  kernel/mediatek/mt8127/3.10/kernel/irq/spurious.c
+  kernel/mediatek/mt8127/3.10/kernel/irq_work.c
+  kernel/mediatek/mt8127/3.10/kernel/kmod.c
+  kernel/mediatek/mt8127/3.10/kernel/kthread.c
+  kernel/mediatek/mt8127/3.10/kernel/params.c
+  kernel/mediatek/mt8127/3.10/kernel/posix-cpu-timers.c
+  kernel/mediatek/mt8127/3.10/kernel/posix-timers.c
+  kernel/mediatek/mt8127/3.10/kernel/power/hibernate.c
+  kernel/mediatek/mt8127/3.10/kernel/power/qos.c
+  kernel/mediatek/mt8127/3.10/kernel/power/suspend_test.c
+  kernel/mediatek/mt8127/3.10/kernel/power/swap.c
+  kernel/mediatek/mt8127/3.10/kernel/power/tuxonice_prepare_image.c
+  kernel/mediatek/mt8127/3.10/kernel/printk.c
+  kernel/mediatek/mt8127/3.10/kernel/ptrace.c
+  kernel/mediatek/mt8127/3.10/kernel/rcutree.c
+  kernel/mediatek/mt8127/3.10/kernel/rcutree_plugin.h
+  kernel/mediatek/mt8127/3.10/kernel/res_counter.c
+  kernel/mediatek/mt8127/3.10/kernel/resource.c
+  kernel/mediatek/mt8127/3.10/kernel/rtmutex.c
+  kernel/mediatek/mt8127/3.10/kernel/rtmutex.h
+  kernel/mediatek/mt8127/3.10/kernel/sched/core.c
+  kernel/mediatek/mt8127/3.10/kernel/sched/fair.c
+  kernel/mediatek/mt8127/3.10/kernel/sched/rt.c
+  kernel/mediatek/mt8127/3.10/kernel/seccomp.c
+  kernel/mediatek/mt8127/3.10/kernel/signal.c
+  kernel/mediatek/mt8127/3.10/kernel/smp.c
+  kernel/mediatek/mt8127/3.10/kernel/smpboot.c
+  kernel/mediatek/mt8127/3.10/kernel/softirq.c
+  kernel/mediatek/mt8127/3.10/kernel/srcu.c
+  kernel/mediatek/mt8127/3.10/kernel/stacktrace.c
+  kernel/mediatek/mt8127/3.10/kernel/stop_machine.c
+  kernel/mediatek/mt8127/3.10/kernel/time/clockevents.c
+  kernel/mediatek/mt8127/3.10/kernel/time/clocksource.c
+  kernel/mediatek/mt8127/3.10/kernel/time/sched_clock.c
+  kernel/mediatek/mt8127/3.10/kernel/time/tick-broadcast.c
+  kernel/mediatek/mt8127/3.10/kernel/time/tick-sched.c
+  kernel/mediatek/mt8127/3.10/kernel/time/timekeeping.c
+  kernel/mediatek/mt8127/3.10/kernel/timer.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/ring_buffer.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace.h
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace_event_perf.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace_events.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace_events_filter.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace_output.c
+  kernel/mediatek/mt8127/3.10/kernel/trace/trace_sched_switch.c
+  kernel/mediatek/mt8127/3.10/kernel/tracepoint.c
+  kernel/mediatek/mt8127/3.10/kernel/watchdog.c
+  kernel/mediatek/mt8127/3.10/kernel/workqueue.c
+  kernel/mediatek/mt8127/3.10/lib/devres.c
+  kernel/mediatek/mt8127/3.10/lib/idr.c
+  kernel/mediatek/mt8127/3.10/lib/klist.c
+  kernel/mediatek/mt8127/3.10/lib/kobject.c
+  kernel/mediatek/mt8127/3.10/lib/kobject_uevent.c
+  kernel/mediatek/mt8127/3.10/lib/plist.c
+  kernel/mediatek/mt8127/3.10/lib/scatterlist.c
+  kernel/mediatek/mt8127/3.10/lib/timerqueue.c
+  kernel/mediatek/mt8127/3.10/lib/vsprintf.c
+  kernel/mediatek/mt8127/3.10/mm/backing-dev.c
+  kernel/mediatek/mt8127/3.10/mm/bootmem.c
+  kernel/mediatek/mt8127/3.10/mm/dmapool.c
+  kernel/mediatek/mt8127/3.10/mm/filemap.c
+  kernel/mediatek/mt8127/3.10/mm/ksm.c
+  kernel/mediatek/mt8127/3.10/mm/memblock.c
+  kernel/mediatek/mt8127/3.10/mm/memory.c
+  kernel/mediatek/mt8127/3.10/mm/mmap.c
+  kernel/mediatek/mt8127/3.10/mm/page-writeback.c
+  kernel/mediatek/mt8127/3.10/mm/page_alloc.c
+  kernel/mediatek/mt8127/3.10/mm/percpu-vm.c
+  kernel/mediatek/mt8127/3.10/mm/percpu.c
+  kernel/mediatek/mt8127/3.10/mm/rmap.c
+  kernel/mediatek/mt8127/3.10/mm/shmem.c
+  kernel/mediatek/mt8127/3.10/mm/slab_common.c
+  kernel/mediatek/mt8127/3.10/mm/slub.c
+  kernel/mediatek/mt8127/3.10/mm/swap.c
+  kernel/mediatek/mt8127/3.10/mm/swapfile.c
+  kernel/mediatek/mt8127/3.10/mm/truncate.c
+  kernel/mediatek/mt8127/3.10/mm/vmalloc.c
+  kernel/mediatek/mt8127/3.10/net/8021q/vlan.c
+  kernel/mediatek/mt8127/3.10/net/8021q/vlan_core.c
+  kernel/mediatek/mt8127/3.10/net/bridge/br_fdb.c
+  kernel/mediatek/mt8127/3.10/net/bridge/br_if.c
+  kernel/mediatek/mt8127/3.10/net/bridge/br_multicast.c
+  kernel/mediatek/mt8127/3.10/net/bridge/br_netlink.c
+  kernel/mediatek/mt8127/3.10/net/bridge/br_stp_if.c
+  kernel/mediatek/mt8127/3.10/net/core/datagram.c
+  kernel/mediatek/mt8127/3.10/net/core/dev.c
+  kernel/mediatek/mt8127/3.10/net/core/dev_addr_lists.c
+  kernel/mediatek/mt8127/3.10/net/core/dev_ioctl.c
+  kernel/mediatek/mt8127/3.10/net/core/dst.c
+  kernel/mediatek/mt8127/3.10/net/core/ethtool.c
+  kernel/mediatek/mt8127/3.10/net/core/fib_rules.c
+  kernel/mediatek/mt8127/3.10/net/core/filter.c
+  kernel/mediatek/mt8127/3.10/net/core/gen_estimator.c
+  kernel/mediatek/mt8127/3.10/net/core/neighbour.c
+  kernel/mediatek/mt8127/3.10/net/core/net-sysfs.c
+  kernel/mediatek/mt8127/3.10/net/core/request_sock.c
+  kernel/mediatek/mt8127/3.10/net/core/rtnetlink.c
+  kernel/mediatek/mt8127/3.10/net/core/skbuff.c
+  kernel/mediatek/mt8127/3.10/net/core/sock.c
+  kernel/mediatek/mt8127/3.10/net/core/stream.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/af_inet.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/devinet.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/fib_semantics.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/fib_trie.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/igmp.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/inet_connection_sock.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/inet_diag.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/inet_fragment.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/inet_hashtables.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/inet_timewait_sock.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/ip_fragment.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/ip_tunnel.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/route.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp_cong.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp_input.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp_ipv4.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp_output.c
+  kernel/mediatek/mt8127/3.10/net/ipv4/tcp_timer.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/addrconf.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/addrlabel.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/af_inet6.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/inet6_connection_sock.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/inet6_hashtables.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/ip6_fib.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/ip6_offload.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/ip6_output.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/mip6.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/netfilter/nf_conntrack_reasm.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/reassembly.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/route.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/sit.c
+  kernel/mediatek/mt8127/3.10/net/ipv6/tcp_ipv6.c
+  kernel/mediatek/mt8127/3.10/net/key/af_key.c
+  kernel/mediatek/mt8127/3.10/net/llc/llc_core.c
+  kernel/mediatek/mt8127/3.10/net/llc/llc_output.c
+  kernel/mediatek/mt8127/3.10/net/netfilter/nf_queue.c
+  kernel/mediatek/mt8127/3.10/net/netlink/af_netlink.c
+  kernel/mediatek/mt8127/3.10/net/packet/af_packet.c
+  kernel/mediatek/mt8127/3.10/net/sched/act_api.c
+  kernel/mediatek/mt8127/3.10/net/sched/act_police.c
+  kernel/mediatek/mt8127/3.10/net/sched/cls_flow.c
+  kernel/mediatek/mt8127/3.10/net/sched/cls_u32.c
+  kernel/mediatek/mt8127/3.10/net/sched/sch_api.c
+  kernel/mediatek/mt8127/3.10/net/sched/sch_generic.c
+  kernel/mediatek/mt8127/3.10/net/sched/sch_htb.c
+  kernel/mediatek/mt8127/3.10/net/unix/af_unix.c
+  kernel/mediatek/mt8127/3.10/net/wireless/./trace.h
+  kernel/mediatek/mt8127/3.10/net/wireless/chan.c
+  kernel/mediatek/mt8127/3.10/net/wireless/core.c
+  kernel/mediatek/mt8127/3.10/net/wireless/core.h
+  kernel/mediatek/mt8127/3.10/net/wireless/ibss.c
+  kernel/mediatek/mt8127/3.10/net/wireless/mlme.c
+  kernel/mediatek/mt8127/3.10/net/wireless/nl80211.c
+  kernel/mediatek/mt8127/3.10/net/wireless/reg.c
+  kernel/mediatek/mt8127/3.10/net/wireless/scan.c
+  kernel/mediatek/mt8127/3.10/net/wireless/sme.c
+  kernel/mediatek/mt8127/3.10/net/wireless/util.c
+  kernel/mediatek/mt8127/3.10/net/wireless/wext-core.c
+  kernel/mediatek/mt8127/3.10/net/wireless/wext-sme.c
+  kernel/mediatek/mt8127/3.10/net/xfrm/xfrm_ipcomp.c
+  kernel/mediatek/mt8127/3.10/net/xfrm/xfrm_policy.c
+  kernel/mediatek/mt8127/3.10/net/xfrm/xfrm_state.c
+  kernel/mediatek/mt8127/3.10/sound/core/memalloc.c
+  kernel/mediatek/mt8127/3.10/sound/usb/pcm.c
+(total source paths: 477)

@@ -1,0 +1,44 @@
+From 0b44eefa9e07107b75251085fffe2d4975ab4a56 Mon Sep 17 00:00:00 2001
+From: kernel-author <kernel-author@local>
+Date: Wed, 30 Dec 2026 13:44:32 +0900
+Subject: [PATCH 2/4] init/version: report real 3.10.108 utsname release for
+ Android 8.1
+
+Removes the Android 10+ ART memfd_create utsname spoof (3.18.0- prefix)
+introduced in Yanny57 commit d08c9e27. LineageOS 15.1 (Android 8.1) runs
+natively on 3.10.108 and does not require a spoofed kernel release string.
+---
+ init/version.c | 10 +---------
+ 1 file changed, 1 insertion(+), 9 deletions(-)
+
+diff --git a/init/version.c b/init/version.c
+index 6acc2f9f..6387d32d 100644
+--- a/init/version.c
++++ b/init/version.c
+@@ -12,14 +12,6 @@
+ #include <linux/utsname.h>
+ #include <generated/utsrelease.h>
+ 
+-/*
+- * uname() reports 3.18 so Android 10 userspace that gates memfd_create() on the
+- * release string (ART's dual-view JIT, which system_server requires) uses the
+- * backported syscall. Only the runtime release changes: LINUX_VERSION_CODE,
+- * module vermagic and /proc/version keep the real 3.10. Every other Q release
+- * check (membarrier, bpf, overlayfs need 4.x) still sees an old kernel.
+- */
+-#define UTS_RELEASE_SPOOF "3.18.0-" UTS_RELEASE
+ #include <linux/version.h>
+ #include <linux/proc_ns.h>
+ 
+@@ -38,7 +30,7 @@ struct uts_namespace init_uts_ns = {
+ 	.name = {
+ 		.sysname	= UTS_SYSNAME,
+ 		.nodename	= UTS_NODENAME,
+-		.release	= UTS_RELEASE_SPOOF,
++		.release	= UTS_RELEASE,
+ 		.version	= UTS_VERSION,
+ 		.machine	= UTS_MACHINE,
+ 		.domainname	= UTS_DOMAINNAME,
+-- 
+2.34.1
+
