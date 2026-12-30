@@ -8,7 +8,7 @@ persist.panel.orientation=0
 
 # SmartVolume austin calibration directory (non-Treble /system/vendor)
 ro.smartvolume.config=/system/vendor/smartvolume/austin/
-ro.config.notification_sound=Verso.ogg
+ro.config.notification_sound=Argon.ogg
 
 # Recovery ADB root convenience (keep 0 in strict user builds if desired)
-service.adb.root=1
+lineage.service.adb.root=1

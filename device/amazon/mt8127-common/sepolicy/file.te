@@ -14,3 +14,4 @@ type proc_mtkcooler, fs_type;
 type proc_mtktz, fs_type;
 type proc_thermal, fs_type;
 type proc_wmt, fs_type;
+type proc_idme, fs_type;

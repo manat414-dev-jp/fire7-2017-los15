@@ -16,8 +16,11 @@
 /system/bin/thermald                                            u:object_r:thermald_exec:s0
 /system/bin/aal                                                 u:object_r:aal_exec:s0
 /system/bin/pq                                                  u:object_r:pq_exec:s0
-/system/bin/guiext-server                                       u:object_r:guiext_server_exec:s0
 /system/bin/kpoc_charger                                        u:object_r:kpoc_charger_exec:s0
+/system/bin/amzn_dha_hmac                                       u:object_r:amzn_dha_exec:s0
+/system/bin/amzn_dha_tool                                       u:object_r:amzn_dha_exec:s0
+/system/bin/amzn_drmprov_tool                                   u:object_r:amzn_drmprov_tool_exec:s0
+/system/bin/ext4_resize                                         u:object_r:ext4_resize_exec:s0
 /enableswap\.sh                                                 u:object_r:enableswap_exec:s0
 
 # Data files
@@ -83,3 +86,5 @@
 /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq           u:object_r:perf_control_sysfs:s0
 /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor           u:object_r:perf_control_sysfs:s0
 /sys/block/mmcblk0/queue/scheduler                              u:object_r:perf_control_sysfs:s0
+/sys/devices/platform/battery_meter(/.*)?                       u:object_r:sysfs_batteryinfo:s0
+/sys/devices/platform/mt-battery(/.*)?                          u:object_r:sysfs_batteryinfo:s0

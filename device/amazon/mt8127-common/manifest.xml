@@ -5,8 +5,11 @@
     - graphics.allocator@2.0 and graphics.mapper@2.0 use arch="32" passthrough:
       legacy Mali gralloc framebuffer buffers only work inside the allocating process.
     - No hardware gatekeeper HAL exists in stock 55.6.5.9 (Oreo gatekeeperd falls back to SW).
-    - No radio/RIL, GNSS (wmt_gps_lna_enable=0), vibrator, IR, or CAS HALs on Wi-Fi-only tablet.
-    - Note: Verify usb@1.0 if enabling android.hardware.usb@1.0-service.basic in mt8127.mk.
+    - No radio/RIL, GNSS (wmt_gps_lna_enable=0), vibrator, or IR HALs on Wi-Fi-only tablet.
+    - graphics.composer@2.1 omitted (TARGET_USES_HWC2 := false; SurfaceFlinger_hwc1 opens
+      hwcomposer.mt8127.so directly).
+    - android.hardware.usb@1.0-service omitted (Type-C dual_role_usb only; micro-USB austin).
+    - android.hardware.cas@1.0 declared to match base.mk-installed cas@1.0-service.
 -->
 <manifest version="1.0" type="device">
     <hal format="hidl">
@@ -33,6 +36,15 @@
         <version>1.0</version>
         <interface>
             <name>IBluetoothHci</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>android.hardware.cas</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IMediaCasService</name>
             <instance>default</instance>
         </interface>
     </hal>
@@ -73,15 +85,6 @@
         <version>2.0</version>
         <interface>
             <name>IAllocator</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl">
-        <name>android.hardware.graphics.composer</name>
-        <transport>hwbinder</transport>
-        <version>2.1</version>
-        <interface>
-            <name>IComposer</name>
             <instance>default</instance>
         </interface>
     </hal>

@@ -132,20 +132,27 @@ BLOCK_BASED_OTA := true
 TARGET_USE_CUSTOM_LUN_FILE_PATH := /sys/devices/platform/mt_usb/musb-hdrc.0.auto/gadget/lun%d/file
 
 # Shims (LOS 15.1 renamed LINKER_FORCED_SHIM_LIBS -> TARGET_LD_SHIM_LIBS)
-# Targets cross-checked against analysis/stock_blobs.txt (Fire OS 55.6.5.9).
-# TODO: Re-verify exact missing symbols against LOS 15.1 build libs during link/runtime testing.
+# IMPORTANT: bionic/linker/linker.cpp:724 splits on " :", so NEVER join multiple shims
+# with ":" — use separate space-separated target|shim entries.
+# Audited against built out/target/product/austin/ ELFs (analysis/audit_shims_symbols.md).
 TARGET_LD_SHIM_LIBS := \
-    /system/lib/libaal.so|libshim_libbinder.so:libshim_gui.so \
+    /system/lib/libaal.so|libshim_gui.so \
+    /system/lib/libaal.so|libshim_skia.so \
     /system/lib/libasp.so|libshim_libbinder.so \
     /system/lib/libbinder.so|libshim_libbinder.so \
-    /system/lib/libcam_platform.so|libshim_libcamera.so \
+    /system/lib/libcam.client.so|libshim_libcamera.so \
     /system/lib/libcam_utils.so|libshim_libcamera.so \
-    /system/lib/libcam.utils.sensorlistener.so|libshim_libcamera.so \
-    /system/lib/libcutils.so|libshim_liblog.so \
+    /system/lib/libcam.utils.sensorlistener.so|libshim_sensor.so \
+    /system/lib/libcutils.so|libshim_cutils.so \
+    /system/lib/libgui_ext.so|libshim_gui.so \
     /system/lib/liblog.so|libshim_liblog.so \
     /system/lib/libMtkOmxVdec.so|libshim_libcamera.so \
     /system/lib/libMtkOmxVenc.so|libshim_libcamera.so \
-    /system/vendor/lib/libwvm.so|libshim_libwvm.so
+    /system/lib/libshowlogo.so|libshim_gui.so \
+    /system/bin/amzn_dha_hmac|libshim_crypto.so \
+    /system/bin/amzn_dha_tool|libshim_crypto.so \
+    /system/vendor/lib/libwvm.so|libshim_libwvm.so \
+    /system/vendor/lib/mediadrm/libwvdrmengine.so|libshim_crypto.so
 
 # Recovery / TWRP common defaults (device-specific orientation/touch flags live in austin/BoardConfig.mk)
 ifneq (,$(strip $(wildcard bootable/recovery-twrp/twrp.cpp)))
@@ -162,8 +169,11 @@ RECOVERY_FSTAB_VERSION := 2
 BOARD_SEPOLICY_VERS := 27.0
 BOARD_SEPOLICY_DIRS += $(DEVICE_COMMON)/sepolicy
 BOARD_SECCOMP_POLICY += $(DEVICE_COMMON)/seccomp
-# Temporary bring-up guard for legacy MTK daemons (userdebug only; remove once policies are clean)
-SELINUX_IGNORE_NEVERALLOWS := true
+# Note: SELINUX_IGNORE_NEVERALLOWS removed (unreferenced in LOS 15.1 and secilc -m passes
+# cleanly with all plat + nonplat neverallows active).
+
+# System properties (common loaded before device-specific system.prop)
+TARGET_SYSTEM_PROP += $(DEVICE_COMMON)/system.prop
 
 # Build guards
 WITHOUT_CHECK_API := true

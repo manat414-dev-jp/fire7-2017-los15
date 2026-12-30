@@ -983,9 +983,9 @@ wifi_error wifi_get_supported_feature_set(wifi_interface_handle handle, feature_
     return (wifi_error)command.requestResponse();
 #else
     feature_set set = 0;
-    char prop_buf[PROPERTY_VALUE_MAX];
+    char prop_buf[PROPERTY_VALUE_MAX] = {0};
 
-    property_get("ro.wlan.mtk.wifi.5g", prop_buf, NULL);
+    property_get("ro.wlan.mtk.wifi.5g", prop_buf, "0");
     if (!strcmp(prop_buf, "1"))
         set |= WIFI_FEATURE_INFRA_5G;
 

@@ -31,10 +31,11 @@ PRODUCT_AAPT_PREF_CONFIG := mdpi
 # Omitted vs cm14: flash-autofocus, barometer, compass (had typo), light (empty in stock),
 # gyroscope, proximity, stepcounter, stepdetector.
 PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/tablet_core_hardware.xml:system/etc/permissions/tablet_core_hardware.xml \
+    $(DEVICE_COMMON)/permissions/tablet_core_hardware.xml:system/etc/permissions/tablet_core_hardware.xml \
     frameworks/native/data/etc/android.hardware.bluetooth.xml:system/etc/permissions/android.hardware.bluetooth.xml \
     frameworks/native/data/etc/android.hardware.bluetooth_le.xml:system/etc/permissions/android.hardware.bluetooth_le.xml \
     frameworks/native/data/etc/android.hardware.camera.xml:system/etc/permissions/android.hardware.camera.xml \
+    frameworks/native/data/etc/android.hardware.camera.front.xml:system/etc/permissions/android.hardware.camera.front.xml \
     frameworks/native/data/etc/android.hardware.sensor.accelerometer.xml:system/etc/permissions/android.hardware.sensor.accelerometer.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:system/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml \
     frameworks/native/data/etc/android.hardware.usb.accessory.xml:system/etc/permissions/android.hardware.usb.accessory.xml \
@@ -83,7 +84,7 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_COMMON)/configs/keylayout/lightning-device.kl:system/usr/keylayout/lightning-device.kl \
     $(DEVICE_COMMON)/configs/idc/amazon_touch.idc:system/usr/idc/amazon_touch.idc \
     $(DEVICE_COMMON)/configs/idc/lightning-device.idc:system/usr/idc/lightning-device.idc \
-    $(DEVICE_COMMON)/seccomp/mediacodec-seccomp.policy:system/etc/seccomp_policy/mediacodec.policy
+    $(DEVICE_COMMON)/seccomp/mediacodec-seccomp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy
 
 # Note: Wi-Fi NVRAM calibration files (WIFI / WIFI_CUSTOM) are intentionally not bundled
 # as binaries in this tree; nvram_daemon initializes /data/nvram/APCFG/APRDEB/ at boot.
@@ -122,12 +123,12 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.0-impl \
     android.hardware.drm@1.0-service
 
-# Graphics / Display (allocator/mapper MUST be passthrough arch="32" on Mali-450 r4p0)
+# Graphics / Display (allocator/mapper MUST be passthrough arch="32" on Mali-450 r4p0;
+# composer@2.1 omitted because TARGET_USES_HWC2 := false compiles SurfaceFlinger_hwc1,
+# which opens hwcomposer.mt8127.so directly — running both double-opens the HWC 1.3 HAL)
 PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@2.0-impl \
     android.hardware.graphics.mapper@2.0-impl \
-    android.hardware.graphics.composer@2.1-impl \
-    android.hardware.graphics.composer@2.1-service \
     libion
 
 # Keymaster (@3.0 passthrough; Oreo 8.1 gatekeeperd provides software gatekeeper fallback)
@@ -156,17 +157,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0-impl
 
-# USB HAL (TODO: verify target availability in your exact LOS 15.1 tree; micro-USB gadget
-# switching is also handled directly via init.mt8127.usb.rc)
-# PRODUCT_PACKAGES += \
-#     android.hardware.usb@1.0-service.basic
+# USB HAL: LOS 15.1 ships android.hardware.usb@1.0-service (no .basic variant), which only
+# monitors Type-C /sys/class/dual_role_usb/. Intentionally omitted on micro-USB austin
+# (gadget switching is handled directly via init.mt8127.usb.rc).
 
 # Wi-Fi (MT6627 / conn_soc; media.omx@1.0 is provided by Oreo frameworks/av media.codec)
 PRODUCT_PACKAGES += \
     android.hardware.wifi@1.0-service \
     lib_driver_cmd_mt66xx \
     libwifi-hal-mt66xx \
-    wifi_hal \
     libwpa_client \
     hostapd \
     wpa_supplicant \
@@ -178,10 +177,14 @@ PRODUCT_PACKAGES += \
 
 # Open-source ABI shims for legacy Fire OS 5.1.1 (API 22) MTK/Amazon blobs
 PRODUCT_PACKAGES += \
+    libshim_cutils \
     libshim_libbinder \
     libshim_libcamera \
-    libshim_liblog \
+    libshim_sensor \
     libshim_gui \
+    libshim_skia \
+    libshim_crypto \
+    libshim_liblog \
     libshim_libwvm
 
 # Network & IPv6 tethering
@@ -193,12 +196,17 @@ PRODUCT_PACKAGES += \
 # Build timestamp override
 PRODUCT_BUILD_PROP_OVERRIDES += BUILD_UTC_DATE=0
 
-# 1 GB RAM / Low-RAM tuning
-# Use tablet 1024MB Dalvik heap + optional Android Go defaults; override heapstartsize/maxfree
-# to avoid aggressive GC jank on ART. (Dropped cm14's mismatched phone-xxhdpi-2048-hwui-memory.mk.)
-$(call inherit-product, frameworks/native/build/tablet-7in-hdpi-1024-dalvik-heap.mk)
-$(call inherit-product-if-exists, build/target/product/go_defaults.mk)
+# Recovery/early-boot USB & FunctionFS defaults (available before /system is mounted)
+PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
+    ro.usb.vid=18d1 \
+    ro.usb.pid.adb=4ee7 \
+    sys.usb.ffs.aio_compat=true \
+    persist.adb.nonblocking_ffs=0
 
+# 1 GB RAM / Low-RAM tuning
+# Place Dalvik heap overrides BEFORE go_defaults.mk because build.prop keeps the FIRST
+# occurrence of duplicate keys. Dropped tablet-7in-hdpi-1024-dalvik-heap.mk (80m/384m),
+# which previously shadowed our stock-matched 96m/256m tuning.
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.config.low_ram=true \
     dalvik.vm.heapstartsize=8m \
@@ -207,6 +215,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heaptargetutilization=0.75 \
     dalvik.vm.heapminfree=512k \
     dalvik.vm.heapmaxfree=8m
+
+$(call inherit-product-if-exists, build/target/product/go_defaults.mk)
 
 # Inherit proprietary common makefile if extracted locally
 $(call inherit-product-if-exists, $(VENDOR_COMMON)/mt8127-common-vendor.mk)

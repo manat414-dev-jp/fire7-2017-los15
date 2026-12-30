@@ -20,6 +20,9 @@ TARGET_KERNEL_CONFIG := lineage_austin_defconfig
 # Inherit common MT8127 configuration
 -include device/amazon/mt8127-common/BoardConfigCommon.mk
 
+# Device-specific system properties (appended after mt8127-common/system.prop)
+TARGET_SYSTEM_PROP += device/amazon/austin/system.prop
+
 # Inherit proprietary austin overrides if extracted locally
 -include vendor/amazon/austin/BoardConfigVendor.mk
 

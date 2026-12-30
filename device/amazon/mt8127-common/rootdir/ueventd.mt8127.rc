@@ -6,7 +6,7 @@
 /dev/wmtdetect                                  0660  system     system
 /dev/stpbt                                      0660  bluetooth  radio
 /dev/stpant                                     0660  system     system
-/dev/wmtWifi                                    0660  system     system
+/dev/wmtWifi                                    0660  wifi       wifi
 /dev/btif                                       0600  system     system
 /dev/fm                                         0660  system     media
 

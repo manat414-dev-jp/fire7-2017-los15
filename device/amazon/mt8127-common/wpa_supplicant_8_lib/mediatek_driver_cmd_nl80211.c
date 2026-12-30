@@ -110,8 +110,8 @@ int wpa_driver_nl80211_driver_cmd(void *priv, char *cmd, char *buf,
     struct i802_bss *bss = priv;
     struct wpa_driver_nl80211_data *drv = bss->drv;
     struct ifreq ifr;
-    struct wpa_supplicant *wpa_s;
-    struct hostapd_data *hapd;
+    struct wpa_supplicant *wpa_s = NULL;
+    struct hostapd_data *hapd = NULL;
     int handled = 0;
     int cmd_len = 0;
     union wpa_event_data event;
@@ -147,9 +147,18 @@ int wpa_driver_nl80211_driver_cmd(void *priv, char *cmd, char *buf,
         wpa_printf(MSG_DEBUG, "POWERMODE=%d", state);
     }  else if (os_strncmp(cmd, "MACADDR", os_strlen("MACADDR")) == 0) {
         u8 macaddr[ETH_ALEN] = {};
-        os_memcpy(&macaddr, wpa_s->own_addr, ETH_ALEN);
-        ret = snprintf(buf, buf_len, "Macaddr = " MACSTR "\n", MAC2STR(macaddr));
-        wpa_printf(MSG_DEBUG, "%s", buf);
+        if (wpa_s != NULL) {
+            os_memcpy(&macaddr, wpa_s->own_addr, ETH_ALEN);
+            ret = snprintf(buf, buf_len, "Macaddr = " MACSTR "\n", MAC2STR(macaddr));
+            wpa_printf(MSG_DEBUG, "%s", buf);
+        } else if (drv->global != NULL &&
+                   linux_get_ifhwaddr(drv->global->ioctl_sock, bss->ifname, macaddr) == 0) {
+            ret = snprintf(buf, buf_len, "Macaddr = " MACSTR "\n", MAC2STR(macaddr));
+            wpa_printf(MSG_DEBUG, "%s", buf);
+        } else {
+            wpa_printf(MSG_ERROR, "%s: MACADDR unavailable on %s", __func__, bss->ifname);
+            ret = -1;
+        }
     } else if(os_strncasecmp(cmd, "COUNTRY", os_strlen("COUNTRY"))==0) {
         if (os_strlen(cmd) != os_strlen("COUNTRY") + 3) {
             wpa_printf(MSG_DEBUG, "Ignore COUNTRY cmd %s", cmd);
@@ -158,7 +167,7 @@ int wpa_driver_nl80211_driver_cmd(void *priv, char *cmd, char *buf,
             wpa_printf(MSG_INFO, "set country: %s", cmd+8);
             // ret = wpa_drv_set_country(wpa_s, cmd+8);
             ret = wpa_driver_mediatek_set_country(priv, cmd+8);
-            if (ret == 0) {
+            if (ret == 0 && wpa_s != NULL) {
                 wpa_printf(MSG_DEBUG, "Update channel list after country code changed");
                 wpa_driver_notify_country_change(wpa_s, cmd);
             }
@@ -171,7 +180,7 @@ int wpa_driver_nl80211_driver_cmd(void *priv, char *cmd, char *buf,
             wpa_msg(drv->ctx, MSG_INFO, "CTRL-EVENT-DRIVER-STATE STARTED");
         }
     } else if (os_strcasecmp(cmd, "stop") == 0) {
-        if (drv->associated) {
+        if (drv->associated && wpa_s != NULL) {
             ret = wpa_drv_deauthenticate(wpa_s, drv->bssid, WLAN_REASON_DEAUTH_LEAVING);
             if (ret != 0)
                 wpa_printf(MSG_DEBUG, "DRIVER-STOP error, ret=%d", ret);

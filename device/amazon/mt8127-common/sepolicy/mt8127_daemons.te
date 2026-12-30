@@ -66,6 +66,11 @@ allow gsensor_cali hwmsensor_device:chr_file rw_file_perms;
 type battery_lifetime_data, domain;
 type battery_lifetime_data_exec, exec_type, file_type;
 init_daemon_domain(battery_lifetime_data)
+allow battery_lifetime_data proc_idme:dir r_dir_perms;
+allow battery_lifetime_data proc_idme:file r_file_perms;
+allow battery_lifetime_data sysfs_batteryinfo:dir r_dir_perms;
+allow battery_lifetime_data sysfs_batteryinfo:file rw_file_perms;
+allow battery_lifetime_data idme_exec:file rx_file_perms;
 
 type thermal_manager, domain;
 type thermal_manager_exec, exec_type, file_type;
@@ -84,6 +89,7 @@ type thermald_exec, exec_type, file_type;
 init_daemon_domain(thermald)
 allow thermald proc_thermal:dir r_dir_perms;
 allow thermald proc_thermal:file rw_file_perms;
+binder_use(thermald)
 
 type aal, domain;
 type aal_exec, exec_type, file_type;
@@ -100,17 +106,19 @@ allow pq graphics_device:chr_file rw_file_perms;
 set_prop(pq, pq_conf_prop)
 binder_use(pq)
 
-type guiext_server, domain;
-type guiext_server_exec, exec_type, file_type;
-init_daemon_domain(guiext_server)
-allow guiext_server guiext_server_service:service_manager add;
-allow guiext_server graphics_device:chr_file rw_file_perms;
-binder_use(guiext_server)
-
 type kpoc_charger, domain;
 type kpoc_charger_exec, exec_type, file_type;
 init_daemon_domain(kpoc_charger)
 allow kpoc_charger graphics_device:chr_file rw_file_perms;
+allow kpoc_charger alarm_device:chr_file rw_file_perms;
+allow kpoc_charger rtc_device:chr_file rw_file_perms;
+allow kpoc_charger input_device:dir r_dir_perms;
+allow kpoc_charger input_device:chr_file r_file_perms;
+allow kpoc_charger sysfs_boot_mode:file r_file_perms;
+allow kpoc_charger sysfs_leds:dir r_dir_perms;
+allow kpoc_charger sysfs_leds:file rw_file_perms;
+allow kpoc_charger sysfs_batteryinfo:dir r_dir_perms;
+allow kpoc_charger sysfs_batteryinfo:file rw_file_perms;
 
 type enableswap, domain;
 type enableswap_exec, exec_type, file_type;
@@ -118,5 +126,17 @@ init_daemon_domain(enableswap)
 allow enableswap enableswap_exec:file r_file_perms;
 allow enableswap shell_exec:file rx_file_perms;
 allow enableswap toolbox_exec:file rx_file_perms;
+allow enableswap system_file:file execute_no_trans;
 allow enableswap swap_block_device:blk_file rw_file_perms;
-# TODO: Verify explicit seclabel transition and sysfs zram0 write perms under LOS 15.1 sepolicy.
+allow enableswap sysfs_zram:dir search;
+allow enableswap sysfs_zram:file rw_file_perms;
+allow enableswap proc:file r_file_perms;
+allow enableswap self:capability sys_admin;
+
+# Exec types for standalone stock Amazon/MTK CLI tools
+type amzn_dha_exec, exec_type, file_type;
+type amzn_drmprov_tool_exec, exec_type, file_type;
+type ext4_resize_exec, exec_type, file_type;
+
+# Allow android.hardware.wifi@1.0-service to control /dev/wmtWifi char device
+allow hal_wifi_default wmtWifi_device:chr_file rw_file_perms;

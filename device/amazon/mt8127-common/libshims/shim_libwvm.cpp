@@ -27,9 +27,3 @@ extern "C" int32_t _ZN7android16MediaBufferGroup14acquire_bufferEPPNS_11MediaBuf
     return _ZN7android16MediaBufferGroup14acquire_bufferEPPNS_11MediaBufferEbj(
         self, out, nonBlocking, 0);
 }
-
-extern "C" int32_t _ZN7android16MediaBufferGroup14acquire_bufferEPPNS_11MediaBufferE(
-    void* self, void** out) {
-    return _ZN7android16MediaBufferGroup14acquire_bufferEPPNS_11MediaBufferEbj(
-        self, out, false, 0);
-}
